@@ -1,10 +1,23 @@
+# Python
 .venv/
+venv/
 __pycache__/
-*.py[cod]
+*.pyc
 .pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# React / Node.js
 node_modules/
 dist/
-test-results/
+coverage/
+
+# Testing
 playwright-report/
+test-results/
+
+# Logs
 *.log
-.DS_Store

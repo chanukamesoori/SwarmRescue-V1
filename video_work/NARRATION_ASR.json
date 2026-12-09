@@ -1,0 +1,3315 @@
+{
+  "words": [
+    {
+      "conf": 1.0,
+      "end": 0.48,
+      "start": 0.03,
+      "word": "swarm"
+    },
+    {
+      "conf": 1.0,
+      "end": 1.08,
+      "start": 0.48,
+      "word": "rescue"
+    },
+    {
+      "conf": 1.0,
+      "end": 1.47,
+      "start": 1.38,
+      "word": "a"
+    },
+    {
+      "conf": 0.800427,
+      "end": 2.46,
+      "start": 1.47,
+      "word": "decentralized"
+    },
+    {
+      "conf": 1.0,
+      "end": 2.91,
+      "start": 2.46,
+      "word": "multi"
+    },
+    {
+      "conf": 0.753987,
+      "end": 3.266749,
+      "start": 2.91,
+      "word": "agents"
+    },
+    {
+      "conf": 1.0,
+      "end": 3.72,
+      "start": 3.266749,
+      "word": "system"
+    },
+    {
+      "conf": 1.0,
+      "end": 3.9,
+      "start": 3.72,
+      "word": "for"
+    },
+    {
+      "conf": 0.532497,
+      "end": 4.56,
+      "start": 3.9,
+      "word": "cooperative"
+    },
+    {
+      "conf": 1.0,
+      "end": 4.92,
+      "start": 4.58805,
+      "word": "search"
+    },
+    {
+      "conf": 1.0,
+      "end": 5.04,
+      "start": 4.92,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 5.58,
+      "start": 5.04,
+      "word": "rescue"
+    },
+    {
+      "conf": 1.0,
+      "end": 6.87,
+      "start": 6.48,
+      "word": "during"
+    },
+    {
+      "conf": 1.0,
+      "end": 7.35,
+      "start": 6.87,
+      "word": "floods"
+    },
+    {
+      "conf": 1.0,
+      "end": 7.53,
+      "start": 7.35,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 7.74,
+      "start": 7.53,
+      "word": "other"
+    },
+    {
+      "conf": 1.0,
+      "end": 8.58,
+      "start": 7.74,
+      "word": "disasters"
+    },
+    {
+      "conf": 1.0,
+      "end": 9.15,
+      "start": 8.67,
+      "word": "finding"
+    },
+    {
+      "conf": 1.0,
+      "end": 9.51,
+      "start": 9.15,
+      "word": "people"
+    },
+    {
+      "conf": 0.736458,
+      "end": 9.66,
+      "start": 9.51,
+      "word": "in"
+    },
+    {
+      "conf": 1.0,
+      "end": 10.35,
+      "start": 9.66,
+      "word": "unfamiliar"
+    },
+    {
+      "conf": 1.0,
+      "end": 10.86,
+      "start": 10.35,
+      "word": "areas"
+    },
+    {
+      "conf": 0.58319,
+      "end": 11.01,
+      "start": 10.86,
+      "word": "is"
+    },
+    {
+      "conf": 1.0,
+      "end": 11.58,
+      "start": 11.01,
+      "word": "difficult"
+    },
+    {
+      "conf": 1.0,
+      "end": 12.48,
+      "start": 12.09,
+      "word": "search"
+    },
+    {
+      "conf": 1.0,
+      "end": 13.11,
+      "start": 12.48,
+      "word": "resources"
+    },
+    {
+      "conf": 1.0,
+      "end": 13.2,
+      "start": 13.11,
+      "word": "are"
+    },
+    {
+      "conf": 1.0,
+      "end": 13.77,
+      "start": 13.2,
+      "word": "limited"
+    },
+    {
+      "conf": 1.0,
+      "end": 14.49,
+      "start": 13.95,
+      "word": "conditions"
+    },
+    {
+      "conf": 1.0,
+      "end": 14.67,
+      "start": 14.49,
+      "word": "can"
+    },
+    {
+      "conf": 1.0,
+      "end": 15.21,
+      "start": 14.67,
+      "word": "change"
+    },
+    {
+      "conf": 1.0,
+      "end": 15.63,
+      "start": 15.48,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 16.05,
+      "start": 15.63,
+      "word": "separate"
+    },
+    {
+      "conf": 1.0,
+      "end": 16.53,
+      "start": 16.08,
+      "word": "teams"
+    },
+    {
+      "conf": 1.0,
+      "end": 16.71,
+      "start": 16.53,
+      "word": "may"
+    },
+    {
+      "conf": 1.0,
+      "end": 17.1,
+      "start": 16.71,
+      "word": "waste"
+    },
+    {
+      "conf": 1.0,
+      "end": 17.49,
+      "start": 17.1,
+      "word": "time"
+    },
+    {
+      "conf": 1.0,
+      "end": 17.88,
+      "start": 17.49,
+      "word": "covering"
+    },
+    {
+      "conf": 1.0,
+      "end": 17.97,
+      "start": 17.88,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 18.24,
+      "start": 17.97,
+      "word": "same"
+    },
+    {
+      "conf": 1.0,
+      "end": 18.81,
+      "start": 18.24,
+      "word": "places"
+    },
+    {
+      "conf": 0.609497,
+      "end": 19.53,
+      "start": 19.29,
+      "word": "are"
+    },
+    {
+      "conf": 1.0,
+      "end": 20.04,
+      "start": 19.53,
+      "word": "project"
+    },
+    {
+      "conf": 1.0,
+      "end": 20.55,
+      "start": 20.04,
+      "word": "explores"
+    },
+    {
+      "conf": 1.0,
+      "end": 20.79,
+      "start": 20.55,
+      "word": "how"
+    },
+    {
+      "conf": 1.0,
+      "end": 21.42,
+      "start": 20.79,
+      "word": "autonomous"
+    },
+    {
+      "conf": 1.0,
+      "end": 21.9,
+      "start": 21.42,
+      "word": "software"
+    },
+    {
+      "conf": 1.0,
+      "end": 22.32,
+      "start": 21.9,
+      "word": "agents"
+    },
+    {
+      "conf": 1.0,
+      "end": 22.53,
+      "start": 22.32,
+      "word": "can"
+    },
+    {
+      "conf": 1.0,
+      "end": 23.22,
+      "start": 22.53,
+      "word": "cooperate"
+    },
+    {
+      "conf": 1.0,
+      "end": 23.37,
+      "start": 23.22,
+      "word": "to"
+    },
+    {
+      "conf": 0.75973,
+      "end": 23.88,
+      "start": 23.37,
+      "word": "organize"
+    },
+    {
+      "conf": 0.75973,
+      "end": 23.94,
+      "start": 23.88,
+      "word": "a"
+    },
+    {
+      "conf": 0.70119,
+      "end": 24.33,
+      "start": 23.960561,
+      "word": "search"
+    },
+    {
+      "conf": 1.0,
+      "end": 24.57,
+      "start": 24.33,
+      "word": "more"
+    },
+    {
+      "conf": 1.0,
+      "end": 25.26,
+      "start": 24.57,
+      "word": "effectively"
+    },
+    {
+      "conf": 1.0,
+      "end": 26.58,
+      "start": 26.1,
+      "word": "swarm"
+    },
+    {
+      "conf": 1.0,
+      "end": 27.06,
+      "start": 26.58,
+      "word": "rescue"
+    },
+    {
+      "conf": 0.820006,
+      "end": 27.21,
+      "start": 27.06,
+      "word": "is"
+    },
+    {
+      "conf": 1.0,
+      "end": 27.27,
+      "start": 27.21,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 28.14,
+      "start": 27.27,
+      "word": "simulation"
+    },
+    {
+      "conf": 1.0,
+      "end": 28.62,
+      "start": 28.29,
+      "word": "not"
+    },
+    {
+      "conf": 1.0,
+      "end": 28.65,
+      "start": 28.62,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 29.01,
+      "start": 28.65,
+      "word": "real"
+    },
+    {
+      "conf": 0.805395,
+      "end": 29.34,
+      "start": 29.01,
+      "word": "drone"
+    },
+    {
+      "conf": 1.0,
+      "end": 29.88,
+      "start": 29.34,
+      "word": "control"
+    },
+    {
+      "conf": 1.0,
+      "end": 30.03,
+      "start": 29.88,
+      "word": "or"
+    },
+    {
+      "conf": 1.0,
+      "end": 30.57,
+      "start": 30.03,
+      "word": "emergency"
+    },
+    {
+      "conf": 1.0,
+      "end": 31.08,
+      "start": 30.57,
+      "word": "dispatch"
+    },
+    {
+      "conf": 1.0,
+      "end": 31.56,
+      "start": 31.08,
+      "word": "system"
+    },
+    {
+      "conf": 1.0,
+      "end": 32.28,
+      "start": 32.13,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 32.91,
+      "start": 32.28,
+      "word": "application"
+    },
+    {
+      "conf": 1.0,
+      "end": 33.45,
+      "start": 32.91,
+      "word": "represents"
+    },
+    {
+      "conf": 1.0,
+      "end": 33.51,
+      "start": 33.45,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 34.17,
+      "start": 33.51,
+      "word": "disaster"
+    },
+    {
+      "conf": 1.0,
+      "end": 34.62,
+      "start": 34.17,
+      "word": "area"
+    },
+    {
+      "conf": 1.0,
+      "end": 34.8,
+      "start": 34.65,
+      "word": "as"
+    },
+    {
+      "conf": 1.0,
+      "end": 34.89,
+      "start": 34.8,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 35.16,
+      "start": 34.89,
+      "word": "two"
+    },
+    {
+      "conf": 1.0,
+      "end": 35.73,
+      "start": 35.16,
+      "word": "dimensional"
+    },
+    {
+      "conf": 1.0,
+      "end": 36.15,
+      "start": 35.73,
+      "word": "grid"
+    },
+    {
+      "conf": 1.0,
+      "end": 36.87,
+      "start": 36.57,
+      "word": "some"
+    },
+    {
+      "conf": 1.0,
+      "end": 37.41,
+      "start": 36.87,
+      "word": "locations"
+    },
+    {
+      "conf": 1.0,
+      "end": 37.5,
+      "start": 37.41,
+      "word": "are"
+    },
+    {
+      "conf": 1.0,
+      "end": 38.04,
+      "start": 37.5,
+      "word": "blocked"
+    },
+    {
+      "conf": 1.0,
+      "end": 38.52,
+      "start": 38.16,
+      "word": "some"
+    },
+    {
+      "conf": 1.0,
+      "end": 38.67,
+      "start": 38.52,
+      "word": "have"
+    },
+    {
+      "conf": 1.0,
+      "end": 38.88,
+      "start": 38.67,
+      "word": "not"
+    },
+    {
+      "conf": 1.0,
+      "end": 39.0,
+      "start": 38.88,
+      "word": "been"
+    },
+    {
+      "conf": 1.0,
+      "end": 39.63,
+      "start": 39.0,
+      "word": "explored"
+    },
+    {
+      "conf": 1.0,
+      "end": 40.05,
+      "start": 39.87,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 40.68,
+      "start": 40.05,
+      "word": "survivors"
+    },
+    {
+      "conf": 1.0,
+      "end": 40.8,
+      "start": 40.68,
+      "word": "are"
+    },
+    {
+      "conf": 1.0,
+      "end": 41.28,
+      "start": 40.8,
+      "word": "hidden"
+    },
+    {
+      "conf": 1.0,
+      "end": 41.612882,
+      "start": 41.28,
+      "word": "until"
+    },
+    {
+      "conf": 0.686529,
+      "end": 41.76,
+      "start": 41.612882,
+      "word": "an"
+    },
+    {
+      "conf": 1.0,
+      "end": 42.12,
+      "start": 41.79,
+      "word": "agent"
+    },
+    {
+      "conf": 1.0,
+      "end": 42.6,
+      "start": 42.12,
+      "word": "detects"
+    },
+    {
+      "conf": 1.0,
+      "end": 42.84,
+      "start": 42.6,
+      "word": "them"
+    },
+    {
+      "conf": 1.0,
+      "end": 43.89,
+      "start": 43.35,
+      "word": "virtual"
+    },
+    {
+      "conf": 1.0,
+      "end": 44.4,
+      "start": 43.89,
+      "word": "drones"
+    },
+    {
+      "conf": 1.0,
+      "end": 44.76,
+      "start": 44.43,
+      "word": "move"
+    },
+    {
+      "conf": 1.0,
+      "end": 45.03,
+      "start": 44.76,
+      "word": "through"
+    },
+    {
+      "conf": 1.0,
+      "end": 45.24,
+      "start": 45.03,
+      "word": "this"
+    },
+    {
+      "conf": 1.0,
+      "end": 45.9,
+      "start": 45.24,
+      "word": "environment"
+    },
+    {
+      "conf": 1.0,
+      "end": 46.65,
+      "start": 46.38,
+      "word": "each"
+    },
+    {
+      "conf": 1.0,
+      "end": 47.01,
+      "start": 46.65,
+      "word": "drone"
+    },
+    {
+      "conf": 1.0,
+      "end": 47.25,
+      "start": 47.01,
+      "word": "has"
+    },
+    {
+      "conf": 0.551796,
+      "end": 47.37,
+      "start": 47.25,
+      "word": "it's"
+    },
+    {
+      "conf": 1.0,
+      "end": 47.58,
+      "start": 47.37,
+      "word": "own"
+    },
+    {
+      "conf": 1.0,
+      "end": 48.18,
+      "start": 47.58,
+      "word": "position"
+    },
+    {
+      "conf": 1.0,
+      "end": 48.69,
+      "start": 48.3,
+      "word": "local"
+    },
+    {
+      "conf": 1.0,
+      "end": 49.56,
+      "start": 48.69,
+      "word": "observations"
+    },
+    {
+      "conf": 1.0,
+      "end": 50.22,
+      "start": 49.71,
+      "word": "assigned"
+    },
+    {
+      "conf": 0.705004,
+      "end": 50.76,
+      "start": 50.25,
+      "word": "tasks"
+    },
+    {
+      "conf": 1.0,
+      "end": 51.12,
+      "start": 50.94,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 51.57,
+      "start": 51.12,
+      "word": "decision"
+    },
+    {
+      "conf": 1.0,
+      "end": 51.9,
+      "start": 51.57,
+      "word": "making"
+    },
+    {
+      "conf": 1.0,
+      "end": 52.38,
+      "start": 51.9,
+      "word": "logic"
+    },
+    {
+      "conf": 1.0,
+      "end": 53.07,
+      "start": 52.74,
+      "word": "no"
+    },
+    {
+      "conf": 1.0,
+      "end": 53.58,
+      "start": 53.07,
+      "word": "physical"
+    },
+    {
+      "conf": 1.0,
+      "end": 54.03,
+      "start": 53.58,
+      "word": "drones"
+    },
+    {
+      "conf": 1.0,
+      "end": 54.12,
+      "start": 54.03,
+      "word": "are"
+    },
+    {
+      "conf": 1.0,
+      "end": 54.75,
+      "start": 54.12,
+      "word": "required"
+    },
+    {
+      "conf": 1.0,
+      "end": 55.77,
+      "start": 55.68,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 56.19,
+      "start": 55.77,
+      "word": "system"
+    },
+    {
+      "conf": 1.0,
+      "end": 56.46,
+      "start": 56.19,
+      "word": "has"
+    },
+    {
+      "conf": 1.0,
+      "end": 56.76,
+      "start": 56.49,
+      "word": "two"
+    },
+    {
+      "conf": 1.0,
+      "end": 57.12,
+      "start": 56.76,
+      "word": "main"
+    },
+    {
+      "conf": 1.0,
+      "end": 57.51,
+      "start": 57.15,
+      "word": "agent"
+    },
+    {
+      "conf": 1.0,
+      "end": 57.99,
+      "start": 57.51,
+      "word": "types"
+    },
+    {
+      "conf": 1.0,
+      "end": 58.86,
+      "start": 58.44,
+      "word": "drone"
+    },
+    {
+      "conf": 1.0,
+      "end": 59.31,
+      "start": 58.86,
+      "word": "agents"
+    },
+    {
+      "conf": 1.0,
+      "end": 59.82,
+      "start": 59.31,
+      "word": "explore"
+    },
+    {
+      "conf": 1.0,
+      "end": 59.91,
+      "start": 59.82,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 60.33,
+      "start": 59.91,
+      "word": "grid"
+    },
+    {
+      "conf": 1.0,
+      "end": 60.78,
+      "start": 60.42,
+      "word": "share"
+    },
+    {
+      "conf": 1.0,
+      "end": 61.5,
+      "start": 60.78,
+      "word": "information"
+    },
+    {
+      "conf": 1.0,
+      "end": 61.71,
+      "start": 61.53,
+      "word": "and"
+    },
+    {
+      "conf": 0.7176,
+      "end": 62.13,
+      "start": 61.71,
+      "word": "located"
+    },
+    {
+      "conf": 1.0,
+      "end": 62.85,
+      "start": 62.13,
+      "word": "survivors"
+    },
+    {
+      "conf": 1.0,
+      "end": 63.78,
+      "start": 63.24,
+      "word": "sector"
+    },
+    {
+      "conf": 1.0,
+      "end": 64.2,
+      "start": 63.78,
+      "word": "agents"
+    },
+    {
+      "conf": 1.0,
+      "end": 64.68,
+      "start": 64.2,
+      "word": "manage"
+    },
+    {
+      "conf": 1.0,
+      "end": 65.01,
+      "start": 64.68,
+      "word": "search"
+    },
+    {
+      "conf": 1.0,
+      "end": 65.49,
+      "start": 65.01,
+      "word": "areas"
+    },
+    {
+      "conf": 1.0,
+      "end": 65.67,
+      "start": 65.49,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 66.03,
+      "start": 65.67,
+      "word": "invite"
+    },
+    {
+      "conf": 1.0,
+      "end": 66.42,
+      "start": 66.03,
+      "word": "drones"
+    },
+    {
+      "conf": 1.0,
+      "end": 66.57,
+      "start": 66.42,
+      "word": "to"
+    },
+    {
+      "conf": 1.0,
+      "end": 66.81,
+      "start": 66.57,
+      "word": "take"
+    },
+    {
+      "conf": 1.0,
+      "end": 67.26,
+      "start": 66.81,
+      "word": "available"
+    },
+    {
+      "conf": 1.0,
+      "end": 67.95,
+      "start": 67.26,
+      "word": "assignments"
+    },
+    {
+      "conf": 1.0,
+      "end": 68.58,
+      "start": 68.46,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 69.03,
+      "start": 68.58,
+      "word": "message"
+    },
+    {
+      "conf": 0.809758,
+      "end": 69.33,
+      "start": 69.03,
+      "word": "bus"
+    },
+    {
+      "conf": 0.835404,
+      "end": 69.805115,
+      "start": 69.33,
+      "word": "delivers"
+    },
+    {
+      "conf": 1.0,
+      "end": 70.29,
+      "start": 69.805115,
+      "word": "structured"
+    },
+    {
+      "conf": 1.0,
+      "end": 71.22,
+      "start": 70.29,
+      "word": "communications"
+    },
+    {
+      "conf": 1.0,
+      "end": 71.55,
+      "start": 71.37,
+      "word": "while"
+    },
+    {
+      "conf": 1.0,
+      "end": 71.67,
+      "start": 71.55,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 72.33,
+      "start": 71.67,
+      "word": "simulation"
+    },
+    {
+      "conf": 1.0,
+      "end": 72.69,
+      "start": 72.33,
+      "word": "engine"
+    },
+    {
+      "conf": 1.0,
+      "end": 73.29,
+      "start": 72.72,
+      "word": "advances"
+    },
+    {
+      "conf": 1.0,
+      "end": 73.74,
+      "start": 73.29,
+      "word": "time"
+    },
+    {
+      "conf": 1.0,
+      "end": 73.89,
+      "start": 73.74,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 74.52,
+      "start": 73.89,
+      "word": "enforces"
+    },
+    {
+      "conf": 1.0,
+      "end": 74.67,
+      "start": 74.52,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 75.21,
+      "start": 74.67,
+      "word": "environment"
+    },
+    {
+      "conf": 1.0,
+      "end": 75.69,
+      "start": 75.21,
+      "word": "rules"
+    },
+    {
+      "conf": 1.0,
+      "end": 76.98,
+      "start": 76.2,
+      "word": "importantly"
+    },
+    {
+      "conf": 1.0,
+      "end": 77.34,
+      "start": 77.16,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 77.7,
+      "start": 77.34,
+      "word": "engine"
+    },
+    {
+      "conf": 1.0,
+      "end": 77.91,
+      "start": 77.7,
+      "word": "does"
+    },
+    {
+      "conf": 1.0,
+      "end": 78.27,
+      "start": 77.91,
+      "word": "not"
+    },
+    {
+      "conf": 0.756582,
+      "end": 78.66,
+      "start": 78.27,
+      "word": "choose"
+    },
+    {
+      "conf": 1.0,
+      "end": 79.08,
+      "start": 78.66,
+      "word": "every"
+    },
+    {
+      "conf": 1.0,
+      "end": 79.5,
+      "start": 79.08,
+      "word": "action"
+    },
+    {
+      "conf": 1.0,
+      "end": 79.65,
+      "start": 79.5,
+      "word": "on"
+    },
+    {
+      "conf": 1.0,
+      "end": 80.04,
+      "start": 79.65,
+      "word": "behalf"
+    },
+    {
+      "conf": 1.0,
+      "end": 80.16,
+      "start": 80.04,
+      "word": "of"
+    },
+    {
+      "conf": 1.0,
+      "end": 80.25,
+      "start": 80.16,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 80.82,
+      "start": 80.25,
+      "word": "drones"
+    },
+    {
+      "conf": 1.0,
+      "end": 81.96,
+      "start": 81.72,
+      "word": "let's"
+    },
+    {
+      "conf": 1.0,
+      "end": 82.2,
+      "start": 81.96,
+      "word": "start"
+    },
+    {
+      "conf": 1.0,
+      "end": 82.26,
+      "start": 82.2,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 83.04,
+      "start": 82.26,
+      "word": "demonstration"
+    },
+    {
+      "conf": 1.0,
+      "end": 83.88,
+      "start": 83.7,
+      "word": "as"
+    },
+    {
+      "conf": 1.0,
+      "end": 84.0,
+      "start": 83.88,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 84.63,
+      "start": 84.0,
+      "word": "simulation"
+    },
+    {
+      "conf": 1.0,
+      "end": 85.14,
+      "start": 84.63,
+      "word": "runs"
+    },
+    {
+      "conf": 1.0,
+      "end": 85.38,
+      "start": 85.26,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 85.74,
+      "start": 85.38,
+      "word": "drone"
+    },
+    {
+      "conf": 1.0,
+      "end": 86.16,
+      "start": 85.74,
+      "word": "agents"
+    },
+    {
+      "conf": 1.0,
+      "end": 86.52,
+      "start": 86.16,
+      "word": "begin"
+    },
+    {
+      "conf": 1.0,
+      "end": 87.09,
+      "start": 86.52,
+      "word": "exploring"
+    },
+    {
+      "conf": 1.0,
+      "end": 87.42,
+      "start": 87.09,
+      "word": "different"
+    },
+    {
+      "conf": 1.0,
+      "end": 87.99,
+      "start": 87.42,
+      "word": "areas"
+    },
+    {
+      "conf": 1.0,
+      "end": 88.53,
+      "start": 88.38,
+      "word": "they"
+    },
+    {
+      "conf": 1.0,
+      "end": 88.98,
+      "start": 88.53,
+      "word": "discover"
+    },
+    {
+      "conf": 1.0,
+      "end": 89.55,
+      "start": 88.98,
+      "word": "accessible"
+    },
+    {
+      "conf": 0.654179,
+      "end": 90.12,
+      "start": 89.55,
+      "word": "cells"
+    },
+    {
+      "conf": 1.0,
+      "end": 90.69,
+      "start": 90.3,
+      "word": "update"
+    },
+    {
+      "conf": 1.0,
+      "end": 90.81,
+      "start": 90.69,
+      "word": "their"
+    },
+    {
+      "conf": 1.0,
+      "end": 91.14,
+      "start": 90.81,
+      "word": "local"
+    },
+    {
+      "conf": 1.0,
+      "end": 91.65,
+      "start": 91.14,
+      "word": "knowledge"
+    },
+    {
+      "conf": 1.0,
+      "end": 92.01,
+      "start": 91.83,
+      "word": "and"
+    },
+    {
+      "conf": 0.793358,
+      "end": 92.28,
+      "start": 92.01,
+      "word": "move"
+    },
+    {
+      "conf": 1.0,
+      "end": 92.55,
+      "start": 92.286196,
+      "word": "toward"
+    },
+    {
+      "conf": 1.0,
+      "end": 93.21,
+      "start": 92.55,
+      "word": "locations"
+    },
+    {
+      "conf": 1.0,
+      "end": 93.39,
+      "start": 93.21,
+      "word": "that"
+    },
+    {
+      "conf": 1.0,
+      "end": 93.66,
+      "start": 93.39,
+      "word": "still"
+    },
+    {
+      "conf": 0.559249,
+      "end": 93.925503,
+      "start": 93.66,
+      "word": "needs"
+    },
+    {
+      "conf": 1.0,
+      "end": 94.44,
+      "start": 93.925503,
+      "word": "searching"
+    },
+    {
+      "conf": 1.0,
+      "end": 95.04,
+      "start": 94.92,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 95.4,
+      "start": 95.04,
+      "word": "map"
+    },
+    {
+      "conf": 0.753858,
+      "end": 95.91,
+      "start": 95.4,
+      "word": "displays"
+    },
+    {
+      "conf": 0.753858,
+      "end": 96.0,
+      "start": 95.91,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 96.57,
+      "start": 96.03,
+      "word": "progress"
+    },
+    {
+      "conf": 1.0,
+      "end": 96.66,
+      "start": 96.57,
+      "word": "of"
+    },
+    {
+      "conf": 1.0,
+      "end": 96.75,
+      "start": 96.66,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 97.05,
+      "start": 96.75,
+      "word": "whole"
+    },
+    {
+      "conf": 1.0,
+      "end": 97.62,
+      "start": 97.05,
+      "word": "system"
+    },
+    {
+      "conf": 1.0,
+      "end": 97.98,
+      "start": 97.71,
+      "word": "while"
+    },
+    {
+      "conf": 1.0,
+      "end": 98.25,
+      "start": 98.01,
+      "word": "each"
+    },
+    {
+      "conf": 1.0,
+      "end": 98.64,
+      "start": 98.28,
+      "word": "agent"
+    },
+    {
+      "conf": 0.907346,
+      "end": 98.88,
+      "start": 98.64,
+      "word": "makes"
+    },
+    {
+      "conf": 1.0,
+      "end": 99.48,
+      "start": 98.882783,
+      "word": "decisions"
+    },
+    {
+      "conf": 1.0,
+      "end": 99.69,
+      "start": 99.48,
+      "word": "from"
+    },
+    {
+      "conf": 0.573864,
+      "end": 99.81,
+      "start": 99.69,
+      "word": "its"
+    },
+    {
+      "conf": 1.0,
+      "end": 100.08,
+      "start": 99.81,
+      "word": "own"
+    },
+    {
+      "conf": 1.0,
+      "end": 100.86,
+      "start": 100.08,
+      "word": "observations"
+    },
+    {
+      "conf": 1.0,
+      "end": 101.04,
+      "start": 100.86,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 101.49,
+      "start": 101.04,
+      "word": "received"
+    },
+    {
+      "conf": 1.0,
+      "end": 102.12,
+      "start": 101.49,
+      "word": "messages"
+    },
+    {
+      "conf": 1.0,
+      "end": 102.84,
+      "start": 102.6,
+      "word": "this"
+    },
+    {
+      "conf": 1.0,
+      "end": 103.38,
+      "start": 102.84,
+      "word": "distinction"
+    },
+    {
+      "conf": 1.0,
+      "end": 103.5,
+      "start": 103.38,
+      "word": "is"
+    },
+    {
+      "conf": 1.0,
+      "end": 104.19,
+      "start": 103.5,
+      "word": "important"
+    },
+    {
+      "conf": 1.0,
+      "end": 104.58,
+      "start": 104.25,
+      "word": "because"
+    },
+    {
+      "conf": 1.0,
+      "end": 104.73,
+      "start": 104.58,
+      "word": "the"
+    },
+    {
+      "conf": 0.857892,
+      "end": 105.12,
+      "start": 104.73,
+      "word": "agents"
+    },
+    {
+      "conf": 1.0,
+      "end": 105.27,
+      "start": 105.12,
+      "word": "do"
+    },
+    {
+      "conf": 1.0,
+      "end": 105.6,
+      "start": 105.27,
+      "word": "not"
+    },
+    {
+      "conf": 1.0,
+      "end": 106.05,
+      "start": 105.6,
+      "word": "begin"
+    },
+    {
+      "conf": 1.0,
+      "end": 106.2,
+      "start": 106.05,
+      "word": "with"
+    },
+    {
+      "conf": 1.0,
+      "end": 106.68,
+      "start": 106.2,
+      "word": "complete"
+    },
+    {
+      "conf": 1.0,
+      "end": 107.13,
+      "start": 106.68,
+      "word": "knowledge"
+    },
+    {
+      "conf": 1.0,
+      "end": 107.22,
+      "start": 107.13,
+      "word": "of"
+    },
+    {
+      "conf": 1.0,
+      "end": 107.31,
+      "start": 107.22,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 107.88,
+      "start": 107.31,
+      "word": "disaster"
+    },
+    {
+      "conf": 1.0,
+      "end": 108.3,
+      "start": 107.88,
+      "word": "area"
+    },
+    {
+      "conf": 1.0,
+      "end": 109.56,
+      "start": 109.29,
+      "word": "now"
+    },
+    {
+      "conf": 1.0,
+      "end": 109.74,
+      "start": 109.56,
+      "word": "look"
+    },
+    {
+      "conf": 1.0,
+      "end": 109.8,
+      "start": 109.74,
+      "word": "at"
+    },
+    {
+      "conf": 1.0,
+      "end": 109.89,
+      "start": 109.8,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 110.67,
+      "start": 109.89,
+      "word": "negotiation"
+    },
+    {
+      "conf": 1.0,
+      "end": 111.27,
+      "start": 110.67,
+      "word": "process"
+    },
+    {
+      "conf": 1.0,
+      "end": 111.96,
+      "start": 111.78,
+      "word": "when"
+    },
+    {
+      "conf": 1.0,
+      "end": 112.02,
+      "start": 111.96,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 112.44,
+      "start": 112.02,
+      "word": "sector"
+    },
+    {
+      "conf": 1.0,
+      "end": 112.74,
+      "start": 112.44,
+      "word": "needs"
+    },
+    {
+      "conf": 1.0,
+      "end": 112.83,
+      "start": 112.74,
+      "word": "to"
+    },
+    {
+      "conf": 1.0,
+      "end": 112.95,
+      "start": 112.83,
+      "word": "be"
+    },
+    {
+      "conf": 1.0,
+      "end": 113.52,
+      "start": 112.95,
+      "word": "searched"
+    },
+    {
+      "conf": 0.552018,
+      "end": 113.875613,
+      "start": 113.67,
+      "word": "it's"
+    },
+    {
+      "conf": 1.0,
+      "end": 114.3,
+      "start": 113.875613,
+      "word": "sector"
+    },
+    {
+      "conf": 1.0,
+      "end": 114.69,
+      "start": 114.3,
+      "word": "agent"
+    },
+    {
+      "conf": 1.0,
+      "end": 115.08,
+      "start": 114.72,
+      "word": "issues"
+    },
+    {
+      "conf": 1.0,
+      "end": 115.14,
+      "start": 115.08,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 115.5,
+      "start": 115.14,
+      "word": "call"
+    },
+    {
+      "conf": 1.0,
+      "end": 115.65,
+      "start": 115.5,
+      "word": "for"
+    },
+    {
+      "conf": 1.0,
+      "end": 116.4,
+      "start": 115.65,
+      "word": "proposals"
+    },
+    {
+      "conf": 1.0,
+      "end": 117.36,
+      "start": 116.85,
+      "word": "available"
+    },
+    {
+      "conf": 1.0,
+      "end": 117.78,
+      "start": 117.36,
+      "word": "drones"
+    },
+    {
+      "conf": 1.0,
+      "end": 118.41,
+      "start": 117.78,
+      "word": "evaluate"
+    },
+    {
+      "conf": 1.0,
+      "end": 118.53,
+      "start": 118.41,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 119.07,
+      "start": 118.53,
+      "word": "assignment"
+    },
+    {
+      "conf": 1.0,
+      "end": 119.4,
+      "start": 119.07,
+      "word": "based"
+    },
+    {
+      "conf": 1.0,
+      "end": 119.52,
+      "start": 119.4,
+      "word": "on"
+    },
+    {
+      "conf": 1.0,
+      "end": 119.64,
+      "start": 119.52,
+      "word": "their"
+    },
+    {
+      "conf": 1.0,
+      "end": 120.03,
+      "start": 119.64,
+      "word": "current"
+    },
+    {
+      "conf": 1.0,
+      "end": 120.51,
+      "start": 120.03,
+      "word": "position"
+    },
+    {
+      "conf": 1.0,
+      "end": 120.63,
+      "start": 120.51,
+      "word": "and"
+    },
+    {
+      "conf": 0.80613,
+      "end": 121.23,
+      "start": 120.63,
+      "word": "workload"
+    },
+    {
+      "conf": 1.0,
+      "end": 121.65,
+      "start": 121.38,
+      "word": "then"
+    },
+    {
+      "conf": 1.0,
+      "end": 122.1,
+      "start": 121.65,
+      "word": "submit"
+    },
+    {
+      "conf": 1.0,
+      "end": 122.61,
+      "start": 122.13,
+      "word": "bids"
+    },
+    {
+      "conf": 1.0,
+      "end": 123.21,
+      "start": 123.09,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 123.63,
+      "start": 123.21,
+      "word": "sector"
+    },
+    {
+      "conf": 1.0,
+      "end": 123.99,
+      "start": 123.63,
+      "word": "agent"
+    },
+    {
+      "conf": 1.0,
+      "end": 124.47,
+      "start": 123.99,
+      "word": "accepts"
+    },
+    {
+      "conf": 1.0,
+      "end": 124.56,
+      "start": 124.47,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 125.01,
+      "start": 124.56,
+      "word": "suitable"
+    },
+    {
+      "conf": 1.0,
+      "end": 125.64,
+      "start": 125.01,
+      "word": "proposal"
+    },
+    {
+      "conf": 1.0,
+      "end": 125.85,
+      "start": 125.7,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 126.33,
+      "start": 125.85,
+      "word": "rejects"
+    },
+    {
+      "conf": 1.0,
+      "end": 126.51,
+      "start": 126.33,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 126.96,
+      "start": 126.51,
+      "word": "others"
+    },
+    {
+      "conf": 1.0,
+      "end": 127.71,
+      "start": 127.41,
+      "word": "this"
+    },
+    {
+      "conf": 1.0,
+      "end": 127.89,
+      "start": 127.71,
+      "word": "is"
+    },
+    {
+      "conf": 1.0,
+      "end": 128.01,
+      "start": 127.89,
+      "word": "an"
+    },
+    {
+      "conf": 1.0,
+      "end": 128.85,
+      "start": 128.01,
+      "word": "implementation"
+    },
+    {
+      "conf": 1.0,
+      "end": 128.97,
+      "start": 128.85,
+      "word": "of"
+    },
+    {
+      "conf": 1.0,
+      "end": 129.09,
+      "start": 128.97,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 129.75,
+      "start": 129.12,
+      "word": "contract"
+    },
+    {
+      "conf": 1.0,
+      "end": 130.05,
+      "start": 129.78,
+      "word": "net"
+    },
+    {
+      "conf": 1.0,
+      "end": 130.71,
+      "start": 130.05,
+      "word": "protocol"
+    },
+    {
+      "conf": 1.0,
+      "end": 131.46,
+      "start": 131.13,
+      "word": "rather"
+    },
+    {
+      "conf": 1.0,
+      "end": 131.64,
+      "start": 131.46,
+      "word": "than"
+    },
+    {
+      "conf": 1.0,
+      "end": 132.12,
+      "start": 131.64,
+      "word": "receiving"
+    },
+    {
+      "conf": 1.0,
+      "end": 132.51,
+      "start": 132.12,
+      "word": "fixed"
+    },
+    {
+      "conf": 1.0,
+      "end": 133.11,
+      "start": 132.51,
+      "word": "commands"
+    },
+    {
+      "conf": 1.0,
+      "end": 133.71,
+      "start": 133.29,
+      "word": "agents"
+    },
+    {
+      "conf": 1.0,
+      "end": 134.43,
+      "start": 133.71,
+      "word": "communicate"
+    },
+    {
+      "conf": 1.0,
+      "end": 134.58,
+      "start": 134.43,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 135.3,
+      "start": 134.58,
+      "word": "negotiate"
+    },
+    {
+      "conf": 1.0,
+      "end": 135.42,
+      "start": 135.3,
+      "word": "to"
+    },
+    {
+      "conf": 1.0,
+      "end": 136.05,
+      "start": 135.42,
+      "word": "coordinate"
+    },
+    {
+      "conf": 1.0,
+      "end": 136.23,
+      "start": 136.05,
+      "word": "their"
+    },
+    {
+      "conf": 1.0,
+      "end": 136.62,
+      "start": 136.23,
+      "word": "work"
+    },
+    {
+      "conf": 1.0,
+      "end": 138.15,
+      "start": 137.64,
+      "word": "next"
+    },
+    {
+      "conf": 1.0,
+      "end": 138.42,
+      "start": 138.24,
+      "word": "we"
+    },
+    {
+      "conf": 1.0,
+      "end": 138.75,
+      "start": 138.42,
+      "word": "test"
+    },
+    {
+      "conf": 1.0,
+      "end": 138.93,
+      "start": 138.75,
+      "word": "what"
+    },
+    {
+      "conf": 1.0,
+      "end": 139.32,
+      "start": 138.93,
+      "word": "happens"
+    },
+    {
+      "conf": 1.0,
+      "end": 139.5,
+      "start": 139.32,
+      "word": "when"
+    },
+    {
+      "conf": 1.0,
+      "end": 139.56,
+      "start": 139.5,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 139.95,
+      "start": 139.56,
+      "word": "drone"
+    },
+    {
+      "conf": 1.0,
+      "end": 140.61,
+      "start": 139.95,
+      "word": "fails"
+    },
+    {
+      "conf": 1.0,
+      "end": 141.21,
+      "start": 141.09,
+      "word": "i"
+    },
+    {
+      "conf": 1.0,
+      "end": 141.72,
+      "start": 141.21,
+      "word": "disable"
+    },
+    {
+      "conf": 1.0,
+      "end": 141.78,
+      "start": 141.72,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 142.14,
+      "start": 141.78,
+      "word": "drone"
+    },
+    {
+      "conf": 1.0,
+      "end": 142.29,
+      "start": 142.14,
+      "word": "that"
+    },
+    {
+      "conf": 1.0,
+      "end": 142.38,
+      "start": 142.29,
+      "word": "is"
+    },
+    {
+      "conf": 1.0,
+      "end": 143.1,
+      "start": 142.38,
+      "word": "responsible"
+    },
+    {
+      "conf": 1.0,
+      "end": 143.28,
+      "start": 143.1,
+      "word": "for"
+    },
+    {
+      "conf": 1.0,
+      "end": 143.4,
+      "start": 143.28,
+      "word": "an"
+    },
+    {
+      "conf": 1.0,
+      "end": 144.06,
+      "start": 143.43,
+      "word": "unfinished"
+    },
+    {
+      "conf": 1.0,
+      "end": 144.6,
+      "start": 144.06,
+      "word": "sector"
+    },
+    {
+      "conf": 1.0,
+      "end": 145.14,
+      "start": 145.02,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 145.65,
+      "start": 145.14,
+      "word": "disabled"
+    },
+    {
+      "conf": 0.690452,
+      "end": 146.01,
+      "start": 145.65,
+      "word": "agent"
+    },
+    {
+      "conf": 1.0,
+      "end": 146.43,
+      "start": 146.019287,
+      "word": "stops"
+    },
+    {
+      "conf": 1.0,
+      "end": 147.24,
+      "start": 146.43,
+      "word": "participating"
+    },
+    {
+      "conf": 1.0,
+      "end": 147.93,
+      "start": 147.69,
+      "word": "it's"
+    },
+    {
+      "conf": 1.0,
+      "end": 148.5,
+      "start": 147.93,
+      "word": "unfinished"
+    },
+    {
+      "conf": 1.0,
+      "end": 148.95,
+      "start": 148.53,
+      "word": "task"
+    },
+    {
+      "conf": 1.0,
+      "end": 149.07,
+      "start": 148.95,
+      "word": "is"
+    },
+    {
+      "conf": 1.0,
+      "end": 149.64,
+      "start": 149.07,
+      "word": "released"
+    },
+    {
+      "conf": 1.0,
+      "end": 150.0,
+      "start": 149.79,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 150.27,
+      "start": 150.0,
+      "word": "other"
+    },
+    {
+      "conf": 1.0,
+      "end": 150.66,
+      "start": 150.27,
+      "word": "agents"
+    },
+    {
+      "conf": 1.0,
+      "end": 150.78,
+      "start": 150.66,
+      "word": "are"
+    },
+    {
+      "conf": 1.0,
+      "end": 151.23,
+      "start": 150.78,
+      "word": "invited"
+    },
+    {
+      "conf": 1.0,
+      "end": 151.35,
+      "start": 151.23,
+      "word": "to"
+    },
+    {
+      "conf": 1.0,
+      "end": 151.77,
+      "start": 151.35,
+      "word": "submit"
+    },
+    {
+      "conf": 1.0,
+      "end": 152.01,
+      "start": 151.8,
+      "word": "new"
+    },
+    {
+      "conf": 1.0,
+      "end": 152.73,
+      "start": 152.01,
+      "word": "proposals"
+    },
+    {
+      "conf": 1.0,
+      "end": 153.57,
+      "start": 153.21,
+      "word": "another"
+    },
+    {
+      "conf": 1.0,
+      "end": 153.93,
+      "start": 153.57,
+      "word": "drone"
+    },
+    {
+      "conf": 1.0,
+      "end": 154.35,
+      "start": 153.93,
+      "word": "accepts"
+    },
+    {
+      "conf": 1.0,
+      "end": 154.5,
+      "start": 154.35,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 155.04,
+      "start": 154.5,
+      "word": "assignment"
+    },
+    {
+      "conf": 1.0,
+      "end": 155.28,
+      "start": 155.13,
+      "word": "and"
+    },
+    {
+      "conf": 0.917983,
+      "end": 155.91,
+      "start": 155.28,
+      "word": "continues"
+    },
+    {
+      "conf": 1.0,
+      "end": 156.0,
+      "start": 155.91,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 156.51,
+      "start": 156.0,
+      "word": "search"
+    },
+    {
+      "conf": 1.0,
+      "end": 157.29,
+      "start": 156.96,
+      "word": "watch"
+    },
+    {
+      "conf": 1.0,
+      "end": 157.44,
+      "start": 157.29,
+      "word": "the"
+    },
+    {
+      "conf": 0.402791,
+      "end": 157.68,
+      "start": 157.44,
+      "word": "t"
+    },
+    {
+      "conf": 1.0,
+      "end": 157.89,
+      "start": 157.68,
+      "word": "ask"
+    },
+    {
+      "conf": 1.0,
+      "end": 158.46,
+      "start": 157.89,
+      "word": "ownership"
+    },
+    {
+      "conf": 1.0,
+      "end": 158.61,
+      "start": 158.46,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 159.03,
+      "start": 158.61,
+      "word": "message"
+    },
+    {
+      "conf": 1.0,
+      "end": 159.33,
+      "start": 159.03,
+      "word": "log"
+    },
+    {
+      "conf": 1.0,
+      "end": 159.9,
+      "start": 159.33,
+      "word": "change"
+    },
+    {
+      "conf": 1.0,
+      "end": 160.38,
+      "start": 160.11,
+      "word": "this"
+    },
+    {
+      "conf": 1.0,
+      "end": 161.04,
+      "start": 160.38,
+      "word": "demonstrates"
+    },
+    {
+      "conf": 1.0,
+      "end": 161.4,
+      "start": 161.04,
+      "word": "fault"
+    },
+    {
+      "conf": 1.0,
+      "end": 162.03,
+      "start": 161.43,
+      "word": "tolerance"
+    },
+    {
+      "conf": 1.0,
+      "end": 162.21,
+      "start": 162.03,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 162.6,
+      "start": 162.21,
+      "word": "self"
+    },
+    {
+      "conf": 1.0,
+      "end": 163.47,
+      "start": 162.6,
+      "word": "organization"
+    },
+    {
+      "conf": 1.0,
+      "end": 163.89,
+      "start": 163.8,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 164.19,
+      "start": 163.89,
+      "word": "group"
+    },
+    {
+      "conf": 1.0,
+      "end": 164.85,
+      "start": 164.19,
+      "word": "continues"
+    },
+    {
+      "conf": 1.0,
+      "end": 165.36,
+      "start": 164.85,
+      "word": "working"
+    },
+    {
+      "conf": 1.0,
+      "end": 165.75,
+      "start": 165.39,
+      "word": "even"
+    },
+    {
+      "conf": 1.0,
+      "end": 165.93,
+      "start": 165.75,
+      "word": "when"
+    },
+    {
+      "conf": 1.0,
+      "end": 166.23,
+      "start": 165.93,
+      "word": "one"
+    },
+    {
+      "conf": 1.0,
+      "end": 166.56,
+      "start": 166.23,
+      "word": "member"
+    },
+    {
+      "conf": 1.0,
+      "end": 166.98,
+      "start": 166.56,
+      "word": "becomes"
+    },
+    {
+      "conf": 1.0,
+      "end": 167.73,
+      "start": 166.98,
+      "word": "unavailable"
+    },
+    {
+      "conf": 1.0,
+      "end": 168.48,
+      "start": 168.3,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 168.87,
+      "start": 168.48,
+      "word": "agent"
+    },
+    {
+      "conf": 1.0,
+      "end": 169.5,
+      "start": 168.87,
+      "word": "inspector"
+    },
+    {
+      "conf": 1.0,
+      "end": 169.8,
+      "start": 169.5,
+      "word": "helps"
+    },
+    {
+      "conf": 1.0,
+      "end": 170.28,
+      "start": 169.8,
+      "word": "explain"
+    },
+    {
+      "conf": 1.0,
+      "end": 170.49,
+      "start": 170.28,
+      "word": "what"
+    },
+    {
+      "conf": 1.0,
+      "end": 170.61,
+      "start": 170.49,
+      "word": "is"
+    },
+    {
+      "conf": 1.0,
+      "end": 171.06,
+      "start": 170.61,
+      "word": "happening"
+    },
+    {
+      "conf": 1.0,
+      "end": 171.54,
+      "start": 171.06,
+      "word": "behind"
+    },
+    {
+      "conf": 1.0,
+      "end": 171.66,
+      "start": 171.54,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 172.32,
+      "start": 171.66,
+      "word": "animation"
+    },
+    {
+      "conf": 1.0,
+      "end": 172.86,
+      "start": 172.68,
+      "word": "we"
+    },
+    {
+      "conf": 1.0,
+      "end": 173.01,
+      "start": 172.86,
+      "word": "can"
+    },
+    {
+      "conf": 0.822618,
+      "end": 173.46,
+      "start": 173.01,
+      "word": "examine"
+    },
+    {
+      "conf": 0.634879,
+      "end": 173.52,
+      "start": 173.46,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 173.94,
+      "start": 173.52,
+      "word": "drones"
+    },
+    {
+      "conf": 1.0,
+      "end": 174.36,
+      "start": 173.94,
+      "word": "current"
+    },
+    {
+      "conf": 1.0,
+      "end": 175.02,
+      "start": 174.36,
+      "word": "assignment"
+    },
+    {
+      "conf": 1.0,
+      "end": 176.1,
+      "start": 175.14,
+      "word": "observations"
+    },
+    {
+      "conf": 1.0,
+      "end": 176.94,
+      "start": 176.16,
+      "word": "decisions"
+    },
+    {
+      "conf": 1.0,
+      "end": 177.18,
+      "start": 177.0,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 177.75,
+      "start": 177.18,
+      "word": "exchanged"
+    },
+    {
+      "conf": 1.0,
+      "end": 178.38,
+      "start": 177.75,
+      "word": "messages"
+    },
+    {
+      "conf": 1.0,
+      "end": 178.89,
+      "start": 178.8,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 179.64,
+      "start": 178.89,
+      "word": "communication"
+    },
+    {
+      "conf": 1.0,
+      "end": 180.0,
+      "start": 179.64,
+      "word": "panel"
+    },
+    {
+      "conf": 1.0,
+      "end": 180.45,
+      "start": 180.0,
+      "word": "provides"
+    },
+    {
+      "conf": 1.0,
+      "end": 180.9,
+      "start": 180.45,
+      "word": "evidence"
+    },
+    {
+      "conf": 1.0,
+      "end": 181.02,
+      "start": 180.9,
+      "word": "of"
+    },
+    {
+      "conf": 1.0,
+      "end": 181.8,
+      "start": 181.02,
+      "word": "proposals"
+    },
+    {
+      "conf": 1.0,
+      "end": 182.46,
+      "start": 181.92,
+      "word": "accepted"
+    },
+    {
+      "conf": 1.0,
+      "end": 183.03,
+      "start": 182.46,
+      "word": "tasks"
+    },
+    {
+      "conf": 1.0,
+      "end": 183.27,
+      "start": 183.06,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 183.6,
+      "start": 183.27,
+      "word": "shared"
+    },
+    {
+      "conf": 1.0,
+      "end": 184.35,
+      "start": 183.6,
+      "word": "discoveries"
+    },
+    {
+      "conf": 1.0,
+      "end": 184.98,
+      "start": 184.71,
+      "word": "these"
+    },
+    {
+      "conf": 1.0,
+      "end": 185.52,
+      "start": 184.98,
+      "word": "traces"
+    },
+    {
+      "conf": 1.0,
+      "end": 185.82,
+      "start": 185.52,
+      "word": "allow"
+    },
+    {
+      "conf": 1.0,
+      "end": 185.94,
+      "start": 185.82,
+      "word": "us"
+    },
+    {
+      "conf": 1.0,
+      "end": 186.06,
+      "start": 185.94,
+      "word": "to"
+    },
+    {
+      "conf": 1.0,
+      "end": 186.63,
+      "start": 186.06,
+      "word": "explain"
+    },
+    {
+      "conf": 1.0,
+      "end": 186.69,
+      "start": 186.63,
+      "word": "the"
+    },
+    {
+      "conf": 0.587675,
+      "end": 187.14,
+      "start": 186.69,
+      "word": "systems"
+    },
+    {
+      "conf": 1.0,
+      "end": 187.86,
+      "start": 187.14,
+      "word": "behavior"
+    },
+    {
+      "conf": 1.0,
+      "end": 188.28,
+      "start": 187.92,
+      "word": "rather"
+    },
+    {
+      "conf": 0.808358,
+      "end": 188.4,
+      "start": 188.28,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 188.85,
+      "start": 188.46,
+      "word": "treating"
+    },
+    {
+      "conf": 1.0,
+      "end": 188.94,
+      "start": 188.85,
+      "word": "it"
+    },
+    {
+      "conf": 1.0,
+      "end": 189.09,
+      "start": 188.94,
+      "word": "as"
+    },
+    {
+      "conf": 1.0,
+      "end": 189.15,
+      "start": 189.09,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 189.45,
+      "start": 189.15,
+      "word": "black"
+    },
+    {
+      "conf": 1.0,
+      "end": 189.96,
+      "start": 189.45,
+      "word": "box"
+    },
+    {
+      "conf": 1.0,
+      "end": 191.07,
+      "start": 190.5,
+      "word": "finally"
+    },
+    {
+      "conf": 1.0,
+      "end": 191.37,
+      "start": 191.16,
+      "word": "we"
+    },
+    {
+      "conf": 1.0,
+      "end": 191.82,
+      "start": 191.37,
+      "word": "inspect"
+    },
+    {
+      "conf": 1.0,
+      "end": 191.91,
+      "start": 191.82,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 192.54,
+      "start": 191.91,
+      "word": "performance"
+    },
+    {
+      "conf": 1.0,
+      "end": 193.23,
+      "start": 192.54,
+      "word": "indicators"
+    },
+    {
+      "conf": 1.0,
+      "end": 193.71,
+      "start": 193.53,
+      "word": "how"
+    },
+    {
+      "conf": 1.0,
+      "end": 193.95,
+      "start": 193.71,
+      "word": "much"
+    },
+    {
+      "conf": 1.0,
+      "end": 194.34,
+      "start": 193.95,
+      "word": "area"
+    },
+    {
+      "conf": 1.0,
+      "end": 194.52,
+      "start": 194.37,
+      "word": "has"
+    },
+    {
+      "conf": 1.0,
+      "end": 194.67,
+      "start": 194.52,
+      "word": "been"
+    },
+    {
+      "conf": 1.0,
+      "end": 195.33,
+      "start": 194.67,
+      "word": "explored"
+    },
+    {
+      "conf": 1.0,
+      "end": 195.69,
+      "start": 195.54,
+      "word": "how"
+    },
+    {
+      "conf": 1.0,
+      "end": 195.9,
+      "start": 195.69,
+      "word": "many"
+    },
+    {
+      "conf": 1.0,
+      "end": 196.56,
+      "start": 195.9,
+      "word": "survivors"
+    },
+    {
+      "conf": 1.0,
+      "end": 196.68,
+      "start": 196.56,
+      "word": "were"
+    },
+    {
+      "conf": 1.0,
+      "end": 197.28,
+      "start": 196.68,
+      "word": "located"
+    },
+    {
+      "conf": 1.0,
+      "end": 197.7,
+      "start": 197.55,
+      "word": "how"
+    },
+    {
+      "conf": 1.0,
+      "end": 197.91,
+      "start": 197.7,
+      "word": "many"
+    },
+    {
+      "conf": 1.0,
+      "end": 198.42,
+      "start": 197.91,
+      "word": "sectors"
+    },
+    {
+      "conf": 1.0,
+      "end": 198.57,
+      "start": 198.42,
+      "word": "were"
+    },
+    {
+      "conf": 1.0,
+      "end": 199.2,
+      "start": 198.57,
+      "word": "completed"
+    },
+    {
+      "conf": 1.0,
+      "end": 199.59,
+      "start": 199.41,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 199.77,
+      "start": 199.59,
+      "word": "how"
+    },
+    {
+      "conf": 1.0,
+      "end": 200.01,
+      "start": 199.77,
+      "word": "much"
+    },
+    {
+      "conf": 1.0,
+      "end": 200.52,
+      "start": 200.01,
+      "word": "movement"
+    },
+    {
+      "conf": 1.0,
+      "end": 200.67,
+      "start": 200.52,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 201.45,
+      "start": 200.67,
+      "word": "communication"
+    },
+    {
+      "conf": 1.0,
+      "end": 201.54,
+      "start": 201.45,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 201.87,
+      "start": 201.54,
+      "word": "search"
+    },
+    {
+      "conf": 1.0,
+      "end": 202.5,
+      "start": 201.87,
+      "word": "required"
+    },
+    {
+      "conf": 1.0,
+      "end": 203.13,
+      "start": 202.86,
+      "word": "these"
+    },
+    {
+      "conf": 1.0,
+      "end": 203.58,
+      "start": 203.13,
+      "word": "measures"
+    },
+    {
+      "conf": 1.0,
+      "end": 203.82,
+      "start": 203.58,
+      "word": "help"
+    },
+    {
+      "conf": 1.0,
+      "end": 203.97,
+      "start": 203.82,
+      "word": "us"
+    },
+    {
+      "conf": 1.0,
+      "end": 204.57,
+      "start": 203.97,
+      "word": "evaluate"
+    },
+    {
+      "conf": 1.0,
+      "end": 204.66,
+      "start": 204.57,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 205.23,
+      "start": 204.66,
+      "word": "strengths"
+    },
+    {
+      "conf": 1.0,
+      "end": 205.41,
+      "start": 205.23,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 206.1,
+      "start": 205.41,
+      "word": "limitations"
+    },
+    {
+      "conf": 1.0,
+      "end": 206.22,
+      "start": 206.1,
+      "word": "of"
+    },
+    {
+      "conf": 1.0,
+      "end": 207.06,
+      "start": 206.22,
+      "word": "cooperation"
+    },
+    {
+      "conf": 1.0,
+      "end": 207.66,
+      "start": 207.57,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 208.23,
+      "start": 207.66,
+      "word": "successful"
+    },
+    {
+      "conf": 0.823363,
+      "end": 208.56,
+      "start": 208.23,
+      "word": "demons"
+    },
+    {
+      "conf": 1.0,
+      "end": 208.95,
+      "start": 208.56,
+      "word": "duration"
+    },
+    {
+      "conf": 1.0,
+      "end": 209.4,
+      "start": 208.95,
+      "word": "alone"
+    },
+    {
+      "conf": 1.0,
+      "end": 209.61,
+      "start": 209.4,
+      "word": "does"
+    },
+    {
+      "conf": 1.0,
+      "end": 209.94,
+      "start": 209.61,
+      "word": "not"
+    },
+    {
+      "conf": 1.0,
+      "end": 210.36,
+      "start": 209.94,
+      "word": "prove"
+    },
+    {
+      "conf": 1.0,
+      "end": 210.51,
+      "start": 210.36,
+      "word": "that"
+    },
+    {
+      "conf": 1.0,
+      "end": 210.6,
+      "start": 210.51,
+      "word": "the"
+    },
+    {
+      "conf": 1.0,
+      "end": 210.96,
+      "start": 210.6,
+      "word": "multi"
+    },
+    {
+      "conf": 1.0,
+      "end": 211.29,
+      "start": 210.96,
+      "word": "agent"
+    },
+    {
+      "conf": 0.799211,
+      "end": 211.71,
+      "start": 211.29,
+      "word": "approach"
+    },
+    {
+      "conf": 0.799211,
+      "end": 211.86,
+      "start": 211.71,
+      "word": "is"
+    },
+    {
+      "conf": 1.0,
+      "end": 212.34,
+      "start": 211.86,
+      "word": "always"
+    },
+    {
+      "conf": 1.0,
+      "end": 212.82,
+      "start": 212.34,
+      "word": "best"
+    },
+    {
+      "conf": 1.0,
+      "end": 213.69,
+      "start": 213.15,
+      "word": "controlled"
+    },
+    {
+      "conf": 1.0,
+      "end": 214.47,
+      "start": 213.69,
+      "word": "comparisons"
+    },
+    {
+      "conf": 1.0,
+      "end": 214.56,
+      "start": 214.47,
+      "word": "are"
+    },
+    {
+      "conf": 1.0,
+      "end": 214.95,
+      "start": 214.56,
+      "word": "needed"
+    },
+    {
+      "conf": 1.0,
+      "end": 215.07,
+      "start": 214.95,
+      "word": "for"
+    },
+    {
+      "conf": 1.0,
+      "end": 215.25,
+      "start": 215.07,
+      "word": "that"
+    },
+    {
+      "conf": 1.0,
+      "end": 215.91,
+      "start": 215.25,
+      "word": "conclusion"
+    },
+    {
+      "conf": 1.0,
+      "end": 216.93,
+      "start": 216.51,
+      "word": "swarm"
+    },
+    {
+      "conf": 1.0,
+      "end": 217.32,
+      "start": 216.93,
+      "word": "rescue"
+    },
+    {
+      "conf": 1.0,
+      "end": 217.98,
+      "start": 217.32,
+      "word": "demonstrates"
+    },
+    {
+      "conf": 1.0,
+      "end": 218.67,
+      "start": 217.98,
+      "word": "autonomy"
+    },
+    {
+      "conf": 1.0,
+      "end": 219.72,
+      "start": 218.82,
+      "word": "communication"
+    },
+    {
+      "conf": 1.0,
+      "end": 220.74,
+      "start": 219.81,
+      "word": "coordination"
+    },
+    {
+      "conf": 1.0,
+      "end": 221.85,
+      "start": 220.86,
+      "word": "negotiation"
+    },
+    {
+      "conf": 1.0,
+      "end": 222.18,
+      "start": 221.91,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 222.84,
+      "start": 222.18,
+      "word": "recovery"
+    },
+    {
+      "conf": 1.0,
+      "end": 223.02,
+      "start": 222.84,
+      "word": "in"
+    },
+    {
+      "conf": 1.0,
+      "end": 223.08,
+      "start": 223.02,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 223.59,
+      "start": 223.08,
+      "word": "changing"
+    },
+    {
+      "conf": 0.815397,
+      "end": 223.95,
+      "start": 223.59,
+      "word": "search"
+    },
+    {
+      "conf": 1.0,
+      "end": 224.4,
+      "start": 223.95,
+      "word": "task"
+    },
+    {
+      "conf": 1.0,
+      "end": 224.88,
+      "start": 224.73,
+      "word": "it"
+    },
+    {
+      "conf": 1.0,
+      "end": 225.24,
+      "start": 224.88,
+      "word": "shows"
+    },
+    {
+      "conf": 1.0,
+      "end": 225.39,
+      "start": 225.24,
+      "word": "how"
+    },
+    {
+      "conf": 1.0,
+      "end": 225.45,
+      "start": 225.39,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 226.11,
+      "start": 225.45,
+      "word": "society"
+    },
+    {
+      "conf": 1.0,
+      "end": 226.23,
+      "start": 226.11,
+      "word": "of"
+    },
+    {
+      "conf": 1.0,
+      "end": 226.77,
+      "start": 226.23,
+      "word": "software"
+    },
+    {
+      "conf": 1.0,
+      "end": 227.16,
+      "start": 226.77,
+      "word": "agents"
+    },
+    {
+      "conf": 1.0,
+      "end": 227.34,
+      "start": 227.16,
+      "word": "can"
+    },
+    {
+      "conf": 1.0,
+      "end": 228.06,
+      "start": 227.34,
+      "word": "collectively"
+    },
+    {
+      "conf": 1.0,
+      "end": 228.42,
+      "start": 228.06,
+      "word": "address"
+    },
+    {
+      "conf": 1.0,
+      "end": 228.48,
+      "start": 228.42,
+      "word": "a"
+    },
+    {
+      "conf": 1.0,
+      "end": 229.02,
+      "start": 228.48,
+      "word": "problem"
+    },
+    {
+      "conf": 1.0,
+      "end": 229.23,
+      "start": 229.02,
+      "word": "that"
+    },
+    {
+      "conf": 1.0,
+      "end": 229.53,
+      "start": 229.23,
+      "word": "no"
+    },
+    {
+      "conf": 1.0,
+      "end": 230.01,
+      "start": 229.53,
+      "word": "single"
+    },
+    {
+      "conf": 0.597989,
+      "end": 230.22,
+      "start": 230.01,
+      "word": "age"
+    },
+    {
+      "conf": 0.597989,
+      "end": 230.34,
+      "start": 230.22,
+      "word": "and"
+    },
+    {
+      "conf": 1.0,
+      "end": 230.52,
+      "start": 230.34,
+      "word": "can"
+    },
+    {
+      "conf": 1.0,
+      "end": 230.88,
+      "start": 230.52,
+      "word": "fully"
+    },
+    {
+      "conf": 1.0,
+      "end": 231.45,
+      "start": 230.88,
+      "word": "observe"
+    },
+    {
+      "conf": 1.0,
+      "end": 232.17,
+      "start": 231.87,
+      "word": "thank"
+    },
+    {
+      "conf": 1.0,
+      "end": 232.38,
+      "start": 232.17,
+      "word": "you"
+    }
+  ],
+  "chunks": [
+    "swarm rescue a decentralized multi agents system for cooperative search and rescue",
+    "during floods and other disasters finding people in unfamiliar areas is difficult search resources are limited conditions can change and separate teams may waste time covering the same places are project explores how autonomous software agents can cooperate to organize a search more effectively",
+    "swarm rescue is a simulation not a real drone control or emergency dispatch system the application represents a disaster area as a two dimensional grid some locations are blocked some have not been explored and survivors are hidden until an agent detects them virtual drones move through this environment",
+    "each drone has it's own position local observations assigned tasks and decision making logic no physical drones are required",
+    "the system has two main agent types drone agents explore the grid share information and located survivors sector agents manage search areas and invite drones to take available assignments a message bus delivers structured communications while the simulation engine advances time and enforces the environment rules",
+    "importantly the engine does not choose every action on behalf of the drones let's start a demonstration as the simulation runs the drone agents begin exploring different areas they discover accessible cells update their local knowledge and move toward locations that still needs searching the map displays the",
+    "progress of the whole system while each agent makes decisions from its own observations and received messages this distinction is important because the agents do not begin with complete knowledge of the disaster area",
+    "now look at the negotiation process when a sector needs to be searched it's sector agent issues a call for proposals available drones evaluate the assignment based on their current position and workload then submit bids the sector agent accepts a suitable proposal and rejects the others this is an implementation of the",
+    "contract net protocol rather than receiving fixed commands agents communicate and negotiate to coordinate their work",
+    "next we test what happens when a drone fails i disable a drone that is responsible for an unfinished sector the disabled agent stops participating it's unfinished task is released and other agents are invited to submit new proposals another drone accepts the assignment and continues the search watch the t",
+    "ask ownership and message log change this demonstrates fault tolerance and self organization the group continues working even when one member becomes unavailable",
+    "the agent inspector helps explain what is happening behind the animation we can examine a drones current assignment observations decisions and exchanged messages the communication panel provides evidence of proposals accepted tasks and shared discoveries these traces allow us to explain the systems behavior rather the",
+    "treating it as a black box finally we inspect the performance indicators how much area has been explored how many survivors were located how many sectors were completed and how much movement and communication the search required these measures help us evaluate the strengths and limitations of cooperation a successful demons",
+    "duration alone does not prove that the multi agent approach is always best controlled comparisons are needed for that conclusion",
+    "swarm rescue demonstrates autonomy communication coordination negotiation and recovery in a changing search task it shows how a society of software agents can collectively address a problem that no single age and can fully observe thank you"
+  ]
+}

@@ -6,7 +6,13 @@ import {
   Settings2,
   Shuffle,
 } from "lucide-react";
-import { agentColor, type Config, type Snapshot } from "../lib/types";
+import {
+  strategyNames,
+  type Strategy,
+  agentColor,
+  type Config,
+  type Snapshot,
+} from "../lib/types";
 
 interface Props {
   state: Snapshot;
@@ -61,6 +67,22 @@ export function ScenarioPanel({
         }}
         className="scenario-form"
       >
+        <label>
+          Cooperation strategy
+          <select
+            aria-label="Cooperation strategy"
+            value={form.strategy ?? "fixed"}
+            onChange={(e) =>
+              setForm({ ...form, strategy: e.target.value as Strategy })
+            }
+          >
+            {Object.entries(strategyNames).map(([id, label]) => (
+              <option key={id} value={id}>
+                {label}
+              </option>
+            ))}
+          </select>
+        </label>
         <label>
           Random seed <span className="field-hint">Reproducible</span>
           <input
@@ -200,8 +222,9 @@ export function ScenarioPanel({
         )}
       </div>
       <div className="sidebar-footer">
-        <span className="tiny-dot" /> Decentralized coordination
-        <p>Sector agents negotiate. Drones decide.</p>
+        <span className="tiny-dot" />{" "}
+        {strategyNames[state.config.strategy ?? "fixed"]}
+        <p>Apply strategy changes with Generate scenario.</p>
       </div>
     </aside>
   );

@@ -1,0 +1,31 @@
+[
+  {
+    "name": "metrics",
+    "seed": 42,
+    "strategy": "fixed",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "minimum_seconds": 32,
+    "final_tick": 148,
+    "evidence": {
+      "metrics": {
+        "tick": 148,
+        "time_seconds": 44.4,
+        "current_coverage": 100,
+        "coverage": 100,
+        "survivors_found": 8,
+        "survivors_total": 8,
+        "active_agents": 5,
+        "sectors_complete": 9,
+        "sectors_total": 9,
+        "distance": 529,
+        "messages": 733,
+        "recoveries": []
+      },
+      "completion_tick": 148
+    },
+    "browser_errors": []
+  }
+]

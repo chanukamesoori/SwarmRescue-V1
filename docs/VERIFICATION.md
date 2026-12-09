@@ -77,3 +77,54 @@ optional and no machine-specific browser path is embedded in the application.
 The backend suite emits one upstream Starlette warning that its httpx test-client
 adapter is deprecated. All assertions pass; migrating that test dependency can be
 handled separately. The runtime does not use TestClient.
+
+
+## Phase 4 evaluation verification
+
+Executed the full backend suite with 50 passing tests and one existing upstream
+TestClient deprecation warning. The six frontend tests, TypeScript check,
+production build and two existing Chromium integration tests passed. The browser
+tests started the actual local backend and frontend. Optional matplotlib 3.11.2
+was installed for scientific report generation. Chart export tests passed.
+
+Generated two five-seed, four-policy pilots, totaling 40 measured runs. Every
+paired initial geometry check passed, all realized environment hashes agreed
+within seeds, and no policy runtime errors occurred. Both pilots include JSON,
+CSV, summary statistics, and PNG/SVG comparison figures. The static comparison
+figure was visually inspected. Five unsuccessful independent failure runs remain
+in the exports and summaries. See EXPERIMENT_METHODOLOGY.md for interpretation.
+
+Phase 4 adds factory arguments and a coordination hook to the existing Simulation
+class. The default fixed implementation retains its existing execution path and
+seed-42 golden regression. Experimental strategies run in the headless framework.
+The Phase 5 research dashboard integration remains pending.
+
+## Phase 5 final integration
+
+Verified on 8 December 2026. The full backend suite passed 56 tests. The frontend
+suite passed eight tests, TypeScript checks passed, and the production build
+passed. The three Chromium integration tests passed against real FastAPI and Vite
+servers. They cover the original CNP/failure-recovery demonstration, dynamic
+communication/flood controls, adaptive strategy selection, the live BDI inspector,
+saved comparisons, a new measured four-policy job and CSV downloads. Desktop and
+390px mobile research screenshots were inspected with no horizontal page overflow.
+
+After adding failure-resolution columns to the browser CSV, all 13 API tests
+passed again. The repository launcher started both services successfully. Direct
+HTTP checks verified the frontend proxy, health endpoint, saved-pilot catalog and
+20-run failure CSV. The live run was left at fixed cooperation, seed 42, tick 0.
+The existing seed-42 completion and measurement regression remains in the passing
+backend suite. No test failure remains. One upstream Starlette/httpx TestClient
+deprecation warning remains. Windows startup and a fresh installation were not
+executed in this Linux session.
+
+The first permission-review attempt for backend integration tests timed out before
+execution. Its authorized retry succeeded. Chromium used the existing local
+executable override described earlier. No browser or dependency upgrade was needed
+for this phase. New frontend source was formatted using the already cached formatter.
+
+Updated README and DEMO_GUIDE describe the V2 tabs, four strategies, BDI view,
+events, batch settings, CSV exports and in-memory retention. Large comparisons
+can take time. One browser batch runs at a time, latest three completed results
+are retained until server restart, and independent agents have no failure takeover.
+The adaptive utility remains a transparent heuristic with measured pilot outcomes.

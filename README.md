@@ -169,5 +169,65 @@ http://127.0.0.1:8000/docs. One in-memory session is shared by all local tabs.
 - Single localhost session without authentication. The debug switch separates
   educational views, not permissions. Refresh preserves the backend run; restarting
   the backend resets it.
-- Independent/centralized baselines and comparative statistical evaluation are
-  future work. No superiority or real-world effectiveness claim is made.
+- The headless evaluation framework includes independent, centralized, fixed and
+  adaptive conditions. Included small pilots demonstrate the evaluation workflow.
+  Broader scientific conclusions require larger paired studies.
+
+## Dynamic environmental events
+
+Open Environmental events below the map to schedule flood expansion, obstacles,
+survivor reports, sector priorities and drone communication outages/restoration.
+Advance the simulation to execute them. See [dynamic environment](docs/DYNAMIC_ENVIRONMENT.md)
+for parameters, observation rules, recovery behavior and API examples.
+
+## Scientific evaluation
+
+Run four paired experimental conditions with the headless runner. It writes raw
+JSON, per-run/time-series/recovery CSVs, seed-level statistics and standalone PNG/SVG
+comparison charts. The included five-seed pilots are in experiments/results/.
+
+```bash
+.venv/bin/python -m pip install -r backend/requirements-experiments.txt
+PYTHONPATH=backend .venv/bin/python -m app.experiments.cli --size 30 --agents 5 --survivors 8 --obstacles 0.1 --seeds 42 43 44 --max-steps 1000 --output experiments/results/my-run
+```
+
+Add `--scenario experiments/failure-and-flood.json` for controlled events and failure.
+See [experimental methodology](docs/EXPERIMENT_METHODOLOGY.md) for policies, metrics,
+fairness constraints, incomplete-run handling, statistics and Windows commands.
+The adaptive policy is an experimental heuristic introduced for this evaluation.
+
+## V2 research dashboard
+
+Launch the application with `bash scripts/run-dev.sh` on Linux or
+`.\scripts\run-dev.ps1` in Windows PowerShell. Open http://127.0.0.1:5173.
+The existing two-terminal startup commands above also apply.
+
+- In Simulation, choose a cooperation strategy and click Generate scenario.
+  The active strategy appears beside the workspace tabs. Fixed cooperation is the
+  default. All four policies use the existing sensing, movement and BDI engine.
+- Select a drone to inspect its beliefs, eligible desires and priorities,
+  committed intention, planned route, decision explanation and reasoning cycle.
+  Adaptive agents also expose their bounded outcome-feedback value.
+- Use Environmental events for flood expansion, obstacles, survivor reports,
+  priority changes, communication interruption and restoration.
+- Open Experiments to view the measured static or failure-and-flood pilots.
+  Change the comparison metric, expand detailed statistics or individual runs,
+  and download CSV. Included pilot results come from Phase 4's actual runs.
+- Configure a new comparison with map, agent and survivor counts, density, seeds,
+  event scenario, step limit and repeats. Run all four strategies. Progress updates
+  while the server runs the batch in a worker thread. The live simulation session
+  remains separate from the batch. A completed batch is selected automatically.
+
+Browser batches allow one to five distinct seeds, one or two deterministic repeats
+and up to 1,000 steps. The failure-and-flood preset requires at least three agents.
+One batch runs at a time. The server retains the latest three local batch results
+in memory until restart. Save CSV before restarting. Saved Phase 4 pilots remain
+available from `experiments/results/`. The CLI supports larger/custom schedules
+and complete JSON/time-series/figure exports. Browser comparisons do not require
+matplotlib because their charts use the existing Recharts dependency.
+
+The independent strategy uses fixed sector partitions and has no failure takeover.
+Its message log can be empty. Centralized assignments come from the reported-map
+allocator. Fixed and adaptive strategies display the actual Contract Net exchanges.
+Adaptive cooperation is an explainable heuristic. Its performance advantage must
+be assessed from the measured comparisons and their sample sizes.

@@ -1,0 +1,9 @@
+{
+  "events": [
+    {"kind": "FLOOD", "tick": 10, "x": 2, "y": 2, "radius": 2},
+    {"kind": "PRIORITY", "tick": 15, "sector": "S01", "priority": 3},
+    {"kind": "DISCONNECT", "tick": 20, "drone": "D02"},
+    {"kind": "RESTORE", "tick": 35, "drone": "D02"}
+  ],
+  "failures": [{"tick": 8, "drone": "D03"}]
+}

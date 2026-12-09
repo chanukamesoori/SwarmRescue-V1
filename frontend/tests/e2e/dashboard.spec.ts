@@ -107,3 +107,146 @@ test("real backend negotiation, private map, failure recovery, controls and resp
   });
   expect(errors).toEqual([]);
 });
+
+test("environment controls execute scheduled events against the backend", async ({
+  page,
+  request,
+}) => {
+  await request.post("/api/simulation/reset", { data: {} });
+  await page.goto("/");
+  await expect(page.getByText("Engine connected")).toBeVisible();
+  await page.getByText(/Environmental events ·/).click();
+  await page
+    .getByLabel("Environmental event", { exact: true })
+    .selectOption("DISCONNECT");
+  await page
+    .getByRole("button", { name: "Schedule event", exact: true })
+    .click();
+  await expect(
+    page.getByText(/Environmental events · 1 scheduled/),
+  ).toBeVisible();
+  await page.getByLabel("Step one tick", { exact: true }).click();
+  await expect(
+    page.getByText("Offline drones: D01", { exact: true }),
+  ).toBeVisible();
+  await page
+    .getByLabel("Environmental event", { exact: true })
+    .selectOption("RESTORE");
+  await page
+    .getByRole("button", { name: "Schedule event", exact: true })
+    .click();
+  await expect(
+    page.getByText(/Environmental events · 1 scheduled/),
+  ).toBeVisible();
+  await page.getByLabel("Step one tick", { exact: true }).click();
+  await expect(
+    page.getByText("Offline drones: None", { exact: true }),
+  ).toBeVisible();
+  await page
+    .getByLabel("Environmental event", { exact: true })
+    .selectOption("FLOOD");
+  await page.getByLabel("Event X", { exact: true }).fill("15");
+  await page.getByLabel("Event Y", { exact: true }).fill("27");
+  await page
+    .getByRole("button", { name: "Schedule event", exact: true })
+    .click();
+  await expect(
+    page.getByText(/Environmental events · 1 scheduled/),
+  ).toBeVisible();
+  await page.getByLabel("Step one tick", { exact: true }).click();
+  await expect
+    .poll(async () => {
+      const state = await (
+        await request.get("/api/simulation/snapshot?debug=true")
+      ).json();
+      return state.truth.flooded.length;
+    })
+    .toBeGreaterThan(0);
+});
+
+test("V2 strategy, BDI inspector, measured comparisons, local jobs and CSV export", async ({
+  page,
+  request,
+}) => {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await request.post("/api/simulation/reset", { data: {} });
+  await page.goto("/");
+  await expect(page.getByText("Engine connected")).toBeVisible();
+  await page
+    .getByLabel("Cooperation strategy", { exact: true })
+    .selectOption("adaptive");
+  await page.getByRole("button", { name: "Generate scenario" }).click();
+  await expect(page.locator(".active-strategy")).toHaveText(
+    "Adaptive cooperative MAS",
+  );
+  await page.getByLabel("Step one tick", { exact: true }).click();
+  const liveState = await (
+    await request.get("/api/simulation/snapshot")
+  ).json();
+  const assigned = liveState.drones.find(
+    (d: { assigned_sector: string | null }) => d.assigned_sector,
+  );
+  await page.getByLabel(`Select ${assigned.id}`, { exact: true }).click();
+  await expect(
+    page.getByRole("region", { name: "BDI reasoning" }),
+  ).toBeVisible();
+  await expect(page.locator(".reason-block")).toContainText(
+    "Adaptive adjustment",
+  );
+  await expect(
+    page.getByRole("heading", { name: "Desires", exact: true }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Committed intention", exact: true }),
+  ).toBeVisible();
+  await page.screenshot({
+    path: "test-results/v2-simulation-desktop.png",
+    fullPage: true,
+  });
+  await page.getByRole("button", { name: "Experiments", exact: true }).click();
+  await expect(
+    page.getByRole("heading", { name: "Compare coordination strategies" }),
+  ).toBeVisible();
+  await expect(
+    page.getByText("Measured strategy comparison", { exact: true }),
+  ).toBeVisible();
+  await page
+    .getByLabel("Comparison metric")
+    .selectOption("communication_bytes");
+  const download = page.waitForEvent("download");
+  await page.getByRole("link", { name: "Export comparison CSV" }).click();
+  expect((await download).suggestedFilename()).toContain(".csv");
+  await page.getByLabel("Comparison results").selectOption("failure-and-flood");
+  await expect(page.locator(".result-context")).toContainText("1 failures");
+  await page.screenshot({
+    path: "test-results/v2-research-desktop.png",
+    fullPage: true,
+  });
+  await page.getByLabel("Experiment seeds", { exact: true }).fill("42");
+  await page.getByLabel("Experiment step limit", { exact: true }).fill("2");
+  await page
+    .getByRole("button", { name: "Run all four strategies", exact: true })
+    .click();
+  await expect(
+    page.getByText("Comparison complete", { exact: true }),
+  ).toBeVisible({ timeout: 45000 });
+  await expect(page.locator(".result-context")).toContainText("2 step limit");
+  await expect(page.locator(".comparison-cards")).toContainText("0% complete");
+  const secondDownload = page.waitForEvent("download");
+  await page.getByRole("link", { name: "Export comparison CSV" }).click();
+  expect((await secondDownload).suggestedFilename()).toContain(".csv");
+  await page.setViewportSize({ width: 390, height: 844 });
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBeTruthy();
+  await page.screenshot({
+    path: "test-results/v2-research-mobile.png",
+    fullPage: true,
+  });
+  await page.getByRole("button", { name: "Simulation", exact: true }).click();
+  await expect(page.getByRole("img", { name: /Simulation map/ })).toBeVisible();
+  expect(errors).toEqual([]);
+});
