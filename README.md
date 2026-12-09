@@ -9,6 +9,24 @@ React + TypeScript + Vite + Tailwind + React Konva + Recharts provide the dashbo
 FastAPI owns the simulation and streams state over WebSockets. Agent reasoning,
 message passing and navigation are pure Python and independently testable.
 
+## 🎬 SwarmRescue — Project Demonstration
+
+Watch our Multi-Agent Search and Rescue System in action.
+
+[![Watch SwarmRescue Demonstration](docs/demo-thumbnail.png)](https://youtu.be/Ah3GLNAaVe0)
+
+### Demonstrated Features
+
+- Autonomous Drone Agents
+- Sector-based task allocation
+- Agent-to-agent communication
+- Contract Net Protocol negotiation
+- Survivor discovery
+- Agent failure recovery
+- Self-organization and adaptation
+
+**Video duration:** Approximately 4 minutes.
+
 ## Requirements
 
 Python 3.11+ and Node.js 22.12+ with npm. Validated in this workspace using Python
