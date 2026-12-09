@@ -15,6 +15,9 @@ class Kind(StrEnum):
     FAILURE = 'FAILURE'
     CANCEL_TASK = 'CANCEL_TASK'
     TASK_COMPLETE = 'TASK_COMPLETE'
+    INFORM_PRIORITY = 'INFORM_PRIORITY'
+    INFORM_FLOOD = 'INFORM_FLOOD'
+    INFORM_STATUS = 'INFORM_STATUS'
 
 
 @dataclass(frozen=True)
@@ -43,6 +46,8 @@ class MessageBus:
         self.log: deque[Message] = deque(maxlen=4000)
         self.pending: deque[Message] = deque()
         self.count = 0
+        self.disconnected = set()
+        self.deferred = {}
 
     def send(self, tick, sender, recipient, kind, payload, auction_id=None):
         self.count += 1
@@ -59,4 +64,18 @@ class MessageBus:
         for message in batch:
             for agent_id, agent in recipients.items():
                 if agent_id != message.sender and message.recipient in ('*', agent_id):
+                    if agent_id in self.disconnected or message.sender in self.disconnected:
+                        if (agent_id in self.disconnected and message.sender not in self.disconnected and
+                                message.performative in (Kind.ACCEPT_PROPOSAL, Kind.REJECT_PROPOSAL,
+                                                     Kind.CANCEL_TASK, Kind.TASK_COMPLETE, Kind.FAILURE,
+                                                     Kind.INFORM_PRIORITY, Kind.INFORM_SURVIVOR)):
+                            self.deferred.setdefault(agent_id, []).append(message)
+                        continue
                     agent.receive(message)
+
+    def restore(self, agent_id, recipients):
+        self.disconnected.discard(agent_id)
+        for recipient in list(self.deferred):
+            if recipient not in self.disconnected:
+                for message in self.deferred.pop(recipient):
+                    recipients[recipient].receive(message)

@@ -8,6 +8,7 @@ class World:
 
     def __init__(self, config: ScenarioConfig):
         self.size = config.size
+        self.flooded = set()
         rng = random.Random(config.seed)
         self.cells = {(x, y) for x in range(self.size) for y in range(self.size)}
         self.base = (self.size // 2, self.size - 2)

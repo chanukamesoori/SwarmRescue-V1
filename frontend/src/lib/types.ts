@@ -1,3 +1,10 @@
+export const strategyNames = {
+  independent: "Independent agents",
+  centralized: "Centralized coordination",
+  fixed: "Fixed cooperative MAS",
+  adaptive: "Adaptive cooperative MAS",
+} as const;
+export type Strategy = keyof typeof strategyNames;
 export type Position = [number, number];
 export interface Cell {
   x: number;
@@ -5,6 +12,7 @@ export interface Cell {
   terrain: "free" | "no_fly";
 }
 export interface Config {
+  strategy?: Strategy;
   seed: number;
   size: number;
   drone_count: number;
@@ -34,7 +42,10 @@ export type Performative =
   | "INFORM_SURVIVOR"
   | "FAILURE"
   | "CANCEL_TASK"
-  | "TASK_COMPLETE";
+  | "TASK_COMPLETE"
+  | "INFORM_FLOOD"
+  | "INFORM_PRIORITY"
+  | "INFORM_STATUS";
 export interface Message {
   id: number;
   tick: number;
@@ -48,6 +59,36 @@ export interface Drone {
   id: string;
   position: Position;
   active: boolean;
+  connected?: boolean;
+  cooperation?: { feedback: number };
+  bdi?: {
+    belief_revision: number;
+    conflicts: {
+      cell: Position;
+      previous: string;
+      incoming: string;
+      accepted: boolean;
+      source: string;
+      tick: number;
+    }[];
+    goals: {
+      name: string;
+      priority: number;
+      eligible: boolean;
+      reason: string;
+    }[];
+    intention: {
+      id: number;
+      goal: string;
+      sector: string | null;
+      since: number;
+      reason: string;
+      path: Position[] | null;
+    };
+    reconsideration: string;
+    cycle: { tick: number; stage: string; reason: string }[];
+  };
+  known_flood?: Position[];
   status: string;
   assigned_sector: string | null;
   known_map: Cell[];
@@ -92,6 +133,7 @@ export interface Metrics {
   }[];
 }
 export interface Snapshot {
+  strategy?: Strategy;
   version: number;
   tick: number;
   config: Config;
@@ -102,13 +144,18 @@ export interface Snapshot {
   revision: number;
   base: Position;
   observed: Cell[];
+  flooded?: Position[];
+  environment?: {
+    pending: number;
+    events: { id: number; tick: number; kind: string; status: string }[];
+  };
   survivors: Position[];
   drones: Drone[];
   sectors: Sector[];
   messages: Message[];
   metrics: Metrics;
   history: Metrics[];
-  truth?: { blocked: Position[]; survivors: Position[] };
+  truth?: { blocked: Position[]; survivors: Position[]; flooded?: Position[] };
 }
 export const agentColors = [
   "#52dcc0",

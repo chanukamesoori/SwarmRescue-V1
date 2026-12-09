@@ -162,12 +162,10 @@ it("accepts a restarted server with a lower revision and reconnects", async () =
   vi.stubGlobal("WebSocket", FakeSocket);
   vi.stubGlobal(
     "fetch",
-    vi
-      .fn()
-      .mockResolvedValue({
-        ok: true,
-        json: async () => ({ ...snapshot, revision: 20, tick: 20 }),
-      }),
+    vi.fn().mockResolvedValue({
+      ok: true,
+      json: async () => ({ ...snapshot, revision: 20, tick: 20 }),
+    }),
   );
   render(<HookProbe />);
   await waitFor(() =>
@@ -191,4 +189,92 @@ it("accepts a restarted server with a lower revision and reconnects", async () =
     });
   });
   expect(screen.getByText("online:0")).toBeInTheDocument();
+});
+
+import { AgentInspector } from "../src/components/AgentInspector";
+import type { Drone } from "../src/lib/types";
+it("renders BDI goals, commitment, plan and reasoning from the selected drone", () => {
+  const drone = {
+    id: "D01",
+    position: [1, 2],
+    active: true,
+    status: "SEARCHING",
+    assigned_sector: "S01",
+    distance: 4,
+    known_map: [{ x: 1, y: 2, terrain: "free" }],
+    seen_survivors: [],
+    direct_observations: 1,
+    intention: "Next planned step: (2, 2)",
+    bid_reason: "Adaptive adjustment 3.5",
+    decisions: [],
+    inbox: [],
+    bdi: {
+      belief_revision: 3,
+      goals: [
+        {
+          name: "EXPLORE",
+          priority: 100,
+          eligible: true,
+          reason: "Honor contract",
+        },
+      ],
+      intention: {
+        id: 7,
+        goal: "EXPLORE",
+        sector: "S01",
+        since: 2,
+        reason: "Honor contract",
+        path: [
+          [2, 2],
+          [3, 2],
+        ],
+      },
+      reconsideration: "New evidence changed the route",
+      conflicts: [],
+      cycle: [],
+    },
+  } as unknown as Drone;
+  render(
+    <AgentInspector
+      state={
+        {
+          ...snapshot,
+          sectors: [],
+          metrics: { recoveries: [] },
+        } as unknown as Snapshot
+      }
+      drone={drone}
+      onDisable={vi.fn()}
+      disabled={false}
+      onPrivateView={vi.fn()}
+      privateView
+    />,
+  );
+  expect(screen.getByText("Beliefs · revision 3")).toBeInTheDocument();
+  expect(screen.getByText("#7 · explore")).toBeInTheDocument();
+  expect(
+    screen.getByText("New evidence changed the route"),
+  ).toBeInTheDocument();
+  expect(screen.getByText("Plan: 2, 2 → 3, 2")).toBeInTheDocument();
+});
+it("applies the selected cooperation strategy when generating a scenario", () => {
+  const generate = vi.fn();
+  render(
+    <ScenarioPanel
+      state={snapshot}
+      selected=""
+      onSelect={vi.fn()}
+      disabled={false}
+      onGenerate={generate}
+    />,
+  );
+  fireEvent.change(screen.getByLabelText("Cooperation strategy"), {
+    target: { value: "adaptive" },
+  });
+  expect(generate).not.toHaveBeenCalled();
+  fireEvent.click(screen.getByText("Generate scenario"));
+  expect(generate).toHaveBeenCalledWith({
+    ...defaultConfig,
+    strategy: "adaptive",
+  });
 });

@@ -1,0 +1,19 @@
+SwarmRescue: A Decentralized Multi-Agent System for Cooperative Search and Rescue.
+
+During floods and other disasters, finding people in unfamiliar areas is difficult. Search resources are limited, conditions can change, and separate teams may waste time covering the same places. Our project explores how autonomous software agents can cooperate to organize a search more effectively. SwarmRescue is a simulation, not a real drone control or emergency dispatch system.
+
+The application represents a disaster area as a two-dimensional grid. Some locations are blocked, some have not been explored, and survivors are hidden until an agent detects them. Virtual drones move through this environment. Each drone has its own position, local observations, assigned task, and decision-making logic. No physical drones are required.
+
+The system has two main agent types. Drone agents explore the grid, share information, and locate survivors. Sector agents manage search areas and invite drones to take available assignments. A message bus delivers structured communications, while the simulation engine advances time and enforces the environment rules. Importantly, the engine does not choose every action on behalf of the drones.
+
+Let's start a demonstration. As the simulation runs, the drone agents begin exploring different areas. They discover accessible cells, update their local knowledge, and move toward locations that still need searching. The map displays the progress of the whole system, while each agent makes decisions from its own observations and received messages. This distinction is important because the agents do not begin with complete knowledge of the disaster area.
+
+Now look at the negotiation process. When a sector needs to be searched, its sector agent issues a call for proposals. Available drones evaluate the assignment based on their current position and workload, then submit bids. The sector agent accepts a suitable proposal and rejects the others. This is an implementation of the Contract Net Protocol. Rather than receiving fixed commands, agents communicate and negotiate to coordinate their work.
+
+Next, we test what happens when a drone fails. I disable a drone that is responsible for an unfinished sector. The disabled agent stops participating. Its unfinished task is released, and other agents are invited to submit new proposals. Another drone accepts the assignment and continues the search. Watch the task ownership and message log change. This demonstrates fault tolerance and self-organization: the group continues working even when one member becomes unavailable.
+
+The agent inspector helps explain what is happening behind the animation. We can examine a drone's current assignment, observations, decisions, and exchanged messages. The communication panel provides evidence of proposals, accepted tasks, and shared discoveries. These traces allow us to explain the system's behaviour rather than treating it as a black box.
+
+Finally, we inspect the performance indicators: how much area has been explored, how many survivors were located, how many sectors were completed, and how much movement and communication the search required. These measures help us evaluate the strengths and limitations of cooperation. A successful demonstration alone does not prove that the multi-agent approach is always best; controlled comparisons are needed for that conclusion.
+
+SwarmRescue demonstrates autonomy, communication, coordination, negotiation, and recovery in a changing search task. It shows how a society of software agents can collectively address a problem that no single agent can fully observe. Thank you.

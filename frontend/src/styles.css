@@ -1798,3 +1798,402 @@ footer > span:last-child {
     grid-column: span 3;
   }
 }
+
+.event-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  align-items: end;
+  gap: 12px;
+  margin-top: 16px;
+}
+.event-form label {
+  margin: 0;
+}
+
+/* Research workspace extends the established dashboard palette and spacing. */
+.workspace-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid #30404d;
+  margin-bottom: 18px;
+  padding: 0 0 10px;
+}
+.workspace-tabs button {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 9px 19px;
+  color: #9eb2c2;
+  font-size: 12px;
+}
+.workspace-tabs button[aria-pressed="true"] {
+  background: #17392f;
+  border-color: #315e50;
+  color: #8ae4ca;
+}
+.active-strategy {
+  margin-left: auto;
+  color: #a1c6ba;
+  font-size: 11px;
+  padding: 6px 10px;
+  border: 1px solid #344a44;
+  border-radius: 5px;
+}
+.bdi-panel {
+  margin-top: 20px;
+  padding-top: 17px;
+  border-top: 1px solid #2b3b48;
+}
+.bdi-panel h3 {
+  margin: 15px 0 8px;
+  color: #b5c5d3;
+  font-size: 10px;
+  font-weight: 600;
+}
+.bdi-beliefs {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 12px 0;
+  font-size: 10px;
+  color: #8ea7b8;
+}
+.bdi-beliefs strong {
+  color: #bdd3d0;
+  font-weight: 500;
+}
+.goal {
+  padding: 9px;
+  background: #14212c;
+  border: 1px solid #2d404c;
+  border-radius: 5px;
+  margin-top: 6px;
+}
+.goal > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 10px;
+}
+.goal strong {
+  font-weight: 500;
+  text-transform: capitalize;
+}
+.goal span {
+  color: #92b5a7;
+  font-family: ui-monospace, monospace;
+  font-size: 9px;
+}
+.goal p {
+  font-size: 9px;
+  line-height: 1.6;
+  margin-top: 5px;
+  color: #98adbd;
+}
+.selected-goal {
+  background: #19332d;
+  border-color: #3b6e5c;
+}
+.bdi-commitment {
+  background: #162733;
+  border-left: 2px solid #82a9e5;
+  padding: 10px;
+  font-size: 10px;
+  overflow-wrap: anywhere;
+}
+.bdi-commitment strong {
+  color: #a3c0ed;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+.bdi-commitment p {
+  margin-top: 7px;
+  color: #adbfcb;
+  line-height: 1.6;
+}
+.bdi-commitment span {
+  display: block;
+  font-size: 9px;
+  color: #859eaf;
+  margin-top: 7px;
+}
+.bdi-explanation {
+  font-size: 10px;
+  line-height: 1.75;
+  color: #a5bac9;
+  margin: 8px 0;
+}
+.research-view {
+  border: 1px solid #2c3c49;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0f1923;
+}
+.research-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px;
+  border-bottom: 1px solid #293d49;
+}
+.research-heading h2 {
+  font-size: 23px;
+  font-weight: 500;
+  margin: 8px 0;
+  letter-spacing: -0.5px;
+}
+.research-heading p {
+  color: #94acbd;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.research-heading > svg {
+  color: #6cbaa5;
+}
+.research-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+}
+.experiment-setup {
+  padding: 24px 18px;
+  border-right: 1px solid #2d3c48;
+  background: #111e28;
+}
+.experiment-setup h3 {
+  margin: 0 0 22px;
+  font-weight: 500;
+  font-size: 14px;
+}
+.experiment-setup input:not([type="number"]) {
+  width: 100%;
+  padding: 9px;
+  background: #101923;
+  border: 1px solid #34404d;
+  border-radius: 5px;
+  color: #d1dce7;
+  margin-top: 7px;
+}
+.experiment-setup .button {
+  width: 100%;
+  margin-top: 10px;
+}
+.experiment-job {
+  padding: 13px;
+  border: 1px solid #35584a;
+  border-radius: 6px;
+  margin-top: 22px;
+  font-size: 11px;
+  color: #a6dbc9;
+}
+.experiment-job p {
+  margin: 8px 0;
+  font-size: 10px;
+  color: #9cafbc;
+}
+.experiment-job progress {
+  width: 100%;
+  height: 5px;
+  accent-color: #52dcc0;
+}
+.experiment-results {
+  padding: 24px;
+  min-width: 0;
+}
+.result-toolbar {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 12px;
+}
+.result-toolbar label,
+.comparison-chart label {
+  font-size: 10px;
+  color: #9bb1c1;
+}
+.result-toolbar select {
+  min-width: 200px;
+}
+.result-context {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 15px 0;
+  margin: 8px 0;
+  color: #98afbe;
+  font-family: ui-monospace, monospace;
+  font-size: 10px;
+  line-height: 1.6;
+}
+.comparison-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+.comparison-cards article {
+  background: #172833;
+  padding: 17px 14px;
+  border: 1px solid #304653;
+  border-radius: 7px;
+}
+.comparison-cards article > span {
+  color: #a8becc;
+  font-size: 10px;
+}
+.comparison-cards strong {
+  display: block;
+  font-weight: 500;
+  color: #7bdfc2;
+  font-size: 26px;
+  margin: 12px 0 5px;
+}
+.comparison-cards small {
+  font-size: 9px;
+  font-weight: 400;
+  color: #8bb3a9;
+  margin-left: 5px;
+}
+.comparison-cards p {
+  font-size: 10px;
+  color: #92a9bb;
+}
+.comparison-chart {
+  border: 1px solid #2b414e;
+  border-radius: 7px;
+  padding: 18px;
+  margin: 20px 0;
+  background: #111e28;
+}
+.comparison-chart select {
+  width: auto;
+  max-width: 100%;
+  font-size: 11px;
+}
+.research-chart {
+  height: 270px;
+  width: 100%;
+  min-width: 0;
+  margin-top: 8px;
+}
+.comparison-table {
+  overflow: auto;
+  max-width: 100%;
+  scrollbar-width: thin;
+  scrollbar-color: #345063 transparent;
+}
+.comparison-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+.comparison-table caption {
+  text-align: left;
+  font-size: 13px;
+  color: #c1d3df;
+  margin: 12px 0;
+}
+.comparison-table th {
+  font-weight: 500;
+  text-align: left;
+  color: #b6c9d7;
+}
+.comparison-table td {
+  color: #a4bacb;
+  font-variant-numeric: tabular-nums;
+}
+.comparison-table th,
+.comparison-table td {
+  border-bottom: 1px solid #2a3b49;
+  padding: 12px 10px;
+  line-height: 1.5;
+}
+.comparison-table thead th {
+  font-size: 10px;
+  color: #839faf;
+  background: #14242e;
+}
+.research-details {
+  margin-top: 18px;
+  border-top: 1px solid #2c3c48;
+  padding-top: 16px;
+}
+.research-details summary {
+  color: #b0c6d6;
+  cursor: pointer;
+  font-size: 11px;
+}
+.research-details .comparison-table {
+  max-height: 360px;
+  margin-top: 12px;
+}
+.research-empty {
+  display: grid;
+  place-items: center;
+  min-height: 360px;
+  color: #93acbd;
+  text-align: center;
+  line-height: 1.8;
+}
+@media (max-width: 1100px) {
+  .research-layout {
+    grid-template-columns: 210px minmax(0, 1fr);
+  }
+  .experiment-results {
+    padding: 18px;
+  }
+  .comparison-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .research-layout {
+    display: flex;
+    flex-direction: column;
+  }
+  .experiment-setup {
+    border: 0;
+    border-bottom: 1px solid #2b3e4b;
+  }
+  .experiment-setup .scenario-form {
+    display: block;
+  }
+  .research-heading {
+    padding: 20px 16px;
+  }
+  .research-heading h2 {
+    font-size: 20px;
+  }
+  .research-heading > svg {
+    display: none;
+  }
+  .experiment-results {
+    padding: 16px 12px;
+  }
+  .result-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .result-toolbar .button {
+    align-self: flex-start;
+  }
+  .research-chart {
+    height: 230px;
+  }
+  .comparison-chart {
+    padding: 14px 7px;
+  }
+  .workspace-tabs {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .active-strategy {
+    font-size: 9px;
+    padding: 5px;
+  }
+  .workspace-tabs button {
+    padding: 8px 12px;
+  }
+  .comparison-cards article {
+    padding: 13px;
+  }
+}

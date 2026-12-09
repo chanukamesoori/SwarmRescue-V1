@@ -41,7 +41,7 @@ function DroneMarker({
     tween.play();
     return () => tween.destroy();
   }, [drone.position[0], drone.position[1], cell, duration]);
-  const color = drone.active ? agentColor(drone.id) : "#768392";
+  const color = drone.connected === false ? "#e6ba71" : drone.active ? agentColor(drone.id) : "#768392";
   return (
     <Group
       ref={ref}
@@ -72,7 +72,7 @@ function DroneMarker({
       <Line points={[-5, -5, 5, 5]} stroke={color} strokeWidth={2} />
       <Line points={[-5, 5, 5, -5]} stroke={color} strokeWidth={2} />
       <Text
-        text={drone.id}
+        text={drone.connected === false ? `${drone.id} OFF` : drone.id}
         y={-cell * 1.1}
         x={-15}
         width={30}
@@ -118,6 +118,8 @@ export function DisasterMap({
       (c) => [`${c.x},${c.y}`, c.terrain],
     ),
   );
+  const flooded = new Set((view === "private" ? drone?.known_flood ?? [] :
+    view === "truth" ? state.truth?.flooded ?? [] : state.flooded ?? []).map(p => p.join(",")));
   const blocked = new Set(state.truth?.blocked.map((p) => p.join(",")));
   const survivors =
     view === "truth"
@@ -247,7 +249,7 @@ export function DisasterMap({
                         terrain === "no_fly"
                           ? "#344452"
                           : terrain === "free"
-                            ? "#17362f"
+                            ? flooded.has(key) ? "#235477" : "#17362f"
                             : "#131f2b"
                       }
                     />
@@ -387,7 +389,7 @@ export function DisasterMap({
         </div>
         <span className="map-coordinate">{hover}</span>
       </div>
-      <div className="map-legend">
+      <div className="map-legend"><span><i style={{ background: "#235477" }} />Observed floodwater</span><span>Amber drones: communication offline</span>
         <span>
           <i className="unknown" />
           Unobserved

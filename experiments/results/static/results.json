@@ -1,0 +1,7431 @@
+{
+  "config": {
+    "events": [],
+    "failures": [],
+    "max_steps": 200,
+    "repetitions": 1,
+    "scenario": {
+      "drone_count": 5,
+      "obstacle_fraction": 0.1,
+      "sector_cols": 3,
+      "sector_rows": 3,
+      "seed": 42,
+      "size": 12,
+      "survivor_count": 8,
+      "tick_ms": 300
+    },
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "paired_differences_from_fixed": {
+    "adaptive": {
+      "coverage": {
+        "mean": 0.0,
+        "mean_ci95": [
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "n": 5,
+        "standard_deviation": 0.0
+      },
+      "distance": {
+        "mean": 0,
+        "mean_ci95": [
+          0,
+          0
+        ],
+        "median": 0,
+        "n": 5,
+        "standard_deviation": 0.0
+      },
+      "messages": {
+        "mean": 0,
+        "mean_ci95": [
+          0,
+          0
+        ],
+        "median": 0,
+        "n": 5,
+        "standard_deviation": 0.0
+      }
+    },
+    "centralized": {
+      "coverage": {
+        "mean": 0.0,
+        "mean_ci95": [
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "n": 5,
+        "standard_deviation": 0.0
+      },
+      "distance": {
+        "mean": 2,
+        "mean_ci95": [
+          -0.8,
+          6.6
+        ],
+        "median": 0,
+        "n": 5,
+        "standard_deviation": 5.0990195135927845
+      },
+      "messages": {
+        "mean": -45,
+        "mean_ci95": [
+          -57.4,
+          -32.2
+        ],
+        "median": -49,
+        "n": 5,
+        "standard_deviation": 16.170961628796228
+      }
+    },
+    "fixed": {
+      "coverage": {
+        "mean": 0.0,
+        "mean_ci95": [
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "n": 5,
+        "standard_deviation": 0.0
+      },
+      "distance": {
+        "mean": 0,
+        "mean_ci95": [
+          0,
+          0
+        ],
+        "median": 0,
+        "n": 5,
+        "standard_deviation": 0.0
+      },
+      "messages": {
+        "mean": 0,
+        "mean_ci95": [
+          0,
+          0
+        ],
+        "median": 0,
+        "n": 5,
+        "standard_deviation": 0.0
+      }
+    },
+    "independent": {
+      "coverage": {
+        "mean": 0.0,
+        "mean_ci95": [
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "n": 5,
+        "standard_deviation": 0.0
+      },
+      "distance": {
+        "mean": 57.8,
+        "mean_ci95": [
+          53.4,
+          62.4
+        ],
+        "median": 55,
+        "n": 5,
+        "standard_deviation": 5.805170109479997
+      },
+      "messages": {
+        "mean": -256.2,
+        "mean_ci95": [
+          -264,
+          -248.4
+        ],
+        "median": -256,
+        "n": 5,
+        "standard_deviation": 10.353743284435827
+      }
+    }
+  },
+  "paired_environment_consistent": {
+    "42": true,
+    "43": true,
+    "44": true,
+    "45": true,
+    "46": true
+  },
+  "runs": [
+    {
+      "communication_bytes": 0,
+      "communication_overhead_bytes_per_move": 0.0,
+      "completion_simulated_seconds": 10.5,
+      "completion_ticks": 35,
+      "coverage": 100.0,
+      "distance": 129,
+      "duplicate_exploration": 202,
+      "error": null,
+      "events": [],
+      "message_types": {},
+      "messages": 0,
+      "pending_events": [],
+      "policy": "independent",
+      "policy_version": "1",
+      "realized_environment_id": "b254e98d6149b99cab46c4f1b634f1d7cdb9f088c8494447968904cf19351c3d",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 35,
+      "samples": [
+        {
+          "communication_bytes": 0,
+          "coverage": 13.08,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 0,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 16.92,
+          "distance": 5,
+          "duplicate_exploration": 34,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 20.0,
+          "distance": 10,
+          "duplicate_exploration": 44,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 23.08,
+          "distance": 15,
+          "duplicate_exploration": 54,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 23.85,
+          "distance": 20,
+          "duplicate_exploration": 68,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 28.46,
+          "distance": 25,
+          "duplicate_exploration": 77,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 30.77,
+          "distance": 30,
+          "duplicate_exploration": 88,
+          "messages": 0,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 33.08,
+          "distance": 35,
+          "duplicate_exploration": 99,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 39.23,
+          "distance": 40,
+          "duplicate_exploration": 106,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 46.15,
+          "distance": 45,
+          "duplicate_exploration": 111,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 51.54,
+          "distance": 49,
+          "duplicate_exploration": 114,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 56.15,
+          "distance": 53,
+          "duplicate_exploration": 120,
+          "messages": 0,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 60.0,
+          "distance": 57,
+          "duplicate_exploration": 120,
+          "messages": 0,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 63.85,
+          "distance": 61,
+          "duplicate_exploration": 123,
+          "messages": 0,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 69.23,
+          "distance": 65,
+          "duplicate_exploration": 124,
+          "messages": 0,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 72.31,
+          "distance": 69,
+          "duplicate_exploration": 125,
+          "messages": 0,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 75.38,
+          "distance": 73,
+          "duplicate_exploration": 126,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 76.15,
+          "distance": 77,
+          "duplicate_exploration": 127,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 78.46,
+          "distance": 81,
+          "duplicate_exploration": 130,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 79.23,
+          "distance": 85,
+          "duplicate_exploration": 133,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 81.54,
+          "distance": 89,
+          "duplicate_exploration": 133,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 84.62,
+          "distance": 93,
+          "duplicate_exploration": 138,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 88.46,
+          "distance": 97,
+          "duplicate_exploration": 144,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 91.54,
+          "distance": 101,
+          "duplicate_exploration": 150,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 95.38,
+          "distance": 105,
+          "duplicate_exploration": 155,
+          "messages": 0,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 24
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 97.69,
+          "distance": 109,
+          "duplicate_exploration": 161,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 25
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 99.23,
+          "distance": 113,
+          "duplicate_exploration": 170,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 26
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 117,
+          "duplicate_exploration": 177,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 27
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 120,
+          "duplicate_exploration": 184,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 28
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 122,
+          "duplicate_exploration": 188,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 29
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 124,
+          "duplicate_exploration": 194,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 30
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 126,
+          "duplicate_exploration": 198,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 31
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 127,
+          "duplicate_exploration": 201,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 32
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 128,
+          "duplicate_exploration": 201,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 33
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 129,
+          "duplicate_exploration": 202,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 34
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 129,
+          "duplicate_exploration": 202,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 35
+        }
+      ],
+      "scenario_id": "1fdfdf478dccd87d99cea34dbee0de67efb7c1dae5f02ecd552fab0335b4e7ec",
+      "seed": 42,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 35,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 39662,
+      "communication_overhead_bytes_per_move": 528.8266666666667,
+      "completion_simulated_seconds": 6.3,
+      "completion_ticks": 21,
+      "coverage": 100.0,
+      "distance": 75,
+      "duplicate_exploration": 88,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "INFORM_MAP": 73,
+        "INFORM_STATUS": 110,
+        "INFORM_SURVIVOR": 15,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 215,
+      "pending_events": [],
+      "policy": "centralized",
+      "policy_version": "1",
+      "realized_environment_id": "b254e98d6149b99cab46c4f1b634f1d7cdb9f088c8494447968904cf19351c3d",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 21,
+      "samples": [
+        {
+          "communication_bytes": 2741,
+          "coverage": 13.08,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 10,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 6486,
+          "coverage": 18.46,
+          "distance": 5,
+          "duplicate_exploration": 32,
+          "messages": 26,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 8656,
+          "coverage": 22.31,
+          "distance": 10,
+          "duplicate_exploration": 41,
+          "messages": 38,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 10866,
+          "coverage": 28.46,
+          "distance": 15,
+          "duplicate_exploration": 47,
+          "messages": 50,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 12691,
+          "coverage": 34.62,
+          "distance": 20,
+          "duplicate_exploration": 52,
+          "messages": 60,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 14730,
+          "coverage": 40.0,
+          "distance": 25,
+          "duplicate_exploration": 57,
+          "messages": 71,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 16850,
+          "coverage": 44.62,
+          "distance": 30,
+          "duplicate_exploration": 61,
+          "messages": 83,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 19287,
+          "coverage": 51.54,
+          "distance": 35,
+          "duplicate_exploration": 65,
+          "messages": 97,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 22067,
+          "coverage": 53.85,
+          "distance": 40,
+          "duplicate_exploration": 72,
+          "messages": 111,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 24107,
+          "coverage": 58.46,
+          "distance": 45,
+          "duplicate_exploration": 74,
+          "messages": 122,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 25772,
+          "coverage": 65.38,
+          "distance": 50,
+          "duplicate_exploration": 76,
+          "messages": 131,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 27403,
+          "coverage": 72.31,
+          "distance": 55,
+          "duplicate_exploration": 78,
+          "messages": 140,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 29002,
+          "coverage": 76.92,
+          "distance": 59,
+          "duplicate_exploration": 80,
+          "messages": 149,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 30418,
+          "coverage": 80.77,
+          "distance": 63,
+          "duplicate_exploration": 83,
+          "messages": 157,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 31986,
+          "coverage": 84.62,
+          "distance": 66,
+          "duplicate_exploration": 86,
+          "messages": 166,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 33372,
+          "coverage": 89.23,
+          "distance": 69,
+          "duplicate_exploration": 88,
+          "messages": 174,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 34695,
+          "coverage": 93.08,
+          "distance": 71,
+          "duplicate_exploration": 88,
+          "messages": 182,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 35801,
+          "coverage": 95.38,
+          "distance": 72,
+          "duplicate_exploration": 88,
+          "messages": 189,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 36870,
+          "coverage": 97.69,
+          "distance": 73,
+          "duplicate_exploration": 88,
+          "messages": 196,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 37941,
+          "coverage": 99.23,
+          "distance": 74,
+          "duplicate_exploration": 88,
+          "messages": 203,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 38802,
+          "coverage": 100.0,
+          "distance": 75,
+          "duplicate_exploration": 88,
+          "messages": 209,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 39662,
+          "coverage": 100.0,
+          "distance": 75,
+          "duplicate_exploration": 88,
+          "messages": 215,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 21
+        }
+      ],
+      "scenario_id": "1fdfdf478dccd87d99cea34dbee0de67efb7c1dae5f02ecd552fab0335b4e7ec",
+      "seed": 42,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 21,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 55826,
+      "communication_overhead_bytes_per_move": 872.28125,
+      "completion_simulated_seconds": 6.6,
+      "completion_ticks": 22,
+      "coverage": 100.0,
+      "distance": 64,
+      "duplicate_exploration": 61,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "CFP": 27,
+        "INFORM_MAP": 64,
+        "INFORM_SURVIVOR": 12,
+        "PROPOSE": 17,
+        "REFUSE": 118,
+        "REJECT_PROPOSAL": 9,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 264,
+      "pending_events": [],
+      "policy": "fixed",
+      "policy_version": "1",
+      "realized_environment_id": "b254e98d6149b99cab46c4f1b634f1d7cdb9f088c8494447968904cf19351c3d",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 22,
+      "samples": [
+        {
+          "communication_bytes": 2076,
+          "coverage": 13.08,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 5,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 15391,
+          "coverage": 17.69,
+          "distance": 2,
+          "duplicate_exploration": 24,
+          "messages": 67,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 15879,
+          "coverage": 20.77,
+          "distance": 4,
+          "duplicate_exploration": 25,
+          "messages": 69,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 16549,
+          "coverage": 24.62,
+          "distance": 6,
+          "duplicate_exploration": 25,
+          "messages": 72,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 24890,
+          "coverage": 28.46,
+          "distance": 9,
+          "duplicate_exploration": 27,
+          "messages": 114,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 25916,
+          "coverage": 33.08,
+          "distance": 12,
+          "duplicate_exploration": 29,
+          "messages": 119,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 26733,
+          "coverage": 37.69,
+          "distance": 15,
+          "duplicate_exploration": 29,
+          "messages": 123,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 33828,
+          "coverage": 43.08,
+          "distance": 19,
+          "duplicate_exploration": 32,
+          "messages": 160,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 34831,
+          "coverage": 45.38,
+          "distance": 22,
+          "duplicate_exploration": 35,
+          "messages": 165,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 35655,
+          "coverage": 46.92,
+          "distance": 24,
+          "duplicate_exploration": 38,
+          "messages": 169,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 42050,
+          "coverage": 52.31,
+          "distance": 28,
+          "duplicate_exploration": 40,
+          "messages": 200,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 42971,
+          "coverage": 57.69,
+          "distance": 31,
+          "duplicate_exploration": 42,
+          "messages": 204,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 43709,
+          "coverage": 63.08,
+          "distance": 34,
+          "duplicate_exploration": 44,
+          "messages": 207,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 47368,
+          "coverage": 68.46,
+          "distance": 38,
+          "duplicate_exploration": 46,
+          "messages": 225,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 48110,
+          "coverage": 71.54,
+          "distance": 42,
+          "duplicate_exploration": 49,
+          "messages": 228,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 48973,
+          "coverage": 73.85,
+          "distance": 45,
+          "duplicate_exploration": 52,
+          "messages": 232,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 51604,
+          "coverage": 79.23,
+          "distance": 49,
+          "duplicate_exploration": 55,
+          "messages": 244,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 52593,
+          "coverage": 86.92,
+          "distance": 53,
+          "duplicate_exploration": 57,
+          "messages": 248,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 53302,
+          "coverage": 91.54,
+          "distance": 57,
+          "duplicate_exploration": 59,
+          "messages": 251,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 54269,
+          "coverage": 94.62,
+          "distance": 60,
+          "duplicate_exploration": 61,
+          "messages": 256,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 55093,
+          "coverage": 99.23,
+          "distance": 63,
+          "duplicate_exploration": 61,
+          "messages": 260,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 55643,
+          "coverage": 100.0,
+          "distance": 64,
+          "duplicate_exploration": 61,
+          "messages": 263,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 55826,
+          "coverage": 100.0,
+          "distance": 64,
+          "duplicate_exploration": 61,
+          "messages": 264,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 22
+        }
+      ],
+      "scenario_id": "1fdfdf478dccd87d99cea34dbee0de67efb7c1dae5f02ecd552fab0335b4e7ec",
+      "seed": 42,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 22,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 57208,
+      "communication_overhead_bytes_per_move": 893.875,
+      "completion_simulated_seconds": 6.6,
+      "completion_ticks": 22,
+      "coverage": 100.0,
+      "distance": 64,
+      "duplicate_exploration": 61,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "CFP": 27,
+        "INFORM_MAP": 64,
+        "INFORM_SURVIVOR": 12,
+        "PROPOSE": 17,
+        "REFUSE": 118,
+        "REJECT_PROPOSAL": 9,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 264,
+      "pending_events": [],
+      "policy": "adaptive",
+      "policy_version": "1",
+      "realized_environment_id": "b254e98d6149b99cab46c4f1b634f1d7cdb9f088c8494447968904cf19351c3d",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 22,
+      "samples": [
+        {
+          "communication_bytes": 2076,
+          "coverage": 13.08,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 5,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 15786,
+          "coverage": 17.69,
+          "distance": 2,
+          "duplicate_exploration": 24,
+          "messages": 67,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 16274,
+          "coverage": 20.77,
+          "distance": 4,
+          "duplicate_exploration": 25,
+          "messages": 69,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 16944,
+          "coverage": 24.62,
+          "distance": 6,
+          "duplicate_exploration": 25,
+          "messages": 72,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 25552,
+          "coverage": 28.46,
+          "distance": 9,
+          "duplicate_exploration": 27,
+          "messages": 114,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 26578,
+          "coverage": 33.08,
+          "distance": 12,
+          "duplicate_exploration": 29,
+          "messages": 119,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 27395,
+          "coverage": 37.69,
+          "distance": 15,
+          "duplicate_exploration": 29,
+          "messages": 123,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 34648,
+          "coverage": 43.08,
+          "distance": 19,
+          "duplicate_exploration": 32,
+          "messages": 160,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 35651,
+          "coverage": 45.38,
+          "distance": 22,
+          "duplicate_exploration": 35,
+          "messages": 165,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 36475,
+          "coverage": 46.92,
+          "distance": 24,
+          "duplicate_exploration": 38,
+          "messages": 169,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 43135,
+          "coverage": 52.31,
+          "distance": 28,
+          "duplicate_exploration": 40,
+          "messages": 200,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 44056,
+          "coverage": 57.69,
+          "distance": 31,
+          "duplicate_exploration": 42,
+          "messages": 204,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 44794,
+          "coverage": 63.08,
+          "distance": 34,
+          "duplicate_exploration": 44,
+          "messages": 207,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 48587,
+          "coverage": 68.46,
+          "distance": 38,
+          "duplicate_exploration": 46,
+          "messages": 225,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 49329,
+          "coverage": 71.54,
+          "distance": 42,
+          "duplicate_exploration": 49,
+          "messages": 228,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 50192,
+          "coverage": 73.85,
+          "distance": 45,
+          "duplicate_exploration": 52,
+          "messages": 232,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 52986,
+          "coverage": 79.23,
+          "distance": 49,
+          "duplicate_exploration": 55,
+          "messages": 244,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 53975,
+          "coverage": 86.92,
+          "distance": 53,
+          "duplicate_exploration": 57,
+          "messages": 248,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 54684,
+          "coverage": 91.54,
+          "distance": 57,
+          "duplicate_exploration": 59,
+          "messages": 251,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 55651,
+          "coverage": 94.62,
+          "distance": 60,
+          "duplicate_exploration": 61,
+          "messages": 256,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 56475,
+          "coverage": 99.23,
+          "distance": 63,
+          "duplicate_exploration": 61,
+          "messages": 260,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 57025,
+          "coverage": 100.0,
+          "distance": 64,
+          "duplicate_exploration": 61,
+          "messages": 263,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 57208,
+          "coverage": 100.0,
+          "distance": 64,
+          "duplicate_exploration": 61,
+          "messages": 264,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 22
+        }
+      ],
+      "scenario_id": "1fdfdf478dccd87d99cea34dbee0de67efb7c1dae5f02ecd552fab0335b4e7ec",
+      "seed": 42,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 22,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 0,
+      "communication_overhead_bytes_per_move": 0.0,
+      "completion_simulated_seconds": 9.6,
+      "completion_ticks": 32,
+      "coverage": 100.0,
+      "distance": 126,
+      "duplicate_exploration": 190,
+      "error": null,
+      "events": [],
+      "message_types": {},
+      "messages": 0,
+      "pending_events": [],
+      "policy": "independent",
+      "policy_version": "1",
+      "realized_environment_id": "4add3ac866e89d6d80d2bdfd1cfc56d5932496cd33c8b03a9e041bb9fd4fa7c6",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 32,
+      "samples": [
+        {
+          "communication_bytes": 0,
+          "coverage": 12.31,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 0,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 16.15,
+          "distance": 5,
+          "duplicate_exploration": 34,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 20.0,
+          "distance": 10,
+          "duplicate_exploration": 44,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 23.85,
+          "distance": 15,
+          "duplicate_exploration": 54,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 27.69,
+          "distance": 20,
+          "duplicate_exploration": 64,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 33.08,
+          "distance": 25,
+          "duplicate_exploration": 71,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 35.38,
+          "distance": 30,
+          "duplicate_exploration": 83,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 38.46,
+          "distance": 35,
+          "duplicate_exploration": 90,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 43.85,
+          "distance": 40,
+          "duplicate_exploration": 97,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 51.54,
+          "distance": 45,
+          "duplicate_exploration": 100,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 55.38,
+          "distance": 49,
+          "duplicate_exploration": 105,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 60.0,
+          "distance": 53,
+          "duplicate_exploration": 110,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 65.38,
+          "distance": 57,
+          "duplicate_exploration": 113,
+          "messages": 0,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 69.23,
+          "distance": 61,
+          "duplicate_exploration": 116,
+          "messages": 0,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 71.54,
+          "distance": 65,
+          "duplicate_exploration": 119,
+          "messages": 0,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 73.85,
+          "distance": 69,
+          "duplicate_exploration": 121,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 78.46,
+          "distance": 73,
+          "duplicate_exploration": 124,
+          "messages": 0,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 81.54,
+          "distance": 77,
+          "duplicate_exploration": 128,
+          "messages": 0,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 83.08,
+          "distance": 81,
+          "duplicate_exploration": 132,
+          "messages": 0,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 83.85,
+          "distance": 85,
+          "duplicate_exploration": 134,
+          "messages": 0,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 85.38,
+          "distance": 89,
+          "duplicate_exploration": 135,
+          "messages": 0,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 86.92,
+          "distance": 93,
+          "duplicate_exploration": 138,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 88.46,
+          "distance": 97,
+          "duplicate_exploration": 142,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 88.46,
+          "distance": 101,
+          "duplicate_exploration": 145,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 88.46,
+          "distance": 105,
+          "duplicate_exploration": 155,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 24
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 90.0,
+          "distance": 109,
+          "duplicate_exploration": 162,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 25
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 91.54,
+          "distance": 113,
+          "duplicate_exploration": 171,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 26
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 93.08,
+          "distance": 117,
+          "duplicate_exploration": 179,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 27
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 96.92,
+          "distance": 120,
+          "duplicate_exploration": 182,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 28
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 99.23,
+          "distance": 123,
+          "duplicate_exploration": 186,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 29
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 125,
+          "duplicate_exploration": 189,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 30
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 126,
+          "duplicate_exploration": 190,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 31
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 126,
+          "duplicate_exploration": 190,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 32
+        }
+      ],
+      "scenario_id": "7089bce690d021de2ec4916aab6aba45e438c4e46ae283c305a42c452b511ef4",
+      "seed": 43,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 32,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 36701,
+      "communication_overhead_bytes_per_move": 524.3,
+      "completion_simulated_seconds": 5.4,
+      "completion_ticks": 18,
+      "coverage": 100.0,
+      "distance": 70,
+      "duplicate_exploration": 82,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "INFORM_MAP": 71,
+        "INFORM_STATUS": 95,
+        "INFORM_SURVIVOR": 12,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 195,
+      "pending_events": [],
+      "policy": "centralized",
+      "policy_version": "1",
+      "realized_environment_id": "4add3ac866e89d6d80d2bdfd1cfc56d5932496cd33c8b03a9e041bb9fd4fa7c6",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 18,
+      "samples": [
+        {
+          "communication_bytes": 2743,
+          "coverage": 12.31,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 10,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 6488,
+          "coverage": 17.69,
+          "distance": 5,
+          "duplicate_exploration": 32,
+          "messages": 26,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 8663,
+          "coverage": 23.85,
+          "distance": 10,
+          "duplicate_exploration": 38,
+          "messages": 38,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 10693,
+          "coverage": 30.77,
+          "distance": 15,
+          "duplicate_exploration": 43,
+          "messages": 49,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 12763,
+          "coverage": 36.92,
+          "distance": 20,
+          "duplicate_exploration": 48,
+          "messages": 60,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 14650,
+          "coverage": 44.62,
+          "distance": 25,
+          "duplicate_exploration": 53,
+          "messages": 70,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 17476,
+          "coverage": 50.0,
+          "distance": 30,
+          "duplicate_exploration": 58,
+          "messages": 84,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 19086,
+          "coverage": 56.15,
+          "distance": 35,
+          "duplicate_exploration": 60,
+          "messages": 93,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 21098,
+          "coverage": 63.08,
+          "distance": 40,
+          "duplicate_exploration": 62,
+          "messages": 104,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 23416,
+          "coverage": 66.92,
+          "distance": 45,
+          "duplicate_exploration": 68,
+          "messages": 116,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 25372,
+          "coverage": 70.77,
+          "distance": 50,
+          "duplicate_exploration": 75,
+          "messages": 127,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 27658,
+          "coverage": 75.38,
+          "distance": 54,
+          "duplicate_exploration": 80,
+          "messages": 140,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 29166,
+          "coverage": 80.0,
+          "distance": 58,
+          "duplicate_exploration": 80,
+          "messages": 149,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 30764,
+          "coverage": 86.15,
+          "distance": 61,
+          "duplicate_exploration": 81,
+          "messages": 158,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 32117,
+          "coverage": 90.77,
+          "distance": 64,
+          "duplicate_exploration": 82,
+          "messages": 166,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 33503,
+          "coverage": 96.15,
+          "distance": 67,
+          "duplicate_exploration": 82,
+          "messages": 174,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 34796,
+          "coverage": 99.23,
+          "distance": 69,
+          "duplicate_exploration": 82,
+          "messages": 182,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 35841,
+          "coverage": 100.0,
+          "distance": 70,
+          "duplicate_exploration": 82,
+          "messages": 189,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 36701,
+          "coverage": 100.0,
+          "distance": 70,
+          "duplicate_exploration": 82,
+          "messages": 195,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 18
+        }
+      ],
+      "scenario_id": "7089bce690d021de2ec4916aab6aba45e438c4e46ae283c305a42c452b511ef4",
+      "seed": 43,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 18,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 54244,
+      "communication_overhead_bytes_per_move": 764.0,
+      "completion_simulated_seconds": 7.2,
+      "completion_ticks": 24,
+      "coverage": 100.0,
+      "distance": 71,
+      "duplicate_exploration": 91,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "CFP": 24,
+        "INFORM_MAP": 72,
+        "INFORM_SURVIVOR": 11,
+        "PROPOSE": 15,
+        "REFUSE": 105,
+        "REJECT_PROPOSAL": 7,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 251,
+      "pending_events": [],
+      "policy": "fixed",
+      "policy_version": "1",
+      "realized_environment_id": "4add3ac866e89d6d80d2bdfd1cfc56d5932496cd33c8b03a9e041bb9fd4fa7c6",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 24,
+      "samples": [
+        {
+          "communication_bytes": 2078,
+          "coverage": 12.31,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 5,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 15393,
+          "coverage": 16.92,
+          "distance": 2,
+          "duplicate_exploration": 24,
+          "messages": 67,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 15883,
+          "coverage": 20.77,
+          "distance": 4,
+          "duplicate_exploration": 24,
+          "messages": 69,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 16369,
+          "coverage": 25.38,
+          "distance": 6,
+          "duplicate_exploration": 24,
+          "messages": 71,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 24954,
+          "coverage": 30.0,
+          "distance": 9,
+          "duplicate_exploration": 26,
+          "messages": 114,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 25833,
+          "coverage": 36.92,
+          "distance": 12,
+          "duplicate_exploration": 26,
+          "messages": 118,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 26654,
+          "coverage": 40.77,
+          "distance": 14,
+          "duplicate_exploration": 26,
+          "messages": 122,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 34225,
+          "coverage": 46.15,
+          "distance": 18,
+          "duplicate_exploration": 29,
+          "messages": 159,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 35324,
+          "coverage": 51.54,
+          "distance": 22,
+          "duplicate_exploration": 32,
+          "messages": 164,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 36321,
+          "coverage": 54.62,
+          "distance": 24,
+          "duplicate_exploration": 34,
+          "messages": 169,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 41155,
+          "coverage": 57.69,
+          "distance": 28,
+          "duplicate_exploration": 36,
+          "messages": 192,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 41649,
+          "coverage": 60.0,
+          "distance": 32,
+          "duplicate_exploration": 38,
+          "messages": 194,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 42636,
+          "coverage": 66.15,
+          "distance": 36,
+          "duplicate_exploration": 41,
+          "messages": 198,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 45163,
+          "coverage": 72.31,
+          "distance": 41,
+          "duplicate_exploration": 46,
+          "messages": 210,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 46693,
+          "coverage": 77.69,
+          "distance": 46,
+          "duplicate_exploration": 53,
+          "messages": 217,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 48014,
+          "coverage": 81.54,
+          "distance": 50,
+          "duplicate_exploration": 59,
+          "messages": 223,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 49005,
+          "coverage": 83.85,
+          "distance": 54,
+          "duplicate_exploration": 66,
+          "messages": 227,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 50073,
+          "coverage": 86.92,
+          "distance": 57,
+          "duplicate_exploration": 71,
+          "messages": 232,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 50958,
+          "coverage": 90.0,
+          "distance": 60,
+          "duplicate_exploration": 76,
+          "messages": 236,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 51843,
+          "coverage": 93.08,
+          "distance": 63,
+          "duplicate_exploration": 81,
+          "messages": 240,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 52586,
+          "coverage": 96.92,
+          "distance": 66,
+          "duplicate_exploration": 84,
+          "messages": 243,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 53201,
+          "coverage": 98.46,
+          "distance": 69,
+          "duplicate_exploration": 87,
+          "messages": 246,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 53815,
+          "coverage": 98.46,
+          "distance": 70,
+          "duplicate_exploration": 90,
+          "messages": 249,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 54061,
+          "coverage": 100.0,
+          "distance": 71,
+          "duplicate_exploration": 91,
+          "messages": 250,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 54244,
+          "coverage": 100.0,
+          "distance": 71,
+          "duplicate_exploration": 91,
+          "messages": 251,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 24
+        }
+      ],
+      "scenario_id": "7089bce690d021de2ec4916aab6aba45e438c4e46ae283c305a42c452b511ef4",
+      "seed": 43,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 24,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 55517,
+      "communication_overhead_bytes_per_move": 781.9295774647887,
+      "completion_simulated_seconds": 7.2,
+      "completion_ticks": 24,
+      "coverage": 100.0,
+      "distance": 71,
+      "duplicate_exploration": 91,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "CFP": 24,
+        "INFORM_MAP": 72,
+        "INFORM_SURVIVOR": 11,
+        "PROPOSE": 15,
+        "REFUSE": 105,
+        "REJECT_PROPOSAL": 7,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 251,
+      "pending_events": [],
+      "policy": "adaptive",
+      "policy_version": "1",
+      "realized_environment_id": "4add3ac866e89d6d80d2bdfd1cfc56d5932496cd33c8b03a9e041bb9fd4fa7c6",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 24,
+      "samples": [
+        {
+          "communication_bytes": 2078,
+          "coverage": 12.31,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 5,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 15788,
+          "coverage": 16.92,
+          "distance": 2,
+          "duplicate_exploration": 24,
+          "messages": 67,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 16278,
+          "coverage": 20.77,
+          "distance": 4,
+          "duplicate_exploration": 24,
+          "messages": 69,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 16764,
+          "coverage": 25.38,
+          "distance": 6,
+          "duplicate_exploration": 24,
+          "messages": 71,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 25616,
+          "coverage": 30.0,
+          "distance": 9,
+          "duplicate_exploration": 26,
+          "messages": 114,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 26495,
+          "coverage": 36.92,
+          "distance": 12,
+          "duplicate_exploration": 26,
+          "messages": 118,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 27316,
+          "coverage": 40.77,
+          "distance": 14,
+          "duplicate_exploration": 26,
+          "messages": 122,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 35152,
+          "coverage": 46.15,
+          "distance": 18,
+          "duplicate_exploration": 29,
+          "messages": 159,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 36251,
+          "coverage": 51.54,
+          "distance": 22,
+          "duplicate_exploration": 32,
+          "messages": 164,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 37248,
+          "coverage": 54.62,
+          "distance": 24,
+          "duplicate_exploration": 34,
+          "messages": 169,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 42347,
+          "coverage": 57.69,
+          "distance": 28,
+          "duplicate_exploration": 36,
+          "messages": 192,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 42841,
+          "coverage": 60.0,
+          "distance": 32,
+          "duplicate_exploration": 38,
+          "messages": 194,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 43828,
+          "coverage": 66.15,
+          "distance": 36,
+          "duplicate_exploration": 41,
+          "messages": 198,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 46436,
+          "coverage": 72.31,
+          "distance": 41,
+          "duplicate_exploration": 46,
+          "messages": 210,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 47966,
+          "coverage": 77.69,
+          "distance": 46,
+          "duplicate_exploration": 53,
+          "messages": 217,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 49287,
+          "coverage": 81.54,
+          "distance": 50,
+          "duplicate_exploration": 59,
+          "messages": 223,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 50278,
+          "coverage": 83.85,
+          "distance": 54,
+          "duplicate_exploration": 66,
+          "messages": 227,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 51346,
+          "coverage": 86.92,
+          "distance": 57,
+          "duplicate_exploration": 71,
+          "messages": 232,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 52231,
+          "coverage": 90.0,
+          "distance": 60,
+          "duplicate_exploration": 76,
+          "messages": 236,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 53116,
+          "coverage": 93.08,
+          "distance": 63,
+          "duplicate_exploration": 81,
+          "messages": 240,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 53859,
+          "coverage": 96.92,
+          "distance": 66,
+          "duplicate_exploration": 84,
+          "messages": 243,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 54474,
+          "coverage": 98.46,
+          "distance": 69,
+          "duplicate_exploration": 87,
+          "messages": 246,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 55088,
+          "coverage": 98.46,
+          "distance": 70,
+          "duplicate_exploration": 90,
+          "messages": 249,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 55334,
+          "coverage": 100.0,
+          "distance": 71,
+          "duplicate_exploration": 91,
+          "messages": 250,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 55517,
+          "coverage": 100.0,
+          "distance": 71,
+          "duplicate_exploration": 91,
+          "messages": 251,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 24
+        }
+      ],
+      "scenario_id": "7089bce690d021de2ec4916aab6aba45e438c4e46ae283c305a42c452b511ef4",
+      "seed": 43,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 24,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 0,
+      "communication_overhead_bytes_per_move": 0.0,
+      "completion_simulated_seconds": 9.6,
+      "completion_ticks": 32,
+      "coverage": 100.0,
+      "distance": 127,
+      "duplicate_exploration": 185,
+      "error": null,
+      "events": [],
+      "message_types": {},
+      "messages": 0,
+      "pending_events": [],
+      "policy": "independent",
+      "policy_version": "1",
+      "realized_environment_id": "440795200f24dacce64530c1e55d3d001d953e7b7e008f1531dcc436743671ff",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 32,
+      "samples": [
+        {
+          "communication_bytes": 0,
+          "coverage": 13.08,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 0,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 15.38,
+          "distance": 5,
+          "duplicate_exploration": 34,
+          "messages": 0,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 18.46,
+          "distance": 10,
+          "duplicate_exploration": 44,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 21.54,
+          "distance": 15,
+          "duplicate_exploration": 55,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 23.08,
+          "distance": 20,
+          "duplicate_exploration": 67,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 27.69,
+          "distance": 25,
+          "duplicate_exploration": 76,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 31.54,
+          "distance": 30,
+          "duplicate_exploration": 86,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 36.15,
+          "distance": 35,
+          "duplicate_exploration": 94,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 39.23,
+          "distance": 40,
+          "duplicate_exploration": 102,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 44.62,
+          "distance": 44,
+          "duplicate_exploration": 105,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 49.23,
+          "distance": 48,
+          "duplicate_exploration": 108,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 55.38,
+          "distance": 52,
+          "duplicate_exploration": 110,
+          "messages": 0,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 59.23,
+          "distance": 56,
+          "duplicate_exploration": 111,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 65.38,
+          "distance": 60,
+          "duplicate_exploration": 112,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 68.46,
+          "distance": 64,
+          "duplicate_exploration": 112,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 70.77,
+          "distance": 68,
+          "duplicate_exploration": 112,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 70.77,
+          "distance": 72,
+          "duplicate_exploration": 114,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 70.77,
+          "distance": 76,
+          "duplicate_exploration": 115,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 73.08,
+          "distance": 80,
+          "duplicate_exploration": 118,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 75.38,
+          "distance": 84,
+          "duplicate_exploration": 121,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 77.69,
+          "distance": 88,
+          "duplicate_exploration": 122,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 80.0,
+          "distance": 92,
+          "duplicate_exploration": 129,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 82.31,
+          "distance": 96,
+          "duplicate_exploration": 136,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 84.62,
+          "distance": 100,
+          "duplicate_exploration": 143,
+          "messages": 0,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 87.69,
+          "distance": 104,
+          "duplicate_exploration": 149,
+          "messages": 0,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 24
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 90.77,
+          "distance": 108,
+          "duplicate_exploration": 155,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 25
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 93.08,
+          "distance": 112,
+          "duplicate_exploration": 164,
+          "messages": 0,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 26
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 93.08,
+          "distance": 116,
+          "duplicate_exploration": 171,
+          "messages": 0,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 27
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 95.38,
+          "distance": 120,
+          "duplicate_exploration": 178,
+          "messages": 0,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 28
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 96.92,
+          "distance": 123,
+          "duplicate_exploration": 181,
+          "messages": 0,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 29
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 99.23,
+          "distance": 125,
+          "duplicate_exploration": 184,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 30
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 127,
+          "duplicate_exploration": 185,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 31
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 127,
+          "duplicate_exploration": 185,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 32
+        }
+      ],
+      "scenario_id": "ac363308e915fa2c36f3abb9b3444d423c97f31324c70fb10b7ddf5ba93e6020",
+      "seed": 44,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 32,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 38654,
+      "communication_overhead_bytes_per_move": 522.3513513513514,
+      "completion_simulated_seconds": 6.3,
+      "completion_ticks": 21,
+      "coverage": 100.0,
+      "distance": 74,
+      "duplicate_exploration": 83,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "INFORM_MAP": 73,
+        "INFORM_STATUS": 110,
+        "INFORM_SURVIVOR": 9,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 209,
+      "pending_events": [],
+      "policy": "centralized",
+      "policy_version": "1",
+      "realized_environment_id": "440795200f24dacce64530c1e55d3d001d953e7b7e008f1531dcc436743671ff",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 21,
+      "samples": [
+        {
+          "communication_bytes": 2741,
+          "coverage": 13.08,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 10,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 6346,
+          "coverage": 16.92,
+          "distance": 5,
+          "duplicate_exploration": 32,
+          "messages": 25,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 8231,
+          "coverage": 22.31,
+          "distance": 10,
+          "duplicate_exploration": 39,
+          "messages": 35,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 10592,
+          "coverage": 29.23,
+          "distance": 15,
+          "duplicate_exploration": 44,
+          "messages": 48,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 12568,
+          "coverage": 34.62,
+          "distance": 20,
+          "duplicate_exploration": 49,
+          "messages": 59,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 14748,
+          "coverage": 43.08,
+          "distance": 25,
+          "duplicate_exploration": 53,
+          "messages": 71,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 16790,
+          "coverage": 46.15,
+          "distance": 30,
+          "duplicate_exploration": 57,
+          "messages": 82,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 19338,
+          "coverage": 56.15,
+          "distance": 35,
+          "duplicate_exploration": 59,
+          "messages": 95,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 21108,
+          "coverage": 63.08,
+          "distance": 40,
+          "duplicate_exploration": 61,
+          "messages": 105,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 23283,
+          "coverage": 68.46,
+          "distance": 45,
+          "duplicate_exploration": 65,
+          "messages": 116,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 25069,
+          "coverage": 72.31,
+          "distance": 49,
+          "duplicate_exploration": 69,
+          "messages": 126,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 26880,
+          "coverage": 78.46,
+          "distance": 53,
+          "duplicate_exploration": 72,
+          "messages": 136,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 28381,
+          "coverage": 82.31,
+          "distance": 57,
+          "duplicate_exploration": 74,
+          "messages": 145,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 30132,
+          "coverage": 84.62,
+          "distance": 61,
+          "duplicate_exploration": 79,
+          "messages": 155,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 31668,
+          "coverage": 88.46,
+          "distance": 63,
+          "duplicate_exploration": 79,
+          "messages": 164,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 32841,
+          "coverage": 91.54,
+          "distance": 65,
+          "duplicate_exploration": 79,
+          "messages": 171,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 33763,
+          "coverage": 93.85,
+          "distance": 67,
+          "duplicate_exploration": 79,
+          "messages": 177,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 34686,
+          "coverage": 96.15,
+          "distance": 69,
+          "duplicate_exploration": 79,
+          "messages": 183,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 35609,
+          "coverage": 98.46,
+          "distance": 71,
+          "duplicate_exploration": 79,
+          "messages": 189,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 36719,
+          "coverage": 99.23,
+          "distance": 73,
+          "duplicate_exploration": 82,
+          "messages": 196,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 37794,
+          "coverage": 100.0,
+          "distance": 74,
+          "duplicate_exploration": 83,
+          "messages": 203,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 38654,
+          "coverage": 100.0,
+          "distance": 74,
+          "duplicate_exploration": 83,
+          "messages": 209,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 21
+        }
+      ],
+      "scenario_id": "ac363308e915fa2c36f3abb9b3444d423c97f31324c70fb10b7ddf5ba93e6020",
+      "seed": 44,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 21,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 52357,
+      "communication_overhead_bytes_per_move": 717.2191780821918,
+      "completion_simulated_seconds": 7.2,
+      "completion_ticks": 24,
+      "coverage": 100.0,
+      "distance": 73,
+      "duplicate_exploration": 80,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "CFP": 23,
+        "INFORM_MAP": 72,
+        "INFORM_SURVIVOR": 9,
+        "PROPOSE": 14,
+        "REFUSE": 101,
+        "REJECT_PROPOSAL": 6,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 242,
+      "pending_events": [],
+      "policy": "fixed",
+      "policy_version": "1",
+      "realized_environment_id": "440795200f24dacce64530c1e55d3d001d953e7b7e008f1531dcc436743671ff",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 24,
+      "samples": [
+        {
+          "communication_bytes": 2076,
+          "coverage": 13.08,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 5,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 15249,
+          "coverage": 16.92,
+          "distance": 2,
+          "duplicate_exploration": 24,
+          "messages": 66,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 15737,
+          "coverage": 20.0,
+          "distance": 4,
+          "duplicate_exploration": 25,
+          "messages": 68,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 16552,
+          "coverage": 23.85,
+          "distance": 6,
+          "duplicate_exploration": 25,
+          "messages": 72,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 24897,
+          "coverage": 26.15,
+          "distance": 9,
+          "duplicate_exploration": 27,
+          "messages": 114,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 25777,
+          "coverage": 33.08,
+          "distance": 12,
+          "duplicate_exploration": 27,
+          "messages": 118,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 26389,
+          "coverage": 36.92,
+          "distance": 15,
+          "duplicate_exploration": 27,
+          "messages": 121,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 34461,
+          "coverage": 43.85,
+          "distance": 19,
+          "duplicate_exploration": 30,
+          "messages": 161,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 35468,
+          "coverage": 47.69,
+          "distance": 23,
+          "duplicate_exploration": 33,
+          "messages": 166,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 36467,
+          "coverage": 50.77,
+          "distance": 25,
+          "duplicate_exploration": 35,
+          "messages": 171,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 41582,
+          "coverage": 52.31,
+          "distance": 30,
+          "duplicate_exploration": 40,
+          "messages": 195,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 42814,
+          "coverage": 58.46,
+          "distance": 35,
+          "duplicate_exploration": 47,
+          "messages": 200,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 44132,
+          "coverage": 63.08,
+          "distance": 40,
+          "duplicate_exploration": 54,
+          "messages": 206,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 45368,
+          "coverage": 67.69,
+          "distance": 45,
+          "duplicate_exploration": 63,
+          "messages": 211,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 46686,
+          "coverage": 69.23,
+          "distance": 49,
+          "duplicate_exploration": 73,
+          "messages": 217,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 47613,
+          "coverage": 73.08,
+          "distance": 52,
+          "duplicate_exploration": 76,
+          "messages": 221,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 48355,
+          "coverage": 79.23,
+          "distance": 55,
+          "duplicate_exploration": 76,
+          "messages": 224,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 49097,
+          "coverage": 85.38,
+          "distance": 58,
+          "duplicate_exploration": 76,
+          "messages": 227,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 49839,
+          "coverage": 90.77,
+          "distance": 61,
+          "duplicate_exploration": 76,
+          "messages": 230,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 50582,
+          "coverage": 96.15,
+          "distance": 64,
+          "duplicate_exploration": 76,
+          "messages": 233,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 51222,
+          "coverage": 98.46,
+          "distance": 67,
+          "duplicate_exploration": 79,
+          "messages": 236,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 51437,
+          "coverage": 99.23,
+          "distance": 70,
+          "duplicate_exploration": 80,
+          "messages": 237,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 51806,
+          "coverage": 99.23,
+          "distance": 72,
+          "duplicate_exploration": 80,
+          "messages": 239,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 52174,
+          "coverage": 100.0,
+          "distance": 73,
+          "duplicate_exploration": 80,
+          "messages": 241,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 52357,
+          "coverage": 100.0,
+          "distance": 73,
+          "duplicate_exploration": 80,
+          "messages": 242,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 24
+        }
+      ],
+      "scenario_id": "ac363308e915fa2c36f3abb9b3444d423c97f31324c70fb10b7ddf5ba93e6020",
+      "seed": 44,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 24,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 53521,
+      "communication_overhead_bytes_per_move": 733.1643835616438,
+      "completion_simulated_seconds": 7.2,
+      "completion_ticks": 24,
+      "coverage": 100.0,
+      "distance": 73,
+      "duplicate_exploration": 80,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "CFP": 23,
+        "INFORM_MAP": 72,
+        "INFORM_SURVIVOR": 9,
+        "PROPOSE": 14,
+        "REFUSE": 101,
+        "REJECT_PROPOSAL": 6,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 242,
+      "pending_events": [],
+      "policy": "adaptive",
+      "policy_version": "1",
+      "realized_environment_id": "440795200f24dacce64530c1e55d3d001d953e7b7e008f1531dcc436743671ff",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 24,
+      "samples": [
+        {
+          "communication_bytes": 2076,
+          "coverage": 13.08,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 5,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 15644,
+          "coverage": 16.92,
+          "distance": 2,
+          "duplicate_exploration": 24,
+          "messages": 66,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 16132,
+          "coverage": 20.0,
+          "distance": 4,
+          "duplicate_exploration": 25,
+          "messages": 68,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 16947,
+          "coverage": 23.85,
+          "distance": 6,
+          "duplicate_exploration": 25,
+          "messages": 72,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 25559,
+          "coverage": 26.15,
+          "distance": 9,
+          "duplicate_exploration": 27,
+          "messages": 114,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 26439,
+          "coverage": 33.08,
+          "distance": 12,
+          "duplicate_exploration": 27,
+          "messages": 118,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 27051,
+          "coverage": 36.92,
+          "distance": 15,
+          "duplicate_exploration": 27,
+          "messages": 121,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 35388,
+          "coverage": 43.85,
+          "distance": 19,
+          "duplicate_exploration": 30,
+          "messages": 161,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 36395,
+          "coverage": 47.69,
+          "distance": 23,
+          "duplicate_exploration": 33,
+          "messages": 166,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 37394,
+          "coverage": 50.77,
+          "distance": 25,
+          "duplicate_exploration": 35,
+          "messages": 171,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 42746,
+          "coverage": 52.31,
+          "distance": 30,
+          "duplicate_exploration": 40,
+          "messages": 195,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 43978,
+          "coverage": 58.46,
+          "distance": 35,
+          "duplicate_exploration": 47,
+          "messages": 200,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 45296,
+          "coverage": 63.08,
+          "distance": 40,
+          "duplicate_exploration": 54,
+          "messages": 206,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 46532,
+          "coverage": 67.69,
+          "distance": 45,
+          "duplicate_exploration": 63,
+          "messages": 211,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 47850,
+          "coverage": 69.23,
+          "distance": 49,
+          "duplicate_exploration": 73,
+          "messages": 217,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 48777,
+          "coverage": 73.08,
+          "distance": 52,
+          "duplicate_exploration": 76,
+          "messages": 221,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 49519,
+          "coverage": 79.23,
+          "distance": 55,
+          "duplicate_exploration": 76,
+          "messages": 224,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 50261,
+          "coverage": 85.38,
+          "distance": 58,
+          "duplicate_exploration": 76,
+          "messages": 227,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 51003,
+          "coverage": 90.77,
+          "distance": 61,
+          "duplicate_exploration": 76,
+          "messages": 230,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 51746,
+          "coverage": 96.15,
+          "distance": 64,
+          "duplicate_exploration": 76,
+          "messages": 233,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 52386,
+          "coverage": 98.46,
+          "distance": 67,
+          "duplicate_exploration": 79,
+          "messages": 236,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 52601,
+          "coverage": 99.23,
+          "distance": 70,
+          "duplicate_exploration": 80,
+          "messages": 237,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 52970,
+          "coverage": 99.23,
+          "distance": 72,
+          "duplicate_exploration": 80,
+          "messages": 239,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 53338,
+          "coverage": 100.0,
+          "distance": 73,
+          "duplicate_exploration": 80,
+          "messages": 241,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 53521,
+          "coverage": 100.0,
+          "distance": 73,
+          "duplicate_exploration": 80,
+          "messages": 242,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 24
+        }
+      ],
+      "scenario_id": "ac363308e915fa2c36f3abb9b3444d423c97f31324c70fb10b7ddf5ba93e6020",
+      "seed": 44,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 24,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 0,
+      "communication_overhead_bytes_per_move": 0.0,
+      "completion_simulated_seconds": 11.4,
+      "completion_ticks": 38,
+      "coverage": 100.0,
+      "distance": 130,
+      "duplicate_exploration": 188,
+      "error": null,
+      "events": [],
+      "message_types": {},
+      "messages": 0,
+      "pending_events": [],
+      "policy": "independent",
+      "policy_version": "1",
+      "realized_environment_id": "003cd8aa41fb2d7f01b84e2c3c8293cd57d18f593aa6dcf75eea8c199d1c51e5",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 38,
+      "samples": [
+        {
+          "communication_bytes": 0,
+          "coverage": 12.31,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 0,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 15.38,
+          "distance": 5,
+          "duplicate_exploration": 34,
+          "messages": 0,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 19.23,
+          "distance": 10,
+          "duplicate_exploration": 44,
+          "messages": 0,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 23.08,
+          "distance": 15,
+          "duplicate_exploration": 54,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 24.62,
+          "distance": 20,
+          "duplicate_exploration": 64,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 26.15,
+          "distance": 25,
+          "duplicate_exploration": 77,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 32.31,
+          "distance": 30,
+          "duplicate_exploration": 84,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 35.38,
+          "distance": 35,
+          "duplicate_exploration": 91,
+          "messages": 0,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 39.23,
+          "distance": 40,
+          "duplicate_exploration": 100,
+          "messages": 0,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 45.38,
+          "distance": 45,
+          "duplicate_exploration": 104,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 50.77,
+          "distance": 49,
+          "duplicate_exploration": 107,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 55.38,
+          "distance": 53,
+          "duplicate_exploration": 110,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 63.08,
+          "distance": 57,
+          "duplicate_exploration": 110,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 69.23,
+          "distance": 61,
+          "duplicate_exploration": 111,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 72.31,
+          "distance": 65,
+          "duplicate_exploration": 112,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 75.38,
+          "distance": 69,
+          "duplicate_exploration": 114,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 75.38,
+          "distance": 73,
+          "duplicate_exploration": 117,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 76.92,
+          "distance": 77,
+          "duplicate_exploration": 117,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 76.92,
+          "distance": 81,
+          "duplicate_exploration": 119,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 77.69,
+          "distance": 85,
+          "duplicate_exploration": 123,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 78.46,
+          "distance": 89,
+          "duplicate_exploration": 128,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 78.46,
+          "distance": 93,
+          "duplicate_exploration": 136,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 81.54,
+          "distance": 97,
+          "duplicate_exploration": 139,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 84.62,
+          "distance": 101,
+          "duplicate_exploration": 141,
+          "messages": 0,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 88.46,
+          "distance": 105,
+          "duplicate_exploration": 144,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 24
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 93.08,
+          "distance": 109,
+          "duplicate_exploration": 144,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 25
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 97.69,
+          "distance": 113,
+          "duplicate_exploration": 147,
+          "messages": 0,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 26
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 117,
+          "duplicate_exploration": 151,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 27
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 120,
+          "duplicate_exploration": 160,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 28
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 122,
+          "duplicate_exploration": 164,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 29
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 123,
+          "duplicate_exploration": 167,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 30
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 124,
+          "duplicate_exploration": 170,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 31
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 125,
+          "duplicate_exploration": 173,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 32
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 126,
+          "duplicate_exploration": 176,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 33
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 127,
+          "duplicate_exploration": 179,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 34
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 128,
+          "duplicate_exploration": 182,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 35
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 129,
+          "duplicate_exploration": 185,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 36
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 130,
+          "duplicate_exploration": 188,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 37
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 130,
+          "duplicate_exploration": 188,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 38
+        }
+      ],
+      "scenario_id": "b2d6eb778ced6bac9496ac227725a672be48198a96d7efec13b9de629ca3216f",
+      "seed": 45,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 38,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 42592,
+      "communication_overhead_bytes_per_move": 553.1428571428571,
+      "completion_simulated_seconds": 7.2,
+      "completion_ticks": 24,
+      "coverage": 100.0,
+      "distance": 77,
+      "duplicate_exploration": 105,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "INFORM_MAP": 79,
+        "INFORM_STATUS": 125,
+        "INFORM_SURVIVOR": 11,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 232,
+      "pending_events": [],
+      "policy": "centralized",
+      "policy_version": "1",
+      "realized_environment_id": "003cd8aa41fb2d7f01b84e2c3c8293cd57d18f593aa6dcf75eea8c199d1c51e5",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 24,
+      "samples": [
+        {
+          "communication_bytes": 2743,
+          "coverage": 12.31,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 10,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 6343,
+          "coverage": 15.38,
+          "distance": 5,
+          "duplicate_exploration": 34,
+          "messages": 25,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 8407,
+          "coverage": 20.0,
+          "distance": 10,
+          "duplicate_exploration": 42,
+          "messages": 36,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 10288,
+          "coverage": 26.92,
+          "distance": 15,
+          "duplicate_exploration": 48,
+          "messages": 46,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 12467,
+          "coverage": 32.31,
+          "distance": 20,
+          "duplicate_exploration": 53,
+          "messages": 58,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 14499,
+          "coverage": 40.0,
+          "distance": 25,
+          "duplicate_exploration": 58,
+          "messages": 69,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 16482,
+          "coverage": 46.15,
+          "distance": 30,
+          "duplicate_exploration": 63,
+          "messages": 80,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 19115,
+          "coverage": 53.85,
+          "distance": 35,
+          "duplicate_exploration": 66,
+          "messages": 94,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 21746,
+          "coverage": 59.23,
+          "distance": 40,
+          "duplicate_exploration": 69,
+          "messages": 107,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 23551,
+          "coverage": 65.38,
+          "distance": 45,
+          "duplicate_exploration": 70,
+          "messages": 117,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 25547,
+          "coverage": 68.46,
+          "distance": 49,
+          "duplicate_exploration": 78,
+          "messages": 128,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 27214,
+          "coverage": 70.0,
+          "distance": 53,
+          "duplicate_exploration": 88,
+          "messages": 137,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 28817,
+          "coverage": 74.62,
+          "distance": 56,
+          "duplicate_exploration": 91,
+          "messages": 146,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 30239,
+          "coverage": 79.23,
+          "distance": 59,
+          "duplicate_exploration": 94,
+          "messages": 154,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 31627,
+          "coverage": 82.31,
+          "distance": 62,
+          "duplicate_exploration": 97,
+          "messages": 162,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 33159,
+          "coverage": 86.15,
+          "distance": 65,
+          "duplicate_exploration": 100,
+          "messages": 171,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 34582,
+          "coverage": 90.77,
+          "distance": 68,
+          "duplicate_exploration": 101,
+          "messages": 179,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 35688,
+          "coverage": 93.08,
+          "distance": 70,
+          "duplicate_exploration": 101,
+          "messages": 186,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 36733,
+          "coverage": 94.62,
+          "distance": 72,
+          "duplicate_exploration": 101,
+          "messages": 193,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 37841,
+          "coverage": 96.15,
+          "distance": 73,
+          "duplicate_exploration": 101,
+          "messages": 200,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 38702,
+          "coverage": 96.92,
+          "distance": 74,
+          "duplicate_exploration": 101,
+          "messages": 206,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 39625,
+          "coverage": 99.23,
+          "distance": 75,
+          "duplicate_exploration": 101,
+          "messages": 212,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 40694,
+          "coverage": 99.23,
+          "distance": 76,
+          "duplicate_exploration": 104,
+          "messages": 219,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 41732,
+          "coverage": 100.0,
+          "distance": 77,
+          "duplicate_exploration": 105,
+          "messages": 226,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 42592,
+          "coverage": 100.0,
+          "distance": 77,
+          "duplicate_exploration": 105,
+          "messages": 232,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 24
+        }
+      ],
+      "scenario_id": "b2d6eb778ced6bac9496ac227725a672be48198a96d7efec13b9de629ca3216f",
+      "seed": 45,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 24,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 55184,
+      "communication_overhead_bytes_per_move": 707.4871794871794,
+      "completion_simulated_seconds": 8.7,
+      "completion_ticks": 29,
+      "coverage": 100.0,
+      "distance": 78,
+      "duplicate_exploration": 103,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "CFP": 24,
+        "INFORM_MAP": 79,
+        "INFORM_SURVIVOR": 10,
+        "PROPOSE": 14,
+        "REFUSE": 106,
+        "REJECT_PROPOSAL": 6,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 256,
+      "pending_events": [],
+      "policy": "fixed",
+      "policy_version": "1",
+      "realized_environment_id": "003cd8aa41fb2d7f01b84e2c3c8293cd57d18f593aa6dcf75eea8c199d1c51e5",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 29,
+      "samples": [
+        {
+          "communication_bytes": 2078,
+          "coverage": 12.31,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 5,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 15249,
+          "coverage": 14.62,
+          "distance": 2,
+          "duplicate_exploration": 26,
+          "messages": 66,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 15919,
+          "coverage": 18.46,
+          "distance": 4,
+          "duplicate_exploration": 26,
+          "messages": 69,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 16406,
+          "coverage": 23.08,
+          "distance": 6,
+          "duplicate_exploration": 26,
+          "messages": 71,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 24814,
+          "coverage": 26.15,
+          "distance": 9,
+          "duplicate_exploration": 28,
+          "messages": 113,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 25694,
+          "coverage": 31.54,
+          "distance": 12,
+          "duplicate_exploration": 30,
+          "messages": 117,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 26366,
+          "coverage": 36.92,
+          "distance": 15,
+          "duplicate_exploration": 30,
+          "messages": 120,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 34223,
+          "coverage": 42.31,
+          "distance": 19,
+          "duplicate_exploration": 33,
+          "messages": 159,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 35078,
+          "coverage": 45.38,
+          "distance": 22,
+          "duplicate_exploration": 36,
+          "messages": 163,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 35964,
+          "coverage": 49.23,
+          "distance": 25,
+          "duplicate_exploration": 39,
+          "messages": 167,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 41234,
+          "coverage": 53.85,
+          "distance": 30,
+          "duplicate_exploration": 46,
+          "messages": 193,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 42163,
+          "coverage": 55.38,
+          "distance": 34,
+          "duplicate_exploration": 53,
+          "messages": 197,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 43293,
+          "coverage": 60.0,
+          "distance": 38,
+          "duplicate_exploration": 59,
+          "messages": 202,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 45649,
+          "coverage": 63.08,
+          "distance": 43,
+          "duplicate_exploration": 67,
+          "messages": 213,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 46574,
+          "coverage": 66.15,
+          "distance": 47,
+          "duplicate_exploration": 70,
+          "messages": 217,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 47716,
+          "coverage": 72.31,
+          "distance": 51,
+          "duplicate_exploration": 74,
+          "messages": 222,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 48853,
+          "coverage": 76.15,
+          "distance": 55,
+          "duplicate_exploration": 80,
+          "messages": 227,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 49922,
+          "coverage": 80.77,
+          "distance": 58,
+          "duplicate_exploration": 83,
+          "messages": 232,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 50666,
+          "coverage": 85.38,
+          "distance": 61,
+          "duplicate_exploration": 86,
+          "messages": 235,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 51130,
+          "coverage": 86.92,
+          "distance": 64,
+          "duplicate_exploration": 89,
+          "messages": 237,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 51778,
+          "coverage": 89.23,
+          "distance": 67,
+          "duplicate_exploration": 92,
+          "messages": 240,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 52457,
+          "coverage": 90.77,
+          "distance": 69,
+          "duplicate_exploration": 95,
+          "messages": 243,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 52951,
+          "coverage": 93.08,
+          "distance": 71,
+          "duplicate_exploration": 98,
+          "messages": 245,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 53387,
+          "coverage": 94.62,
+          "distance": 73,
+          "duplicate_exploration": 99,
+          "messages": 247,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 53818,
+          "coverage": 96.15,
+          "distance": 74,
+          "duplicate_exploration": 99,
+          "messages": 249,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 24
+        },
+        {
+          "communication_bytes": 54002,
+          "coverage": 96.92,
+          "distance": 75,
+          "duplicate_exploration": 99,
+          "messages": 250,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 25
+        },
+        {
+          "communication_bytes": 54248,
+          "coverage": 99.23,
+          "distance": 76,
+          "duplicate_exploration": 99,
+          "messages": 251,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 26
+        },
+        {
+          "communication_bytes": 54640,
+          "coverage": 99.23,
+          "distance": 77,
+          "duplicate_exploration": 102,
+          "messages": 253,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 27
+        },
+        {
+          "communication_bytes": 55001,
+          "coverage": 100.0,
+          "distance": 78,
+          "duplicate_exploration": 103,
+          "messages": 255,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 28
+        },
+        {
+          "communication_bytes": 55184,
+          "coverage": 100.0,
+          "distance": 78,
+          "duplicate_exploration": 103,
+          "messages": 256,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 29
+        }
+      ],
+      "scenario_id": "b2d6eb778ced6bac9496ac227725a672be48198a96d7efec13b9de629ca3216f",
+      "seed": 45,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 29,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 56378,
+      "communication_overhead_bytes_per_move": 722.7948717948718,
+      "completion_simulated_seconds": 8.7,
+      "completion_ticks": 29,
+      "coverage": 100.0,
+      "distance": 78,
+      "duplicate_exploration": 103,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "CFP": 24,
+        "INFORM_MAP": 79,
+        "INFORM_SURVIVOR": 10,
+        "PROPOSE": 14,
+        "REFUSE": 106,
+        "REJECT_PROPOSAL": 6,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 256,
+      "pending_events": [],
+      "policy": "adaptive",
+      "policy_version": "1",
+      "realized_environment_id": "003cd8aa41fb2d7f01b84e2c3c8293cd57d18f593aa6dcf75eea8c199d1c51e5",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 29,
+      "samples": [
+        {
+          "communication_bytes": 2078,
+          "coverage": 12.31,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 5,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 15644,
+          "coverage": 14.62,
+          "distance": 2,
+          "duplicate_exploration": 26,
+          "messages": 66,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 16314,
+          "coverage": 18.46,
+          "distance": 4,
+          "duplicate_exploration": 26,
+          "messages": 69,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 16801,
+          "coverage": 23.08,
+          "distance": 6,
+          "duplicate_exploration": 26,
+          "messages": 71,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 25476,
+          "coverage": 26.15,
+          "distance": 9,
+          "duplicate_exploration": 28,
+          "messages": 113,
+          "survivors": 0,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 26356,
+          "coverage": 31.54,
+          "distance": 12,
+          "duplicate_exploration": 30,
+          "messages": 117,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 27028,
+          "coverage": 36.92,
+          "distance": 15,
+          "duplicate_exploration": 30,
+          "messages": 120,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 35122,
+          "coverage": 42.31,
+          "distance": 19,
+          "duplicate_exploration": 33,
+          "messages": 159,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 35977,
+          "coverage": 45.38,
+          "distance": 22,
+          "duplicate_exploration": 36,
+          "messages": 163,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 36863,
+          "coverage": 49.23,
+          "distance": 25,
+          "duplicate_exploration": 39,
+          "messages": 167,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 42347,
+          "coverage": 53.85,
+          "distance": 30,
+          "duplicate_exploration": 46,
+          "messages": 193,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 43276,
+          "coverage": 55.38,
+          "distance": 34,
+          "duplicate_exploration": 53,
+          "messages": 197,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 44406,
+          "coverage": 60.0,
+          "distance": 38,
+          "duplicate_exploration": 59,
+          "messages": 202,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 46843,
+          "coverage": 63.08,
+          "distance": 43,
+          "duplicate_exploration": 67,
+          "messages": 213,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 47768,
+          "coverage": 66.15,
+          "distance": 47,
+          "duplicate_exploration": 70,
+          "messages": 217,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 48910,
+          "coverage": 72.31,
+          "distance": 51,
+          "duplicate_exploration": 74,
+          "messages": 222,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 50047,
+          "coverage": 76.15,
+          "distance": 55,
+          "duplicate_exploration": 80,
+          "messages": 227,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 51116,
+          "coverage": 80.77,
+          "distance": 58,
+          "duplicate_exploration": 83,
+          "messages": 232,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 51860,
+          "coverage": 85.38,
+          "distance": 61,
+          "duplicate_exploration": 86,
+          "messages": 235,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 52324,
+          "coverage": 86.92,
+          "distance": 64,
+          "duplicate_exploration": 89,
+          "messages": 237,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 52972,
+          "coverage": 89.23,
+          "distance": 67,
+          "duplicate_exploration": 92,
+          "messages": 240,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 53651,
+          "coverage": 90.77,
+          "distance": 69,
+          "duplicate_exploration": 95,
+          "messages": 243,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 54145,
+          "coverage": 93.08,
+          "distance": 71,
+          "duplicate_exploration": 98,
+          "messages": 245,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 54581,
+          "coverage": 94.62,
+          "distance": 73,
+          "duplicate_exploration": 99,
+          "messages": 247,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 55012,
+          "coverage": 96.15,
+          "distance": 74,
+          "duplicate_exploration": 99,
+          "messages": 249,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 24
+        },
+        {
+          "communication_bytes": 55196,
+          "coverage": 96.92,
+          "distance": 75,
+          "duplicate_exploration": 99,
+          "messages": 250,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 25
+        },
+        {
+          "communication_bytes": 55442,
+          "coverage": 99.23,
+          "distance": 76,
+          "duplicate_exploration": 99,
+          "messages": 251,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 26
+        },
+        {
+          "communication_bytes": 55834,
+          "coverage": 99.23,
+          "distance": 77,
+          "duplicate_exploration": 102,
+          "messages": 253,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 27
+        },
+        {
+          "communication_bytes": 56195,
+          "coverage": 100.0,
+          "distance": 78,
+          "duplicate_exploration": 103,
+          "messages": 255,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 28
+        },
+        {
+          "communication_bytes": 56378,
+          "coverage": 100.0,
+          "distance": 78,
+          "duplicate_exploration": 103,
+          "messages": 256,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 29
+        }
+      ],
+      "scenario_id": "b2d6eb778ced6bac9496ac227725a672be48198a96d7efec13b9de629ca3216f",
+      "seed": 45,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 29,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 0,
+      "communication_overhead_bytes_per_move": 0.0,
+      "completion_simulated_seconds": 10.8,
+      "completion_ticks": 36,
+      "coverage": 100.0,
+      "distance": 136,
+      "duplicate_exploration": 185,
+      "error": null,
+      "events": [],
+      "message_types": {},
+      "messages": 0,
+      "pending_events": [],
+      "policy": "independent",
+      "policy_version": "1",
+      "realized_environment_id": "3de145e0b295107aecf998d9cf89280287c9bf9c268da421502ce4f0b954e6c5",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 36,
+      "samples": [
+        {
+          "communication_bytes": 0,
+          "coverage": 12.31,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 0,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 16.15,
+          "distance": 5,
+          "duplicate_exploration": 34,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 19.23,
+          "distance": 10,
+          "duplicate_exploration": 44,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 23.08,
+          "distance": 15,
+          "duplicate_exploration": 54,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 26.15,
+          "distance": 20,
+          "duplicate_exploration": 65,
+          "messages": 0,
+          "survivors": 2,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 29.23,
+          "distance": 25,
+          "duplicate_exploration": 73,
+          "messages": 0,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 30.77,
+          "distance": 30,
+          "duplicate_exploration": 86,
+          "messages": 0,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 36.15,
+          "distance": 35,
+          "duplicate_exploration": 92,
+          "messages": 0,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 40.0,
+          "distance": 40,
+          "duplicate_exploration": 99,
+          "messages": 0,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 46.92,
+          "distance": 45,
+          "duplicate_exploration": 104,
+          "messages": 0,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 53.08,
+          "distance": 50,
+          "duplicate_exploration": 109,
+          "messages": 0,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 58.46,
+          "distance": 55,
+          "duplicate_exploration": 113,
+          "messages": 0,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 63.85,
+          "distance": 59,
+          "duplicate_exploration": 115,
+          "messages": 0,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 67.69,
+          "distance": 63,
+          "duplicate_exploration": 115,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 71.54,
+          "distance": 67,
+          "duplicate_exploration": 115,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 73.08,
+          "distance": 71,
+          "duplicate_exploration": 115,
+          "messages": 0,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 76.92,
+          "distance": 75,
+          "duplicate_exploration": 115,
+          "messages": 0,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 80.0,
+          "distance": 79,
+          "duplicate_exploration": 116,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 81.54,
+          "distance": 83,
+          "duplicate_exploration": 120,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 83.08,
+          "distance": 87,
+          "duplicate_exploration": 122,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 84.62,
+          "distance": 91,
+          "duplicate_exploration": 124,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 85.38,
+          "distance": 95,
+          "duplicate_exploration": 129,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 86.15,
+          "distance": 99,
+          "duplicate_exploration": 132,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 86.92,
+          "distance": 103,
+          "duplicate_exploration": 138,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 89.23,
+          "distance": 107,
+          "duplicate_exploration": 144,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 24
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 89.23,
+          "distance": 111,
+          "duplicate_exploration": 150,
+          "messages": 0,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 25
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 93.08,
+          "distance": 115,
+          "duplicate_exploration": 157,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 26
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 94.62,
+          "distance": 119,
+          "duplicate_exploration": 163,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 27
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 97.69,
+          "distance": 123,
+          "duplicate_exploration": 171,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 28
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 127,
+          "duplicate_exploration": 174,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 29
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 129,
+          "duplicate_exploration": 177,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 30
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 131,
+          "duplicate_exploration": 182,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 31
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 133,
+          "duplicate_exploration": 184,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 32
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 134,
+          "duplicate_exploration": 184,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 33
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 135,
+          "duplicate_exploration": 184,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 34
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 136,
+          "duplicate_exploration": 185,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 35
+        },
+        {
+          "communication_bytes": 0,
+          "coverage": 100.0,
+          "distance": 136,
+          "duplicate_exploration": 185,
+          "messages": 0,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 36
+        }
+      ],
+      "scenario_id": "ced429f2843f7e0d30e7ba5f17d40f540eb91b2ee38ca731fb2ab01b8bfc65a2",
+      "seed": 46,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 36,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 38354,
+      "communication_overhead_bytes_per_move": 525.3972602739726,
+      "completion_simulated_seconds": 5.7,
+      "completion_ticks": 19,
+      "coverage": 100.0,
+      "distance": 73,
+      "duplicate_exploration": 89,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "INFORM_MAP": 74,
+        "INFORM_STATUS": 100,
+        "INFORM_SURVIVOR": 14,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 205,
+      "pending_events": [],
+      "policy": "centralized",
+      "policy_version": "1",
+      "realized_environment_id": "3de145e0b295107aecf998d9cf89280287c9bf9c268da421502ce4f0b954e6c5",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 19,
+      "samples": [
+        {
+          "communication_bytes": 2887,
+          "coverage": 12.31,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 11,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 7064,
+          "coverage": 17.69,
+          "distance": 5,
+          "duplicate_exploration": 32,
+          "messages": 30,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 9380,
+          "coverage": 20.77,
+          "distance": 10,
+          "duplicate_exploration": 41,
+          "messages": 43,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 11732,
+          "coverage": 27.69,
+          "distance": 15,
+          "duplicate_exploration": 47,
+          "messages": 56,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 13557,
+          "coverage": 33.85,
+          "distance": 20,
+          "duplicate_exploration": 52,
+          "messages": 66,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 15589,
+          "coverage": 41.54,
+          "distance": 25,
+          "duplicate_exploration": 57,
+          "messages": 77,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 17415,
+          "coverage": 46.92,
+          "distance": 30,
+          "duplicate_exploration": 62,
+          "messages": 87,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 19276,
+          "coverage": 56.15,
+          "distance": 35,
+          "duplicate_exploration": 62,
+          "messages": 97,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 21670,
+          "coverage": 59.23,
+          "distance": 40,
+          "duplicate_exploration": 64,
+          "messages": 109,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 23594,
+          "coverage": 64.62,
+          "distance": 45,
+          "duplicate_exploration": 66,
+          "messages": 119,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 25655,
+          "coverage": 72.31,
+          "distance": 50,
+          "duplicate_exploration": 70,
+          "messages": 130,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 27509,
+          "coverage": 76.15,
+          "distance": 54,
+          "duplicate_exploration": 75,
+          "messages": 140,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 29109,
+          "coverage": 79.23,
+          "distance": 58,
+          "duplicate_exploration": 81,
+          "messages": 149,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 30707,
+          "coverage": 83.08,
+          "distance": 61,
+          "duplicate_exploration": 85,
+          "messages": 158,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 32062,
+          "coverage": 84.62,
+          "distance": 64,
+          "duplicate_exploration": 89,
+          "messages": 166,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 33592,
+          "coverage": 90.77,
+          "distance": 67,
+          "duplicate_exploration": 89,
+          "messages": 175,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 34884,
+          "coverage": 93.08,
+          "distance": 69,
+          "duplicate_exploration": 89,
+          "messages": 183,
+          "survivors": 7,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 36201,
+          "coverage": 96.92,
+          "distance": 71,
+          "duplicate_exploration": 89,
+          "messages": 191,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 37311,
+          "coverage": 100.0,
+          "distance": 73,
+          "duplicate_exploration": 89,
+          "messages": 198,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 38354,
+          "coverage": 100.0,
+          "distance": 73,
+          "duplicate_exploration": 89,
+          "messages": 205,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 19
+        }
+      ],
+      "scenario_id": "ced429f2843f7e0d30e7ba5f17d40f540eb91b2ee38ca731fb2ab01b8bfc65a2",
+      "seed": 46,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 19,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 56921,
+      "communication_overhead_bytes_per_move": 779.7397260273973,
+      "completion_simulated_seconds": 7.2,
+      "completion_ticks": 24,
+      "coverage": 100.0,
+      "distance": 73,
+      "duplicate_exploration": 88,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "CFP": 26,
+        "INFORM_MAP": 74,
+        "INFORM_SURVIVOR": 14,
+        "PROPOSE": 15,
+        "REFUSE": 115,
+        "REJECT_PROPOSAL": 7,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 268,
+      "pending_events": [],
+      "policy": "fixed",
+      "policy_version": "1",
+      "realized_environment_id": "3de145e0b295107aecf998d9cf89280287c9bf9c268da421502ce4f0b954e6c5",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 24,
+      "samples": [
+        {
+          "communication_bytes": 2221,
+          "coverage": 12.31,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 6,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 15681,
+          "coverage": 16.92,
+          "distance": 2,
+          "duplicate_exploration": 24,
+          "messages": 69,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 16171,
+          "coverage": 19.23,
+          "distance": 4,
+          "duplicate_exploration": 25,
+          "messages": 71,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 16983,
+          "coverage": 23.85,
+          "distance": 6,
+          "duplicate_exploration": 25,
+          "messages": 75,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 25472,
+          "coverage": 27.69,
+          "distance": 9,
+          "duplicate_exploration": 27,
+          "messages": 118,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 26351,
+          "coverage": 33.08,
+          "distance": 12,
+          "duplicate_exploration": 29,
+          "messages": 122,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 27021,
+          "coverage": 38.46,
+          "distance": 15,
+          "duplicate_exploration": 29,
+          "messages": 125,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 34114,
+          "coverage": 44.62,
+          "distance": 19,
+          "duplicate_exploration": 32,
+          "messages": 162,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 35261,
+          "coverage": 47.69,
+          "distance": 22,
+          "duplicate_exploration": 35,
+          "messages": 168,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 35940,
+          "coverage": 49.23,
+          "distance": 24,
+          "duplicate_exploration": 38,
+          "messages": 171,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 42187,
+          "coverage": 51.54,
+          "distance": 28,
+          "duplicate_exploration": 44,
+          "messages": 201,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 43254,
+          "coverage": 53.85,
+          "distance": 31,
+          "duplicate_exploration": 50,
+          "messages": 206,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 44142,
+          "coverage": 56.15,
+          "distance": 34,
+          "duplicate_exploration": 54,
+          "messages": 210,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 47724,
+          "coverage": 58.46,
+          "distance": 39,
+          "duplicate_exploration": 60,
+          "messages": 227,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 48710,
+          "coverage": 63.08,
+          "distance": 44,
+          "duplicate_exploration": 65,
+          "messages": 231,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 50091,
+          "coverage": 70.0,
+          "distance": 49,
+          "duplicate_exploration": 70,
+          "messages": 237,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 51240,
+          "coverage": 72.31,
+          "distance": 54,
+          "duplicate_exploration": 77,
+          "messages": 242,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 52439,
+          "coverage": 81.54,
+          "distance": 59,
+          "duplicate_exploration": 79,
+          "messages": 247,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 53547,
+          "coverage": 85.38,
+          "distance": 63,
+          "duplicate_exploration": 83,
+          "messages": 252,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 54793,
+          "coverage": 91.54,
+          "distance": 67,
+          "duplicate_exploration": 86,
+          "messages": 258,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 55625,
+          "coverage": 94.62,
+          "distance": 70,
+          "duplicate_exploration": 87,
+          "messages": 262,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 56240,
+          "coverage": 96.15,
+          "distance": 71,
+          "duplicate_exploration": 88,
+          "messages": 265,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 56489,
+          "coverage": 97.69,
+          "distance": 72,
+          "duplicate_exploration": 88,
+          "messages": 266,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 56738,
+          "coverage": 100.0,
+          "distance": 73,
+          "duplicate_exploration": 88,
+          "messages": 267,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 56921,
+          "coverage": 100.0,
+          "distance": 73,
+          "duplicate_exploration": 88,
+          "messages": 268,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 24
+        }
+      ],
+      "scenario_id": "ced429f2843f7e0d30e7ba5f17d40f540eb91b2ee38ca731fb2ab01b8bfc65a2",
+      "seed": 46,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 24,
+      "unapplied_failures": []
+    },
+    {
+      "communication_bytes": 58164,
+      "communication_overhead_bytes_per_move": 796.7671232876712,
+      "completion_simulated_seconds": 7.2,
+      "completion_ticks": 24,
+      "coverage": 100.0,
+      "distance": 73,
+      "duplicate_exploration": 88,
+      "error": null,
+      "events": [],
+      "message_types": {
+        "ACCEPT_PROPOSAL": 8,
+        "CFP": 26,
+        "INFORM_MAP": 74,
+        "INFORM_SURVIVOR": 14,
+        "PROPOSE": 15,
+        "REFUSE": 115,
+        "REJECT_PROPOSAL": 7,
+        "TASK_COMPLETE": 9
+      },
+      "messages": 268,
+      "pending_events": [],
+      "policy": "adaptive",
+      "policy_version": "1",
+      "realized_environment_id": "3de145e0b295107aecf998d9cf89280287c9bf9c268da421502ce4f0b954e6c5",
+      "recoveries": [],
+      "repetition": 0,
+      "restricted_completion_ticks": 24,
+      "samples": [
+        {
+          "communication_bytes": 2221,
+          "coverage": 12.31,
+          "distance": 0,
+          "duplicate_exploration": 24,
+          "messages": 6,
+          "survivors": 1,
+          "survivors_total": 8,
+          "tick": 0
+        },
+        {
+          "communication_bytes": 16076,
+          "coverage": 16.92,
+          "distance": 2,
+          "duplicate_exploration": 24,
+          "messages": 69,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 1
+        },
+        {
+          "communication_bytes": 16566,
+          "coverage": 19.23,
+          "distance": 4,
+          "duplicate_exploration": 25,
+          "messages": 71,
+          "survivors": 3,
+          "survivors_total": 8,
+          "tick": 2
+        },
+        {
+          "communication_bytes": 17378,
+          "coverage": 23.85,
+          "distance": 6,
+          "duplicate_exploration": 25,
+          "messages": 75,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 3
+        },
+        {
+          "communication_bytes": 26134,
+          "coverage": 27.69,
+          "distance": 9,
+          "duplicate_exploration": 27,
+          "messages": 118,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 4
+        },
+        {
+          "communication_bytes": 27013,
+          "coverage": 33.08,
+          "distance": 12,
+          "duplicate_exploration": 29,
+          "messages": 122,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 5
+        },
+        {
+          "communication_bytes": 27683,
+          "coverage": 38.46,
+          "distance": 15,
+          "duplicate_exploration": 29,
+          "messages": 125,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 6
+        },
+        {
+          "communication_bytes": 34934,
+          "coverage": 44.62,
+          "distance": 19,
+          "duplicate_exploration": 32,
+          "messages": 162,
+          "survivors": 4,
+          "survivors_total": 8,
+          "tick": 7
+        },
+        {
+          "communication_bytes": 36081,
+          "coverage": 47.69,
+          "distance": 22,
+          "duplicate_exploration": 35,
+          "messages": 168,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 8
+        },
+        {
+          "communication_bytes": 36760,
+          "coverage": 49.23,
+          "distance": 24,
+          "duplicate_exploration": 38,
+          "messages": 171,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 9
+        },
+        {
+          "communication_bytes": 43272,
+          "coverage": 51.54,
+          "distance": 28,
+          "duplicate_exploration": 44,
+          "messages": 201,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 10
+        },
+        {
+          "communication_bytes": 44339,
+          "coverage": 53.85,
+          "distance": 31,
+          "duplicate_exploration": 50,
+          "messages": 206,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 11
+        },
+        {
+          "communication_bytes": 45227,
+          "coverage": 56.15,
+          "distance": 34,
+          "duplicate_exploration": 54,
+          "messages": 210,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 12
+        },
+        {
+          "communication_bytes": 48967,
+          "coverage": 58.46,
+          "distance": 39,
+          "duplicate_exploration": 60,
+          "messages": 227,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 13
+        },
+        {
+          "communication_bytes": 49953,
+          "coverage": 63.08,
+          "distance": 44,
+          "duplicate_exploration": 65,
+          "messages": 231,
+          "survivors": 5,
+          "survivors_total": 8,
+          "tick": 14
+        },
+        {
+          "communication_bytes": 51334,
+          "coverage": 70.0,
+          "distance": 49,
+          "duplicate_exploration": 70,
+          "messages": 237,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 15
+        },
+        {
+          "communication_bytes": 52483,
+          "coverage": 72.31,
+          "distance": 54,
+          "duplicate_exploration": 77,
+          "messages": 242,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 16
+        },
+        {
+          "communication_bytes": 53682,
+          "coverage": 81.54,
+          "distance": 59,
+          "duplicate_exploration": 79,
+          "messages": 247,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 17
+        },
+        {
+          "communication_bytes": 54790,
+          "coverage": 85.38,
+          "distance": 63,
+          "duplicate_exploration": 83,
+          "messages": 252,
+          "survivors": 6,
+          "survivors_total": 8,
+          "tick": 18
+        },
+        {
+          "communication_bytes": 56036,
+          "coverage": 91.54,
+          "distance": 67,
+          "duplicate_exploration": 86,
+          "messages": 258,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 19
+        },
+        {
+          "communication_bytes": 56868,
+          "coverage": 94.62,
+          "distance": 70,
+          "duplicate_exploration": 87,
+          "messages": 262,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 20
+        },
+        {
+          "communication_bytes": 57483,
+          "coverage": 96.15,
+          "distance": 71,
+          "duplicate_exploration": 88,
+          "messages": 265,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 21
+        },
+        {
+          "communication_bytes": 57732,
+          "coverage": 97.69,
+          "distance": 72,
+          "duplicate_exploration": 88,
+          "messages": 266,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 22
+        },
+        {
+          "communication_bytes": 57981,
+          "coverage": 100.0,
+          "distance": 73,
+          "duplicate_exploration": 88,
+          "messages": 267,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 23
+        },
+        {
+          "communication_bytes": 58164,
+          "coverage": 100.0,
+          "distance": 73,
+          "duplicate_exploration": 88,
+          "messages": 268,
+          "survivors": 8,
+          "survivors_total": 8,
+          "tick": 24
+        }
+      ],
+      "scenario_id": "ced429f2843f7e0d30e7ba5f17d40f540eb91b2ee38ca731fb2ab01b8bfc65a2",
+      "seed": 46,
+      "status": "complete",
+      "success": true,
+      "survivors": 8,
+      "survivors_total": 8,
+      "tick": 24,
+      "unapplied_failures": []
+    }
+  ],
+  "scenarios": {
+    "1fdfdf478dccd87d99cea34dbee0de67efb7c1dae5f02ecd552fab0335b4e7ec": {
+      "blocked": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          10
+        ]
+      ],
+      "config": {
+        "drone_count": 5,
+        "obstacle_fraction": 0.1,
+        "sector_cols": 3,
+        "sector_rows": 3,
+        "seed": 42,
+        "size": 12,
+        "survivor_count": 8,
+        "tick_ms": 300
+      },
+      "spawns": [
+        [
+          6,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "survivors": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ]
+    },
+    "7089bce690d021de2ec4916aab6aba45e438c4e46ae283c305a42c452b511ef4": {
+      "blocked": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          8
+        ]
+      ],
+      "config": {
+        "drone_count": 5,
+        "obstacle_fraction": 0.1,
+        "sector_cols": 3,
+        "sector_rows": 3,
+        "seed": 43,
+        "size": 12,
+        "survivor_count": 8,
+        "tick_ms": 300
+      },
+      "spawns": [
+        [
+          6,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "survivors": [
+        [
+          0,
+          7
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          5
+        ]
+      ]
+    },
+    "ac363308e915fa2c36f3abb9b3444d423c97f31324c70fb10b7ddf5ba93e6020": {
+      "blocked": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "config": {
+        "drone_count": 5,
+        "obstacle_fraction": 0.1,
+        "sector_cols": 3,
+        "sector_rows": 3,
+        "seed": 44,
+        "size": 12,
+        "survivor_count": 8,
+        "tick_ms": 300
+      },
+      "spawns": [
+        [
+          6,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "survivors": [
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          11
+        ]
+      ]
+    },
+    "b2d6eb778ced6bac9496ac227725a672be48198a96d7efec13b9de629ca3216f": {
+      "blocked": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          11,
+          0
+        ]
+      ],
+      "config": {
+        "drone_count": 5,
+        "obstacle_fraction": 0.1,
+        "sector_cols": 3,
+        "sector_rows": 3,
+        "seed": 45,
+        "size": 12,
+        "survivor_count": 8,
+        "tick_ms": 300
+      },
+      "spawns": [
+        [
+          6,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "survivors": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          6
+        ]
+      ]
+    },
+    "ced429f2843f7e0d30e7ba5f17d40f540eb91b2ee38ca731fb2ab01b8bfc65a2": {
+      "blocked": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          5
+        ]
+      ],
+      "config": {
+        "drone_count": 5,
+        "obstacle_fraction": 0.1,
+        "sector_cols": 3,
+        "sector_rows": 3,
+        "seed": 46,
+        "size": 12,
+        "survivor_count": 8,
+        "tick_ms": 300
+      },
+      "spawns": [
+        [
+          6,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "survivors": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          7
+        ]
+      ]
+    }
+  },
+  "summary": {
+    "adaptive": {
+      "assigned_failures": 0,
+      "distinct_seeds": 5,
+      "metrics": {
+        "communication_bytes": {
+          "mean": 56157.6,
+          "mean_ci95": [
+            54829.8,
+            57443.4
+          ],
+          "median": 56378,
+          "n": 5,
+          "standard_deviation": 1770.563836748057
+        },
+        "communication_overhead_bytes_per_move": {
+          "mean": 785.7061912217952,
+          "mean_ci95": [
+            738.769617635564,
+            842.311301369863
+          ],
+          "median": 781.9295774647887,
+          "n": 5,
+          "standard_deviation": 68.1094227812204
+        },
+        "completion_ticks_successful_only": {
+          "mean": 24.6,
+          "mean_ci95": [
+            22.8,
+            27
+          ],
+          "median": 24,
+          "n": 5,
+          "standard_deviation": 2.6076809620810595
+        },
+        "coverage": {
+          "mean": 100.0,
+          "mean_ci95": [
+            100.0,
+            100.0
+          ],
+          "median": 100.0,
+          "n": 5,
+          "standard_deviation": 0.0
+        },
+        "distance": {
+          "mean": 71.8,
+          "mean_ci95": [
+            67.6,
+            75.6
+          ],
+          "median": 73,
+          "n": 5,
+          "standard_deviation": 5.06951674225463
+        },
+        "duplicate_exploration": {
+          "mean": 84.6,
+          "mean_ci95": [
+            71.8,
+            96
+          ],
+          "median": 88,
+          "n": 5,
+          "standard_deviation": 15.565988564816562
+        },
+        "messages": {
+          "mean": 256.2,
+          "mean_ci95": [
+            248.4,
+            264
+          ],
+          "median": 256,
+          "n": 5,
+          "standard_deviation": 10.353743284435827
+        },
+        "restricted_completion_ticks": {
+          "mean": 24.6,
+          "mean_ci95": [
+            22.8,
+            27
+          ],
+          "median": 24,
+          "n": 5,
+          "standard_deviation": 2.6076809620810595
+        },
+        "restricted_recovery_delay": {
+          "mean": null,
+          "mean_ci95": null,
+          "median": null,
+          "n": 0,
+          "standard_deviation": null
+        },
+        "survivors": {
+          "mean": 8,
+          "mean_ci95": [
+            8,
+            8
+          ],
+          "median": 8,
+          "n": 5,
+          "standard_deviation": 0.0
+        },
+        "tick": {
+          "mean": 24.6,
+          "mean_ci95": [
+            22.8,
+            27
+          ],
+          "median": 24,
+          "n": 5,
+          "standard_deviation": 2.6076809620810595
+        }
+      },
+      "recoveries": 0,
+      "recovery_censored": 0,
+      "runs": 5,
+      "success_rate": 1.0,
+      "success_rate_wilson_ci95": [
+        0.5655175352168251,
+        1
+      ],
+      "successes": 5,
+      "tasks_completed_by_peer": 0
+    },
+    "centralized": {
+      "assigned_failures": 0,
+      "distinct_seeds": 5,
+      "metrics": {
+        "communication_bytes": {
+          "mean": 39192.6,
+          "mean_ci95": [
+            37683.8,
+            41016.8
+          ],
+          "median": 38654,
+          "n": 5,
+          "standard_deviation": 2178.168221235449
+        },
+        "communication_overhead_bytes_per_move": {
+          "mean": 530.8036270869695,
+          "mean_ci95": [
+            523.739992595335,
+            542.5110476190476
+          ],
+          "median": 525.3972602739726,
+          "n": 5,
+          "standard_deviation": 12.707443729043948
+        },
+        "completion_ticks_successful_only": {
+          "mean": 20.6,
+          "mean_ci95": [
+            18.8,
+            22.4
+          ],
+          "median": 21,
+          "n": 5,
+          "standard_deviation": 2.3021728866442674
+        },
+        "coverage": {
+          "mean": 100.0,
+          "mean_ci95": [
+            100.0,
+            100.0
+          ],
+          "median": 100.0,
+          "n": 5,
+          "standard_deviation": 0.0
+        },
+        "distance": {
+          "mean": 73.8,
+          "mean_ci95": [
+            71.8,
+            75.8
+          ],
+          "median": 74,
+          "n": 5,
+          "standard_deviation": 2.588435821108957
+        },
+        "duplicate_exploration": {
+          "mean": 89.4,
+          "mean_ci95": [
+            83.6,
+            97.4
+          ],
+          "median": 88,
+          "n": 5,
+          "standard_deviation": 9.235799911215054
+        },
+        "messages": {
+          "mean": 211.2,
+          "mean_ci95": [
+            201,
+            222.8
+          ],
+          "median": 209,
+          "n": 5,
+          "standard_deviation": 13.718600511714014
+        },
+        "restricted_completion_ticks": {
+          "mean": 20.6,
+          "mean_ci95": [
+            18.8,
+            22.4
+          ],
+          "median": 21,
+          "n": 5,
+          "standard_deviation": 2.3021728866442674
+        },
+        "restricted_recovery_delay": {
+          "mean": null,
+          "mean_ci95": null,
+          "median": null,
+          "n": 0,
+          "standard_deviation": null
+        },
+        "survivors": {
+          "mean": 8,
+          "mean_ci95": [
+            8,
+            8
+          ],
+          "median": 8,
+          "n": 5,
+          "standard_deviation": 0.0
+        },
+        "tick": {
+          "mean": 20.6,
+          "mean_ci95": [
+            18.8,
+            22.4
+          ],
+          "median": 21,
+          "n": 5,
+          "standard_deviation": 2.3021728866442674
+        }
+      },
+      "recoveries": 0,
+      "recovery_censored": 0,
+      "runs": 5,
+      "success_rate": 1.0,
+      "success_rate_wilson_ci95": [
+        0.5655175352168251,
+        1
+      ],
+      "successes": 5,
+      "tasks_completed_by_peer": 0
+    },
+    "fixed": {
+      "assigned_failures": 0,
+      "distinct_seeds": 5,
+      "metrics": {
+        "communication_bytes": {
+          "mean": 54906.4,
+          "mean_ci95": [
+            53616.2,
+            56166.6
+          ],
+          "median": 55184,
+          "n": 5,
+          "standard_deviation": 1726.2352968236978
+        },
+        "communication_overhead_bytes_per_move": {
+          "mean": 768.1454667193537,
+          "mean_ci95": [
+            722.6825430277485,
+            822.7605308219178
+          ],
+          "median": 764.0,
+          "n": 5,
+          "standard_deviation": 65.7053798919724
+        },
+        "completion_ticks_successful_only": {
+          "mean": 24.6,
+          "mean_ci95": [
+            22.8,
+            27
+          ],
+          "median": 24,
+          "n": 5,
+          "standard_deviation": 2.6076809620810595
+        },
+        "coverage": {
+          "mean": 100.0,
+          "mean_ci95": [
+            100.0,
+            100.0
+          ],
+          "median": 100.0,
+          "n": 5,
+          "standard_deviation": 0.0
+        },
+        "distance": {
+          "mean": 71.8,
+          "mean_ci95": [
+            67.6,
+            75.6
+          ],
+          "median": 73,
+          "n": 5,
+          "standard_deviation": 5.06951674225463
+        },
+        "duplicate_exploration": {
+          "mean": 84.6,
+          "mean_ci95": [
+            71.8,
+            96
+          ],
+          "median": 88,
+          "n": 5,
+          "standard_deviation": 15.565988564816562
+        },
+        "messages": {
+          "mean": 256.2,
+          "mean_ci95": [
+            248.4,
+            264
+          ],
+          "median": 256,
+          "n": 5,
+          "standard_deviation": 10.353743284435827
+        },
+        "restricted_completion_ticks": {
+          "mean": 24.6,
+          "mean_ci95": [
+            22.8,
+            27
+          ],
+          "median": 24,
+          "n": 5,
+          "standard_deviation": 2.6076809620810595
+        },
+        "restricted_recovery_delay": {
+          "mean": null,
+          "mean_ci95": null,
+          "median": null,
+          "n": 0,
+          "standard_deviation": null
+        },
+        "survivors": {
+          "mean": 8,
+          "mean_ci95": [
+            8,
+            8
+          ],
+          "median": 8,
+          "n": 5,
+          "standard_deviation": 0.0
+        },
+        "tick": {
+          "mean": 24.6,
+          "mean_ci95": [
+            22.8,
+            27
+          ],
+          "median": 24,
+          "n": 5,
+          "standard_deviation": 2.6076809620810595
+        }
+      },
+      "recoveries": 0,
+      "recovery_censored": 0,
+      "runs": 5,
+      "success_rate": 1.0,
+      "success_rate_wilson_ci95": [
+        0.5655175352168251,
+        1
+      ],
+      "successes": 5,
+      "tasks_completed_by_peer": 0
+    },
+    "independent": {
+      "assigned_failures": 0,
+      "distinct_seeds": 5,
+      "metrics": {
+        "communication_bytes": {
+          "mean": 0,
+          "mean_ci95": [
+            0,
+            0
+          ],
+          "median": 0,
+          "n": 5,
+          "standard_deviation": 0.0
+        },
+        "communication_overhead_bytes_per_move": {
+          "mean": 0.0,
+          "mean_ci95": [
+            0.0,
+            0.0
+          ],
+          "median": 0.0,
+          "n": 5,
+          "standard_deviation": 0.0
+        },
+        "completion_ticks_successful_only": {
+          "mean": 34.6,
+          "mean_ci95": [
+            32.6,
+            36.6
+          ],
+          "median": 35,
+          "n": 5,
+          "standard_deviation": 2.6076809620810595
+        },
+        "coverage": {
+          "mean": 100.0,
+          "mean_ci95": [
+            100.0,
+            100.0
+          ],
+          "median": 100.0,
+          "n": 5,
+          "standard_deviation": 0.0
+        },
+        "distance": {
+          "mean": 129.6,
+          "mean_ci95": [
+            127,
+            132.8
+          ],
+          "median": 129,
+          "n": 5,
+          "standard_deviation": 3.9115214431215892
+        },
+        "duplicate_exploration": {
+          "mean": 190,
+          "mean_ci95": [
+            185.6,
+            196.2
+          ],
+          "median": 188,
+          "n": 5,
+          "standard_deviation": 7.035623639735144
+        },
+        "messages": {
+          "mean": 0,
+          "mean_ci95": [
+            0,
+            0
+          ],
+          "median": 0,
+          "n": 5,
+          "standard_deviation": 0.0
+        },
+        "restricted_completion_ticks": {
+          "mean": 34.6,
+          "mean_ci95": [
+            32.6,
+            36.6
+          ],
+          "median": 35,
+          "n": 5,
+          "standard_deviation": 2.6076809620810595
+        },
+        "restricted_recovery_delay": {
+          "mean": null,
+          "mean_ci95": null,
+          "median": null,
+          "n": 0,
+          "standard_deviation": null
+        },
+        "survivors": {
+          "mean": 8,
+          "mean_ci95": [
+            8,
+            8
+          ],
+          "median": 8,
+          "n": 5,
+          "standard_deviation": 0.0
+        },
+        "tick": {
+          "mean": 34.6,
+          "mean_ci95": [
+            32.6,
+            36.6
+          ],
+          "median": 35,
+          "n": 5,
+          "standard_deviation": 2.6076809620810595
+        }
+      },
+      "recoveries": 0,
+      "recovery_censored": 0,
+      "runs": 5,
+      "success_rate": 1.0,
+      "success_rate_wilson_ci95": [
+        0.5655175352168251,
+        1
+      ],
+      "successes": 5,
+      "tasks_completed_by_peer": 0
+    }
+  },
+  "version": 1
+}

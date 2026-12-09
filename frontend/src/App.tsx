@@ -8,12 +8,15 @@ import {
   WifiOff,
   X,
 } from "lucide-react";
+import { strategyNames } from "./lib/types";
+import { ExperimentDashboard } from "./components/ExperimentDashboard";
 import { useSimulation } from "./hooks/useSimulation";
 import { ScenarioPanel } from "./components/ScenarioPanel";
 import { Toolbar } from "./components/Toolbar";
 import { AgentInspector } from "./components/AgentInspector";
 import { DisasterMap } from "./components/DisasterMap";
 import { CommunicationTrace } from "./components/CommunicationTrace";
+import { EventControls } from "./components/EventControls";
 import { Performance } from "./components/Performance";
 
 export default function App() {
@@ -24,6 +27,7 @@ export default function App() {
     view === "truth",
   );
   const [selected, setSelected] = useState("D01");
+  const [tab, setTab] = useState<"simulation" | "experiments">("simulation");
   const [help, setHelp] = useState(false);
   useEffect(() => {
     if (state && !state.drones.some((d) => d.id === selected))
@@ -113,16 +117,17 @@ export default function App() {
                 ACCEPT_PROPOSAL with matching auction IDs.
               </li>
               <li>
-                Select a drone. Inspect its own belief map, utility calculation,
-                intention and received messages.
+                Select a drone. Inspect its beliefs, competing desires,
+                committed intention, plan and reasoning cycle.
               </li>
               <li>
                 Disable an assigned drone. Step forward until its sector is
                 awarded to another drone; inspect FAILURE and the new auction.
               </li>
               <li>
-                Compare the observed map with Ground truth (debug), then reset
-                to reproduce the same seed.
+                Use Experiments to compare four strategies on matching seeds and
+                export CSV. Reset the simulation to reproduce the current
+                scenario.
               </li>
             </ol>
           </section>
@@ -139,7 +144,26 @@ export default function App() {
             </button>
           </div>
         )}
-        {!state ? (
+        <nav className="workspace-tabs" aria-label="Research workspace">
+          <button
+            aria-pressed={tab === "simulation"}
+            onClick={() => setTab("simulation")}
+          >
+            Simulation
+          </button>
+          <button
+            aria-pressed={tab === "experiments"}
+            onClick={() => setTab("experiments")}
+          >
+            Experiments
+          </button>
+          <span className="active-strategy">
+            {strategyNames[state?.config.strategy ?? "fixed"]}
+          </span>
+        </nav>
+        {tab === "experiments" && state ? (
+          <ExperimentDashboard config={state.config} />
+        ) : !state ? (
           <div className="loading-panel">
             <div className="loading-orbit" />
             <h2>Connecting to the simulation engine</h2>
@@ -191,6 +215,11 @@ export default function App() {
                         : "Search ended. Remaining sectors are marked unreachable."}
                   </div>
                 )}
+                <EventControls
+                  state={state}
+                  disabled={disabled}
+                  command={command}
+                />
                 <Performance state={state} />
                 <CommunicationTrace state={state} />
               </div>
@@ -210,11 +239,10 @@ export default function App() {
         <footer>
           <span>
             <span className="tiny-dot" /> SwarmRescue{" "}
-            <span className="footer-version">v1.0</span>
+            <span className="footer-version">v2.0</span>
           </span>
           <span>
-            Software agents · Perfect local sensing · Reliable tick-based
-            communication
+            Software agents · Perfect local sensing · Tick-based communication
           </span>
           <span>CM3630 / MULTI-AGENT SYSTEMS</span>
         </footer>

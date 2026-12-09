@@ -24,6 +24,7 @@ export function AgentInspector({
   onPrivateView,
   privateView,
 }: Props) {
+  const bdi = drone?.bdi;
   return (
     <aside className="intelligence-panel">
       <div className="section-heading">
@@ -101,9 +102,114 @@ export function AgentInspector({
               : "View this agent’s belief map"}
             <ChevronRight size={14} />
           </button>
+          {bdi && (
+            <section className="bdi-panel" aria-label="BDI reasoning">
+              <div className="section-heading">
+                <span>Belief–Desire–Intention</span>
+              </div>
+              <div className="bdi-beliefs">
+                <span>Beliefs · revision {bdi.belief_revision}</span>
+                <strong>
+                  {drone.known_map.length} cells · {drone.seen_survivors.length}{" "}
+                  survivors
+                </strong>
+              </div>
+              <h3>Desires</h3>
+              <div className="goal-list">
+                {bdi.goals.map((goal) => (
+                  <div
+                    key={goal.name}
+                    className={
+                      goal.name === bdi.intention.goal
+                        ? "goal selected-goal"
+                        : "goal"
+                    }
+                  >
+                    <div>
+                      <strong>
+                        {goal.name.replaceAll("_", " ").toLowerCase()}
+                      </strong>
+                      <span>
+                        {goal.eligible ? goal.priority : "Ineligible"}
+                      </span>
+                    </div>
+                    <p>{goal.reason}</p>
+                  </div>
+                ))}
+              </div>
+              <h3>Committed intention</h3>
+              <div className="bdi-commitment">
+                <strong>
+                  #{bdi.intention.id} ·{" "}
+                  {bdi.intention.goal.replaceAll("_", " ").toLowerCase()}
+                </strong>
+                <p>{bdi.intention.reason}</p>
+                <span>
+                  Committed at T{bdi.intention.since} ·{" "}
+                  {bdi.intention.sector ?? "No sector"}
+                </span>
+                <p>
+                  Plan:{" "}
+                  {bdi.intention.path === null
+                    ? "No reachable vantage"
+                    : bdi.intention.path.length
+                      ? bdi.intention.path
+                          .slice(0, 4)
+                          .map((p) => p.join(", "))
+                          .join(" → ") +
+                        (bdi.intention.path.length > 4 ? " …" : "")
+                      : "Awaiting action"}
+                </p>
+              </div>
+              <h3>Decision explanation</h3>
+              <p className="bdi-explanation">{bdi.reconsideration}</p>
+              {drone.cooperation && (
+                <p className="bdi-explanation">
+                  Adaptive feedback: {drone.cooperation.feedback.toFixed(1)}
+                </p>
+              )}
+              <details className="decision-details">
+                <summary>Reasoning cycle</summary>
+                <ol>
+                  {bdi.cycle
+                    .slice()
+                    .reverse()
+                    .map((event, i) => (
+                      <li key={i}>
+                        <strong>
+                          T{event.tick} · {event.stage.replaceAll("_", " ")}
+                        </strong>
+                        <p>{event.reason}</p>
+                      </li>
+                    ))}
+                </ol>
+              </details>
+              {bdi.conflicts.length > 0 && (
+                <details className="decision-details">
+                  <summary>Belief conflicts ({bdi.conflicts.length})</summary>
+                  <ol>
+                    {bdi.conflicts.map((c, i) => (
+                      <li key={i}>
+                        T{c.tick} · {c.cell.join(", ")} · {c.previous} →{" "}
+                        {c.incoming} ·{" "}
+                        {c.accepted ? "Revised" : "Older evidence ignored"}
+                      </li>
+                    ))}
+                  </ol>
+                </details>
+              )}
+            </section>
+          )}
           <div className="reason-block">
             <span className="eyebrow">LATEST BID REASONING</span>
-            <p>{drone.bid_reason}</p>
+            <p>
+              {state.config.strategy === "centralized"
+                ? (state.sectors.find((s) => s.owner === drone.id)
+                    ?.last_award ?? drone.bid_reason)
+                : state.config.strategy === "independent"
+                  ? "Search sectors follow this agent’s fixed partition. Exploration uses its local observations."
+                  : drone.bid_reason}
+            </p>
           </div>
           <details className="decision-details">
             <summary>

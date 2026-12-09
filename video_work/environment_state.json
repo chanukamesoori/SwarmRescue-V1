@@ -1,0 +1,1288 @@
+{
+  "version": 1,
+  "tick": 0,
+  "config": {
+    "seed": 42,
+    "size": 30,
+    "drone_count": 5,
+    "survivor_count": 8,
+    "obstacle_fraction": 0.1,
+    "sector_rows": 3,
+    "sector_cols": 3,
+    "tick_ms": 300,
+    "strategy": "fixed"
+  },
+  "terminal": false,
+  "base": [
+    15,
+    28
+  ],
+  "observed": [
+    {
+      "x": 13,
+      "y": 27,
+      "terrain": "no_fly"
+    },
+    {
+      "x": 13,
+      "y": 28,
+      "terrain": "free"
+    },
+    {
+      "x": 13,
+      "y": 29,
+      "terrain": "free"
+    },
+    {
+      "x": 14,
+      "y": 26,
+      "terrain": "no_fly"
+    },
+    {
+      "x": 14,
+      "y": 27,
+      "terrain": "free"
+    },
+    {
+      "x": 14,
+      "y": 28,
+      "terrain": "free"
+    },
+    {
+      "x": 14,
+      "y": 29,
+      "terrain": "free"
+    },
+    {
+      "x": 15,
+      "y": 26,
+      "terrain": "free"
+    },
+    {
+      "x": 15,
+      "y": 27,
+      "terrain": "free"
+    },
+    {
+      "x": 15,
+      "y": 28,
+      "terrain": "free"
+    },
+    {
+      "x": 15,
+      "y": 29,
+      "terrain": "free"
+    },
+    {
+      "x": 16,
+      "y": 26,
+      "terrain": "free"
+    },
+    {
+      "x": 16,
+      "y": 27,
+      "terrain": "free"
+    },
+    {
+      "x": 16,
+      "y": 28,
+      "terrain": "free"
+    },
+    {
+      "x": 16,
+      "y": 29,
+      "terrain": "free"
+    },
+    {
+      "x": 17,
+      "y": 27,
+      "terrain": "free"
+    },
+    {
+      "x": 17,
+      "y": 28,
+      "terrain": "free"
+    },
+    {
+      "x": 17,
+      "y": 29,
+      "terrain": "free"
+    }
+  ],
+  "flooded": [],
+  "environment": {
+    "pending": 0,
+    "events": []
+  },
+  "survivors": [],
+  "drones": [
+    {
+      "id": "D01",
+      "position": [
+        15,
+        28
+      ],
+      "active": true,
+      "status": "IDLE",
+      "connected": true,
+      "known_flood": [],
+      "sector_priorities": {},
+      "assigned_sector": null,
+      "known_map": [
+        {
+          "x": 14,
+          "y": 27,
+          "terrain": "free"
+        },
+        {
+          "x": 14,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 14,
+          "y": 29,
+          "terrain": "free"
+        },
+        {
+          "x": 15,
+          "y": 27,
+          "terrain": "free"
+        },
+        {
+          "x": 15,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 15,
+          "y": 29,
+          "terrain": "free"
+        },
+        {
+          "x": 16,
+          "y": 27,
+          "terrain": "free"
+        },
+        {
+          "x": 16,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 16,
+          "y": 29,
+          "terrain": "free"
+        }
+      ],
+      "seen_survivors": [],
+      "direct_observations": 9,
+      "distance": 0,
+      "trail": [
+        [
+          15,
+          28
+        ]
+      ],
+      "intention": "Await sector invitations",
+      "bdi": {
+        "belief_revision": 9,
+        "conflicts": [],
+        "goals": [
+          {
+            "name": "EXPLORE",
+            "priority": 40,
+            "eligible": false,
+            "reason": "Seek a survey contract"
+          },
+          {
+            "name": "ASSIST_PEER",
+            "priority": 70,
+            "eligible": false,
+            "reason": "Bid on a released sector when invited"
+          },
+          {
+            "name": "PRESERVE_AVAILABILITY",
+            "priority": 10,
+            "eligible": true,
+            "reason": "Await eligible work"
+          }
+        ],
+        "intention": {
+          "id": 1,
+          "goal": "PRESERVE_AVAILABILITY",
+          "sector": null,
+          "since": 0,
+          "reason": "Await eligible work",
+          "path": []
+        },
+        "reconsideration": "Await eligible work",
+        "cycle": [
+          {
+            "tick": 0,
+            "stage": "evaluate_goals",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "select_intention",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "observe",
+            "reason": "Sensed 9 cells"
+          },
+          {
+            "tick": 0,
+            "stage": "update_beliefs",
+            "reason": "Terrain revision 9"
+          },
+          {
+            "tick": 0,
+            "stage": "evaluate_goals",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "select_intention",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "reconsider",
+            "reason": "Check objective and route after sensing"
+          }
+        ]
+      },
+      "bid_reason": "No proposal submitted yet",
+      "last_utility": null,
+      "decisions": [],
+      "inbox": []
+    },
+    {
+      "id": "D02",
+      "position": [
+        14,
+        28
+      ],
+      "active": true,
+      "status": "IDLE",
+      "connected": true,
+      "known_flood": [],
+      "sector_priorities": {},
+      "assigned_sector": null,
+      "known_map": [
+        {
+          "x": 13,
+          "y": 27,
+          "terrain": "no_fly"
+        },
+        {
+          "x": 13,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 13,
+          "y": 29,
+          "terrain": "free"
+        },
+        {
+          "x": 14,
+          "y": 27,
+          "terrain": "free"
+        },
+        {
+          "x": 14,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 14,
+          "y": 29,
+          "terrain": "free"
+        },
+        {
+          "x": 15,
+          "y": 27,
+          "terrain": "free"
+        },
+        {
+          "x": 15,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 15,
+          "y": 29,
+          "terrain": "free"
+        }
+      ],
+      "seen_survivors": [],
+      "direct_observations": 9,
+      "distance": 0,
+      "trail": [
+        [
+          14,
+          28
+        ]
+      ],
+      "intention": "Await sector invitations",
+      "bdi": {
+        "belief_revision": 9,
+        "conflicts": [],
+        "goals": [
+          {
+            "name": "EXPLORE",
+            "priority": 40,
+            "eligible": false,
+            "reason": "Seek a survey contract"
+          },
+          {
+            "name": "ASSIST_PEER",
+            "priority": 70,
+            "eligible": false,
+            "reason": "Bid on a released sector when invited"
+          },
+          {
+            "name": "PRESERVE_AVAILABILITY",
+            "priority": 10,
+            "eligible": true,
+            "reason": "Await eligible work"
+          }
+        ],
+        "intention": {
+          "id": 1,
+          "goal": "PRESERVE_AVAILABILITY",
+          "sector": null,
+          "since": 0,
+          "reason": "Await eligible work",
+          "path": []
+        },
+        "reconsideration": "Await eligible work",
+        "cycle": [
+          {
+            "tick": 0,
+            "stage": "evaluate_goals",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "select_intention",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "observe",
+            "reason": "Sensed 9 cells"
+          },
+          {
+            "tick": 0,
+            "stage": "update_beliefs",
+            "reason": "Terrain revision 9"
+          },
+          {
+            "tick": 0,
+            "stage": "evaluate_goals",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "select_intention",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "reconsider",
+            "reason": "Check objective and route after sensing"
+          }
+        ]
+      },
+      "bid_reason": "No proposal submitted yet",
+      "last_utility": null,
+      "decisions": [],
+      "inbox": []
+    },
+    {
+      "id": "D03",
+      "position": [
+        15,
+        27
+      ],
+      "active": true,
+      "status": "IDLE",
+      "connected": true,
+      "known_flood": [],
+      "sector_priorities": {},
+      "assigned_sector": null,
+      "known_map": [
+        {
+          "x": 14,
+          "y": 26,
+          "terrain": "no_fly"
+        },
+        {
+          "x": 14,
+          "y": 27,
+          "terrain": "free"
+        },
+        {
+          "x": 14,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 15,
+          "y": 26,
+          "terrain": "free"
+        },
+        {
+          "x": 15,
+          "y": 27,
+          "terrain": "free"
+        },
+        {
+          "x": 15,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 16,
+          "y": 26,
+          "terrain": "free"
+        },
+        {
+          "x": 16,
+          "y": 27,
+          "terrain": "free"
+        },
+        {
+          "x": 16,
+          "y": 28,
+          "terrain": "free"
+        }
+      ],
+      "seen_survivors": [],
+      "direct_observations": 9,
+      "distance": 0,
+      "trail": [
+        [
+          15,
+          27
+        ]
+      ],
+      "intention": "Await sector invitations",
+      "bdi": {
+        "belief_revision": 9,
+        "conflicts": [],
+        "goals": [
+          {
+            "name": "EXPLORE",
+            "priority": 40,
+            "eligible": false,
+            "reason": "Seek a survey contract"
+          },
+          {
+            "name": "ASSIST_PEER",
+            "priority": 70,
+            "eligible": false,
+            "reason": "Bid on a released sector when invited"
+          },
+          {
+            "name": "PRESERVE_AVAILABILITY",
+            "priority": 10,
+            "eligible": true,
+            "reason": "Await eligible work"
+          }
+        ],
+        "intention": {
+          "id": 1,
+          "goal": "PRESERVE_AVAILABILITY",
+          "sector": null,
+          "since": 0,
+          "reason": "Await eligible work",
+          "path": []
+        },
+        "reconsideration": "Await eligible work",
+        "cycle": [
+          {
+            "tick": 0,
+            "stage": "evaluate_goals",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "select_intention",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "observe",
+            "reason": "Sensed 9 cells"
+          },
+          {
+            "tick": 0,
+            "stage": "update_beliefs",
+            "reason": "Terrain revision 9"
+          },
+          {
+            "tick": 0,
+            "stage": "evaluate_goals",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "select_intention",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "reconsider",
+            "reason": "Check objective and route after sensing"
+          }
+        ]
+      },
+      "bid_reason": "No proposal submitted yet",
+      "last_utility": null,
+      "decisions": [],
+      "inbox": []
+    },
+    {
+      "id": "D04",
+      "position": [
+        15,
+        29
+      ],
+      "active": true,
+      "status": "IDLE",
+      "connected": true,
+      "known_flood": [],
+      "sector_priorities": {},
+      "assigned_sector": null,
+      "known_map": [
+        {
+          "x": 14,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 14,
+          "y": 29,
+          "terrain": "free"
+        },
+        {
+          "x": 15,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 15,
+          "y": 29,
+          "terrain": "free"
+        },
+        {
+          "x": 16,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 16,
+          "y": 29,
+          "terrain": "free"
+        }
+      ],
+      "seen_survivors": [],
+      "direct_observations": 6,
+      "distance": 0,
+      "trail": [
+        [
+          15,
+          29
+        ]
+      ],
+      "intention": "Await sector invitations",
+      "bdi": {
+        "belief_revision": 6,
+        "conflicts": [],
+        "goals": [
+          {
+            "name": "EXPLORE",
+            "priority": 40,
+            "eligible": false,
+            "reason": "Seek a survey contract"
+          },
+          {
+            "name": "ASSIST_PEER",
+            "priority": 70,
+            "eligible": false,
+            "reason": "Bid on a released sector when invited"
+          },
+          {
+            "name": "PRESERVE_AVAILABILITY",
+            "priority": 10,
+            "eligible": true,
+            "reason": "Await eligible work"
+          }
+        ],
+        "intention": {
+          "id": 1,
+          "goal": "PRESERVE_AVAILABILITY",
+          "sector": null,
+          "since": 0,
+          "reason": "Await eligible work",
+          "path": []
+        },
+        "reconsideration": "Await eligible work",
+        "cycle": [
+          {
+            "tick": 0,
+            "stage": "evaluate_goals",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "select_intention",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "observe",
+            "reason": "Sensed 6 cells"
+          },
+          {
+            "tick": 0,
+            "stage": "update_beliefs",
+            "reason": "Terrain revision 6"
+          },
+          {
+            "tick": 0,
+            "stage": "evaluate_goals",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "select_intention",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "reconsider",
+            "reason": "Check objective and route after sensing"
+          }
+        ]
+      },
+      "bid_reason": "No proposal submitted yet",
+      "last_utility": null,
+      "decisions": [],
+      "inbox": []
+    },
+    {
+      "id": "D05",
+      "position": [
+        16,
+        28
+      ],
+      "active": true,
+      "status": "IDLE",
+      "connected": true,
+      "known_flood": [],
+      "sector_priorities": {},
+      "assigned_sector": null,
+      "known_map": [
+        {
+          "x": 15,
+          "y": 27,
+          "terrain": "free"
+        },
+        {
+          "x": 15,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 15,
+          "y": 29,
+          "terrain": "free"
+        },
+        {
+          "x": 16,
+          "y": 27,
+          "terrain": "free"
+        },
+        {
+          "x": 16,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 16,
+          "y": 29,
+          "terrain": "free"
+        },
+        {
+          "x": 17,
+          "y": 27,
+          "terrain": "free"
+        },
+        {
+          "x": 17,
+          "y": 28,
+          "terrain": "free"
+        },
+        {
+          "x": 17,
+          "y": 29,
+          "terrain": "free"
+        }
+      ],
+      "seen_survivors": [],
+      "direct_observations": 9,
+      "distance": 0,
+      "trail": [
+        [
+          16,
+          28
+        ]
+      ],
+      "intention": "Await sector invitations",
+      "bdi": {
+        "belief_revision": 9,
+        "conflicts": [],
+        "goals": [
+          {
+            "name": "EXPLORE",
+            "priority": 40,
+            "eligible": false,
+            "reason": "Seek a survey contract"
+          },
+          {
+            "name": "ASSIST_PEER",
+            "priority": 70,
+            "eligible": false,
+            "reason": "Bid on a released sector when invited"
+          },
+          {
+            "name": "PRESERVE_AVAILABILITY",
+            "priority": 10,
+            "eligible": true,
+            "reason": "Await eligible work"
+          }
+        ],
+        "intention": {
+          "id": 1,
+          "goal": "PRESERVE_AVAILABILITY",
+          "sector": null,
+          "since": 0,
+          "reason": "Await eligible work",
+          "path": []
+        },
+        "reconsideration": "Await eligible work",
+        "cycle": [
+          {
+            "tick": 0,
+            "stage": "evaluate_goals",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "select_intention",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "observe",
+            "reason": "Sensed 9 cells"
+          },
+          {
+            "tick": 0,
+            "stage": "update_beliefs",
+            "reason": "Terrain revision 9"
+          },
+          {
+            "tick": 0,
+            "stage": "evaluate_goals",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "select_intention",
+            "reason": "Await eligible work"
+          },
+          {
+            "tick": 0,
+            "stage": "reconsider",
+            "reason": "Check objective and route after sensing"
+          }
+        ]
+      },
+      "bid_reason": "No proposal submitted yet",
+      "last_utility": null,
+      "decisions": [],
+      "inbox": []
+    }
+  ],
+  "sectors": [
+    {
+      "id": "S01",
+      "owner": null,
+      "state": "OPEN",
+      "priority": 1,
+      "progress": 0,
+      "bounds": [
+        0,
+        0,
+        10,
+        10
+      ],
+      "auction_id": null,
+      "last_award": "Awaiting proposals",
+      "bids": []
+    },
+    {
+      "id": "S02",
+      "owner": null,
+      "state": "OPEN",
+      "priority": 1,
+      "progress": 0,
+      "bounds": [
+        10,
+        0,
+        20,
+        10
+      ],
+      "auction_id": null,
+      "last_award": "Awaiting proposals",
+      "bids": []
+    },
+    {
+      "id": "S03",
+      "owner": null,
+      "state": "OPEN",
+      "priority": 1,
+      "progress": 0,
+      "bounds": [
+        20,
+        0,
+        30,
+        10
+      ],
+      "auction_id": null,
+      "last_award": "Awaiting proposals",
+      "bids": []
+    },
+    {
+      "id": "S04",
+      "owner": null,
+      "state": "OPEN",
+      "priority": 1,
+      "progress": 0,
+      "bounds": [
+        0,
+        10,
+        10,
+        20
+      ],
+      "auction_id": null,
+      "last_award": "Awaiting proposals",
+      "bids": []
+    },
+    {
+      "id": "S05",
+      "owner": null,
+      "state": "OPEN",
+      "priority": 1,
+      "progress": 0,
+      "bounds": [
+        10,
+        10,
+        20,
+        20
+      ],
+      "auction_id": null,
+      "last_award": "Awaiting proposals",
+      "bids": []
+    },
+    {
+      "id": "S06",
+      "owner": null,
+      "state": "OPEN",
+      "priority": 1,
+      "progress": 0,
+      "bounds": [
+        20,
+        10,
+        30,
+        20
+      ],
+      "auction_id": null,
+      "last_award": "Awaiting proposals",
+      "bids": []
+    },
+    {
+      "id": "S07",
+      "owner": null,
+      "state": "OPEN",
+      "priority": 1,
+      "progress": 0,
+      "bounds": [
+        0,
+        20,
+        10,
+        30
+      ],
+      "auction_id": null,
+      "last_award": "Awaiting proposals",
+      "bids": []
+    },
+    {
+      "id": "S08",
+      "owner": null,
+      "state": "OPEN",
+      "priority": 1,
+      "progress": 0,
+      "bounds": [
+        10,
+        20,
+        20,
+        30
+      ],
+      "auction_id": null,
+      "last_award": "Awaiting proposals",
+      "bids": []
+    },
+    {
+      "id": "S09",
+      "owner": null,
+      "state": "OPEN",
+      "priority": 1,
+      "progress": 0,
+      "bounds": [
+        20,
+        20,
+        30,
+        30
+      ],
+      "auction_id": null,
+      "last_award": "Awaiting proposals",
+      "bids": []
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "tick": 0,
+      "sender": "D01",
+      "recipient": "*",
+      "performative": "INFORM_MAP",
+      "auction_id": null,
+      "payload": {
+        "cells": [
+          {
+            "terrain": "free",
+            "x": 14,
+            "y": 27
+          },
+          {
+            "terrain": "free",
+            "x": 14,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 14,
+            "y": 29
+          },
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 27
+          },
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 29
+          },
+          {
+            "terrain": "free",
+            "x": 16,
+            "y": 27
+          },
+          {
+            "terrain": "free",
+            "x": 16,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 16,
+            "y": 29
+          }
+        ],
+        "observed_tick": 0,
+        "source": "D01"
+      }
+    },
+    {
+      "id": 2,
+      "tick": 0,
+      "sender": "D02",
+      "recipient": "*",
+      "performative": "INFORM_MAP",
+      "auction_id": null,
+      "payload": {
+        "cells": [
+          {
+            "terrain": "no_fly",
+            "x": 13,
+            "y": 27
+          },
+          {
+            "terrain": "free",
+            "x": 13,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 13,
+            "y": 29
+          },
+          {
+            "terrain": "free",
+            "x": 14,
+            "y": 27
+          },
+          {
+            "terrain": "free",
+            "x": 14,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 14,
+            "y": 29
+          },
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 27
+          },
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 29
+          }
+        ],
+        "observed_tick": 0,
+        "source": "D02"
+      }
+    },
+    {
+      "id": 3,
+      "tick": 0,
+      "sender": "D03",
+      "recipient": "*",
+      "performative": "INFORM_MAP",
+      "auction_id": null,
+      "payload": {
+        "cells": [
+          {
+            "terrain": "no_fly",
+            "x": 14,
+            "y": 26
+          },
+          {
+            "terrain": "free",
+            "x": 14,
+            "y": 27
+          },
+          {
+            "terrain": "free",
+            "x": 14,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 26
+          },
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 27
+          },
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 16,
+            "y": 26
+          },
+          {
+            "terrain": "free",
+            "x": 16,
+            "y": 27
+          },
+          {
+            "terrain": "free",
+            "x": 16,
+            "y": 28
+          }
+        ],
+        "observed_tick": 0,
+        "source": "D03"
+      }
+    },
+    {
+      "id": 4,
+      "tick": 0,
+      "sender": "D04",
+      "recipient": "*",
+      "performative": "INFORM_MAP",
+      "auction_id": null,
+      "payload": {
+        "cells": [
+          {
+            "terrain": "free",
+            "x": 14,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 14,
+            "y": 29
+          },
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 29
+          },
+          {
+            "terrain": "free",
+            "x": 16,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 16,
+            "y": 29
+          }
+        ],
+        "observed_tick": 0,
+        "source": "D04"
+      }
+    },
+    {
+      "id": 5,
+      "tick": 0,
+      "sender": "D05",
+      "recipient": "*",
+      "performative": "INFORM_MAP",
+      "auction_id": null,
+      "payload": {
+        "cells": [
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 27
+          },
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 15,
+            "y": 29
+          },
+          {
+            "terrain": "free",
+            "x": 16,
+            "y": 27
+          },
+          {
+            "terrain": "free",
+            "x": 16,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 16,
+            "y": 29
+          },
+          {
+            "terrain": "free",
+            "x": 17,
+            "y": 27
+          },
+          {
+            "terrain": "free",
+            "x": 17,
+            "y": 28
+          },
+          {
+            "terrain": "free",
+            "x": 17,
+            "y": 29
+          }
+        ],
+        "observed_tick": 0,
+        "source": "D05"
+      }
+    }
+  ],
+  "metrics": {
+    "tick": 0,
+    "time_seconds": 0,
+    "current_coverage": 1.98,
+    "coverage": 1.98,
+    "survivors_found": 0,
+    "survivors_total": 8,
+    "active_agents": 5,
+    "sectors_complete": 0,
+    "sectors_total": 9,
+    "distance": 0,
+    "messages": 5,
+    "recoveries": []
+  },
+  "history": [
+    {
+      "tick": 0,
+      "time_seconds": 0,
+      "current_coverage": 1.98,
+      "coverage": 1.98,
+      "survivors_found": 0,
+      "survivors_total": 8,
+      "active_agents": 5,
+      "sectors_complete": 0,
+      "sectors_total": 9,
+      "distance": 0,
+      "messages": 5,
+      "recoveries": []
+    }
+  ],
+  "playing": false,
+  "strategy": "fixed",
+  "speed": 1,
+  "run_id": "a2b994bb1dae4c5f873f2dcbf25b5cbf",
+  "revision": 301
+}

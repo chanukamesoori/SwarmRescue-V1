@@ -1,0 +1,88 @@
+[
+  {
+    "name": "title",
+    "duration": 5.75,
+    "source": "cards/title.png",
+    "type": "card",
+    "heading": "SwarmRescue",
+    "callout": "Cooperative multi-agent search and rescue"
+  },
+  {
+    "name": "problem",
+    "duration": 25.8,
+    "source": "cards/problem.png",
+    "type": "card",
+    "heading": "The search problem",
+    "callout": "Conceptual illustration"
+  },
+  {
+    "name": "environment",
+    "duration": 23.38,
+    "source": "raw/environment.webm",
+    "type": "live",
+    "heading": "A partially observed search environment",
+    "callout": "Seed 42 \u00b7 30 \u00d7 30 cells \u00b7 5 virtual drones \u00b7 9 sectors",
+    "source_duration": 25.5
+  },
+  {
+    "name": "architecture",
+    "duration": 26.07,
+    "source": "cards/architecture.png",
+    "type": "card",
+    "heading": "System architecture",
+    "callout": "Original diagram based on the implemented code"
+  },
+  {
+    "name": "exploration",
+    "duration": 27.55,
+    "source": "raw/exploration.webm",
+    "type": "live",
+    "heading": "Autonomous exploration",
+    "callout": "Agents plan from private observations and received reports",
+    "source_duration": 33.5
+  },
+  {
+    "name": "communication",
+    "duration": 28.3,
+    "source": "raw/communication.webm",
+    "type": "live",
+    "heading": "Contract Net Protocol",
+    "callout": "Actual messages \u00b7 CFP \u2192 PROPOSE \u2192 ACCEPT_PROPOSAL \u00b7 matching auction IDs",
+    "source_duration": 35.5
+  },
+  {
+    "name": "failure",
+    "duration": 30.87,
+    "source": "raw/failure.webm",
+    "type": "live",
+    "heading": "Failure recovery and task reassignment",
+    "callout": "Operator-injected failure \u00b7 task release \u00b7 new auction \u00b7 replacement owner",
+    "source_duration": 36.5
+  },
+  {
+    "name": "inspector",
+    "duration": 22.25,
+    "source": "raw/inspector.webm",
+    "type": "live",
+    "heading": "Inspect the agent\u2019s intelligence",
+    "callout": "Actual beliefs, goals, committed plan, and received messages",
+    "source_duration": 25.5
+  },
+  {
+    "name": "metrics",
+    "duration": 25.93,
+    "source": "raw/metrics.webm",
+    "type": "live",
+    "heading": "Measured search performance",
+    "callout": "Actual coverage, survivors located, movement, sectors, and communication",
+    "source_duration": 30.5
+  },
+  {
+    "name": "closing",
+    "duration": 16.66,
+    "source": "cards/closing.png",
+    "type": "card",
+    "heading": "Conclusion",
+    "callout": "Autonomy \u00b7 communication \u00b7 coordination \u00b7 negotiation \u00b7 recovery"
+  }
+]

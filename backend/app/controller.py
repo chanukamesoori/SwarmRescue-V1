@@ -3,12 +3,14 @@ from contextlib import suppress
 from uuid import uuid4
 from .simulation.scheduler import Simulation
 from .simulation.models import ScenarioConfig
+from .experiments.policies import create_simulation
 
 
 class RunController:
     """One lock, one clock task, bounded per-client queues; slow clients skip frames."""
 
     def __init__(self):
+        self.strategy = 'fixed'
         self.simulation = Simulation()
         self.lock = asyncio.Lock()
         self.wake = asyncio.Event()
@@ -21,7 +23,8 @@ class RunController:
 
     def snapshot(self, debug=False):
         return {**self.simulation.snapshot(debug), 'playing': self.playing,
-                'speed': self.speed, 'run_id': self.run_id, 'revision': self.revision}
+                'config': {**self.simulation.config.to_dict(), 'strategy': self.strategy},
+                'strategy': self.strategy, 'speed': self.speed, 'run_id': self.run_id, 'revision': self.revision}
 
     def publish(self):
         self.revision += 1
@@ -38,8 +41,14 @@ class RunController:
         async with self.lock:
             if action == 'reset':
                 self.playing = False
-                self.simulation = Simulation(ScenarioConfig(**payload))
+                fields = payload.copy()
+                strategy = fields.pop('strategy', 'fixed')
+                simulation = create_simulation(strategy, ScenarioConfig(**fields))
+                self.strategy, self.simulation = strategy, simulation
                 self.run_id = uuid4().hex
+            elif action == 'event':
+                from .simulation.environment_events import EnvironmentEvent
+                self.simulation.schedule_event(EnvironmentEvent(**payload))
             elif action == 'step':
                 self.playing = False
                 for _ in range(payload['count']):

@@ -1,0 +1,1560 @@
+[
+  {
+    "name": "environment",
+    "seed": 42,
+    "strategy": "fixed",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "minimum_seconds": 27,
+    "final_tick": 0,
+    "evidence": {
+      "initial_coverage": 1.98,
+      "initial_survivors": 0,
+      "grid": 30,
+      "drones": 5,
+      "sectors": 9
+    },
+    "browser_errors": []
+  },
+  {
+    "name": "exploration",
+    "seed": 42,
+    "strategy": "fixed",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "minimum_seconds": 35,
+    "final_tick": 101,
+    "evidence": {
+      "metrics": {
+        "tick": 101,
+        "time_seconds": 30.3,
+        "current_coverage": 88.89,
+        "coverage": 88.89,
+        "survivors_found": 8,
+        "survivors_total": 8,
+        "active_agents": 5,
+        "sectors_complete": 6,
+        "sectors_total": 9,
+        "distance": 453,
+        "messages": 676,
+        "recoveries": []
+      },
+      "positions": [
+        {
+          "id": "D01",
+          "position": [
+            11,
+            7
+          ]
+        },
+        {
+          "id": "D02",
+          "position": [
+            1,
+            28
+          ]
+        },
+        {
+          "id": "D03",
+          "position": [
+            0,
+            11
+          ]
+        },
+        {
+          "id": "D04",
+          "position": [
+            5,
+            1
+          ]
+        },
+        {
+          "id": "D05",
+          "position": [
+            26,
+            4
+          ]
+        }
+      ]
+    },
+    "browser_errors": []
+  },
+  {
+    "name": "communication",
+    "seed": 42,
+    "strategy": "fixed",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "minimum_seconds": 37,
+    "final_tick": 1,
+    "evidence": {
+      "cfp": {
+        "id": 13,
+        "tick": 1,
+        "sender": "S08",
+        "recipient": "*",
+        "performative": "CFP",
+        "auction_id": "S08:1",
+        "payload": {
+          "cells": [
+            [
+              10,
+              20
+            ],
+            [
+              10,
+              21
+            ],
+            [
+              10,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              10,
+              24
+            ],
+            [
+              10,
+              25
+            ],
+            [
+              10,
+              26
+            ],
+            [
+              10,
+              27
+            ],
+            [
+              10,
+              28
+            ],
+            [
+              10,
+              29
+            ],
+            [
+              11,
+              20
+            ],
+            [
+              11,
+              21
+            ],
+            [
+              11,
+              22
+            ],
+            [
+              11,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              11,
+              25
+            ],
+            [
+              11,
+              26
+            ],
+            [
+              11,
+              27
+            ],
+            [
+              11,
+              28
+            ],
+            [
+              11,
+              29
+            ],
+            [
+              12,
+              20
+            ],
+            [
+              12,
+              21
+            ],
+            [
+              12,
+              22
+            ],
+            [
+              12,
+              23
+            ],
+            [
+              12,
+              24
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              12,
+              26
+            ],
+            [
+              12,
+              27
+            ],
+            [
+              12,
+              28
+            ],
+            [
+              12,
+              29
+            ],
+            [
+              13,
+              20
+            ],
+            [
+              13,
+              21
+            ],
+            [
+              13,
+              22
+            ],
+            [
+              13,
+              23
+            ],
+            [
+              13,
+              24
+            ],
+            [
+              13,
+              25
+            ],
+            [
+              13,
+              26
+            ],
+            [
+              13,
+              27
+            ],
+            [
+              13,
+              28
+            ],
+            [
+              13,
+              29
+            ],
+            [
+              14,
+              20
+            ],
+            [
+              14,
+              21
+            ],
+            [
+              14,
+              22
+            ],
+            [
+              14,
+              23
+            ],
+            [
+              14,
+              24
+            ],
+            [
+              14,
+              25
+            ],
+            [
+              14,
+              26
+            ],
+            [
+              14,
+              27
+            ],
+            [
+              14,
+              28
+            ],
+            [
+              14,
+              29
+            ],
+            [
+              15,
+              20
+            ],
+            [
+              15,
+              21
+            ],
+            [
+              15,
+              22
+            ],
+            [
+              15,
+              23
+            ],
+            [
+              15,
+              24
+            ],
+            [
+              15,
+              25
+            ],
+            [
+              15,
+              26
+            ],
+            [
+              15,
+              27
+            ],
+            [
+              15,
+              28
+            ],
+            [
+              15,
+              29
+            ],
+            [
+              16,
+              20
+            ],
+            [
+              16,
+              21
+            ],
+            [
+              16,
+              22
+            ],
+            [
+              16,
+              23
+            ],
+            [
+              16,
+              24
+            ],
+            [
+              16,
+              25
+            ],
+            [
+              16,
+              26
+            ],
+            [
+              16,
+              27
+            ],
+            [
+              16,
+              28
+            ],
+            [
+              16,
+              29
+            ],
+            [
+              17,
+              20
+            ],
+            [
+              17,
+              21
+            ],
+            [
+              17,
+              22
+            ],
+            [
+              17,
+              23
+            ],
+            [
+              17,
+              24
+            ],
+            [
+              17,
+              25
+            ],
+            [
+              17,
+              26
+            ],
+            [
+              17,
+              27
+            ],
+            [
+              17,
+              28
+            ],
+            [
+              17,
+              29
+            ],
+            [
+              18,
+              20
+            ],
+            [
+              18,
+              21
+            ],
+            [
+              18,
+              22
+            ],
+            [
+              18,
+              23
+            ],
+            [
+              18,
+              24
+            ],
+            [
+              18,
+              25
+            ],
+            [
+              18,
+              26
+            ],
+            [
+              18,
+              27
+            ],
+            [
+              18,
+              28
+            ],
+            [
+              18,
+              29
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              19,
+              21
+            ],
+            [
+              19,
+              22
+            ],
+            [
+              19,
+              23
+            ],
+            [
+              19,
+              24
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              19,
+              26
+            ],
+            [
+              19,
+              27
+            ],
+            [
+              19,
+              28
+            ],
+            [
+              19,
+              29
+            ]
+          ],
+          "center": [
+            14.5,
+            24.5
+          ],
+          "deadline": 1,
+          "priority": 1,
+          "sector": "S08"
+        }
+      },
+      "proposal": {
+        "id": 40,
+        "tick": 1,
+        "sender": "D03",
+        "recipient": "S08",
+        "performative": "PROPOSE",
+        "auction_id": "S08:1",
+        "payload": {
+          "cost": 3,
+          "reason": "Priority 1; 82% unknown in my beliefs; estimated distance 3. Utility = 42.80",
+          "utility": 42.8
+        }
+      },
+      "award": {
+        "id": 60,
+        "tick": 1,
+        "sender": "S08",
+        "recipient": "D03",
+        "performative": "ACCEPT_PROPOSAL",
+        "auction_id": "S08:1",
+        "payload": {
+          "cells": [
+            [
+              10,
+              20
+            ],
+            [
+              10,
+              21
+            ],
+            [
+              10,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              10,
+              24
+            ],
+            [
+              10,
+              25
+            ],
+            [
+              10,
+              26
+            ],
+            [
+              10,
+              27
+            ],
+            [
+              10,
+              28
+            ],
+            [
+              10,
+              29
+            ],
+            [
+              11,
+              20
+            ],
+            [
+              11,
+              21
+            ],
+            [
+              11,
+              22
+            ],
+            [
+              11,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              11,
+              25
+            ],
+            [
+              11,
+              26
+            ],
+            [
+              11,
+              27
+            ],
+            [
+              11,
+              28
+            ],
+            [
+              11,
+              29
+            ],
+            [
+              12,
+              20
+            ],
+            [
+              12,
+              21
+            ],
+            [
+              12,
+              22
+            ],
+            [
+              12,
+              23
+            ],
+            [
+              12,
+              24
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              12,
+              26
+            ],
+            [
+              12,
+              27
+            ],
+            [
+              12,
+              28
+            ],
+            [
+              12,
+              29
+            ],
+            [
+              13,
+              20
+            ],
+            [
+              13,
+              21
+            ],
+            [
+              13,
+              22
+            ],
+            [
+              13,
+              23
+            ],
+            [
+              13,
+              24
+            ],
+            [
+              13,
+              25
+            ],
+            [
+              13,
+              26
+            ],
+            [
+              13,
+              27
+            ],
+            [
+              13,
+              28
+            ],
+            [
+              13,
+              29
+            ],
+            [
+              14,
+              20
+            ],
+            [
+              14,
+              21
+            ],
+            [
+              14,
+              22
+            ],
+            [
+              14,
+              23
+            ],
+            [
+              14,
+              24
+            ],
+            [
+              14,
+              25
+            ],
+            [
+              14,
+              26
+            ],
+            [
+              14,
+              27
+            ],
+            [
+              14,
+              28
+            ],
+            [
+              14,
+              29
+            ],
+            [
+              15,
+              20
+            ],
+            [
+              15,
+              21
+            ],
+            [
+              15,
+              22
+            ],
+            [
+              15,
+              23
+            ],
+            [
+              15,
+              24
+            ],
+            [
+              15,
+              25
+            ],
+            [
+              15,
+              26
+            ],
+            [
+              15,
+              27
+            ],
+            [
+              15,
+              28
+            ],
+            [
+              15,
+              29
+            ],
+            [
+              16,
+              20
+            ],
+            [
+              16,
+              21
+            ],
+            [
+              16,
+              22
+            ],
+            [
+              16,
+              23
+            ],
+            [
+              16,
+              24
+            ],
+            [
+              16,
+              25
+            ],
+            [
+              16,
+              26
+            ],
+            [
+              16,
+              27
+            ],
+            [
+              16,
+              28
+            ],
+            [
+              16,
+              29
+            ],
+            [
+              17,
+              20
+            ],
+            [
+              17,
+              21
+            ],
+            [
+              17,
+              22
+            ],
+            [
+              17,
+              23
+            ],
+            [
+              17,
+              24
+            ],
+            [
+              17,
+              25
+            ],
+            [
+              17,
+              26
+            ],
+            [
+              17,
+              27
+            ],
+            [
+              17,
+              28
+            ],
+            [
+              17,
+              29
+            ],
+            [
+              18,
+              20
+            ],
+            [
+              18,
+              21
+            ],
+            [
+              18,
+              22
+            ],
+            [
+              18,
+              23
+            ],
+            [
+              18,
+              24
+            ],
+            [
+              18,
+              25
+            ],
+            [
+              18,
+              26
+            ],
+            [
+              18,
+              27
+            ],
+            [
+              18,
+              28
+            ],
+            [
+              18,
+              29
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              19,
+              21
+            ],
+            [
+              19,
+              22
+            ],
+            [
+              19,
+              23
+            ],
+            [
+              19,
+              24
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              19,
+              26
+            ],
+            [
+              19,
+              27
+            ],
+            [
+              19,
+              28
+            ],
+            [
+              19,
+              29
+            ]
+          ],
+          "reason": "D03 won with utility 42.80",
+          "sector": "S08",
+          "utility": 42.8
+        }
+      },
+      "owner": "D03"
+    },
+    "browser_errors": []
+  },
+  {
+    "name": "failure",
+    "seed": 42,
+    "strategy": "fixed",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "minimum_seconds": 38,
+    "final_tick": 2,
+    "evidence": {
+      "failed_drone": "D03",
+      "sector": "S08",
+      "stopped_position": [
+        15,
+        26
+      ],
+      "released_owner": null,
+      "recovery": {
+        "sector": "S08",
+        "failed_tick": 1,
+        "assigned_tick": 2,
+        "steps": 1,
+        "replacement": "D01"
+      },
+      "replacement_award": {
+        "id": 73,
+        "tick": 2,
+        "sender": "S08",
+        "recipient": "D01",
+        "performative": "ACCEPT_PROPOSAL",
+        "auction_id": "S08:2",
+        "payload": {
+          "cells": [
+            [
+              10,
+              20
+            ],
+            [
+              10,
+              21
+            ],
+            [
+              10,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              10,
+              24
+            ],
+            [
+              10,
+              25
+            ],
+            [
+              10,
+              26
+            ],
+            [
+              10,
+              27
+            ],
+            [
+              10,
+              28
+            ],
+            [
+              10,
+              29
+            ],
+            [
+              11,
+              20
+            ],
+            [
+              11,
+              21
+            ],
+            [
+              11,
+              22
+            ],
+            [
+              11,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              11,
+              25
+            ],
+            [
+              11,
+              26
+            ],
+            [
+              11,
+              27
+            ],
+            [
+              11,
+              28
+            ],
+            [
+              11,
+              29
+            ],
+            [
+              12,
+              20
+            ],
+            [
+              12,
+              21
+            ],
+            [
+              12,
+              22
+            ],
+            [
+              12,
+              23
+            ],
+            [
+              12,
+              24
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              12,
+              26
+            ],
+            [
+              12,
+              27
+            ],
+            [
+              12,
+              28
+            ],
+            [
+              12,
+              29
+            ],
+            [
+              13,
+              20
+            ],
+            [
+              13,
+              21
+            ],
+            [
+              13,
+              22
+            ],
+            [
+              13,
+              23
+            ],
+            [
+              13,
+              24
+            ],
+            [
+              13,
+              25
+            ],
+            [
+              13,
+              26
+            ],
+            [
+              13,
+              27
+            ],
+            [
+              13,
+              28
+            ],
+            [
+              13,
+              29
+            ],
+            [
+              14,
+              20
+            ],
+            [
+              14,
+              21
+            ],
+            [
+              14,
+              22
+            ],
+            [
+              14,
+              23
+            ],
+            [
+              14,
+              24
+            ],
+            [
+              14,
+              25
+            ],
+            [
+              14,
+              26
+            ],
+            [
+              14,
+              27
+            ],
+            [
+              14,
+              28
+            ],
+            [
+              14,
+              29
+            ],
+            [
+              15,
+              20
+            ],
+            [
+              15,
+              21
+            ],
+            [
+              15,
+              22
+            ],
+            [
+              15,
+              23
+            ],
+            [
+              15,
+              24
+            ],
+            [
+              15,
+              25
+            ],
+            [
+              15,
+              26
+            ],
+            [
+              15,
+              27
+            ],
+            [
+              15,
+              28
+            ],
+            [
+              15,
+              29
+            ],
+            [
+              16,
+              20
+            ],
+            [
+              16,
+              21
+            ],
+            [
+              16,
+              22
+            ],
+            [
+              16,
+              23
+            ],
+            [
+              16,
+              24
+            ],
+            [
+              16,
+              25
+            ],
+            [
+              16,
+              26
+            ],
+            [
+              16,
+              27
+            ],
+            [
+              16,
+              28
+            ],
+            [
+              16,
+              29
+            ],
+            [
+              17,
+              20
+            ],
+            [
+              17,
+              21
+            ],
+            [
+              17,
+              22
+            ],
+            [
+              17,
+              23
+            ],
+            [
+              17,
+              24
+            ],
+            [
+              17,
+              25
+            ],
+            [
+              17,
+              26
+            ],
+            [
+              17,
+              27
+            ],
+            [
+              17,
+              28
+            ],
+            [
+              17,
+              29
+            ],
+            [
+              18,
+              20
+            ],
+            [
+              18,
+              21
+            ],
+            [
+              18,
+              22
+            ],
+            [
+              18,
+              23
+            ],
+            [
+              18,
+              24
+            ],
+            [
+              18,
+              25
+            ],
+            [
+              18,
+              26
+            ],
+            [
+              18,
+              27
+            ],
+            [
+              18,
+              28
+            ],
+            [
+              18,
+              29
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              19,
+              21
+            ],
+            [
+              19,
+              22
+            ],
+            [
+              19,
+              23
+            ],
+            [
+              19,
+              24
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              19,
+              26
+            ],
+            [
+              19,
+              27
+            ],
+            [
+              19,
+              28
+            ],
+            [
+              19,
+              29
+            ]
+          ],
+          "reason": "D01 won with utility 41.00",
+          "sector": "S08",
+          "utility": 41
+        }
+      }
+    },
+    "browser_errors": []
+  },
+  {
+    "name": "inspector",
+    "seed": 42,
+    "strategy": "fixed",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "minimum_seconds": 27,
+    "final_tick": 10,
+    "evidence": {
+      "id": "D01",
+      "assignment": "S05",
+      "known_cells": 81,
+      "directly_sensed": 21,
+      "bdi": {
+        "belief_revision": 81,
+        "conflicts": [],
+        "goals": [
+          {
+            "name": "EXPLORE",
+            "priority": 100,
+            "eligible": true,
+            "reason": "Honor the awarded contract"
+          },
+          {
+            "name": "ASSIST_PEER",
+            "priority": 70,
+            "eligible": false,
+            "reason": "Bid on a released sector when invited"
+          },
+          {
+            "name": "PRESERVE_AVAILABILITY",
+            "priority": 10,
+            "eligible": true,
+            "reason": "Await eligible work"
+          }
+        ],
+        "intention": {
+          "id": 7,
+          "goal": "EXPLORE",
+          "sector": "S05",
+          "since": 7,
+          "reason": "Honor the awarded contract",
+          "path": [
+            [
+              15,
+              23
+            ],
+            [
+              15,
+              22
+            ],
+            [
+              15,
+              21
+            ],
+            [
+              15,
+              20
+            ]
+          ]
+        },
+        "reconsideration": "Replanned from current position, remaining targets and revised terrain",
+        "cycle": [
+          {
+            "tick": 9,
+            "stage": "plan",
+            "reason": "Replanned from current position, remaining targets and revised terrain"
+          },
+          {
+            "tick": 9,
+            "stage": "update_beliefs",
+            "reason": "Map report from D02"
+          },
+          {
+            "tick": 9,
+            "stage": "update_beliefs",
+            "reason": "Map report from D03"
+          },
+          {
+            "tick": 9,
+            "stage": "update_beliefs",
+            "reason": "Map report from D05"
+          },
+          {
+            "tick": 10,
+            "stage": "evaluate_goals",
+            "reason": "Honor the awarded contract"
+          },
+          {
+            "tick": 10,
+            "stage": "select_intention",
+            "reason": "Honor the awarded contract"
+          },
+          {
+            "tick": 10,
+            "stage": "plan",
+            "reason": "Replanned from current position, remaining targets and revised terrain"
+          },
+          {
+            "tick": 10,
+            "stage": "act",
+            "reason": "Moved to (15, 24)"
+          },
+          {
+            "tick": 10,
+            "stage": "observe",
+            "reason": "Sensed 9 cells"
+          },
+          {
+            "tick": 10,
+            "stage": "update_beliefs",
+            "reason": "Terrain revision 81"
+          },
+          {
+            "tick": 10,
+            "stage": "evaluate_goals",
+            "reason": "Honor the awarded contract"
+          },
+          {
+            "tick": 10,
+            "stage": "select_intention",
+            "reason": "Honor the awarded contract"
+          },
+          {
+            "tick": 10,
+            "stage": "reconsider",
+            "reason": "Check objective and route after sensing"
+          },
+          {
+            "tick": 10,
+            "stage": "plan",
+            "reason": "Replanned from current position, remaining targets and revised terrain"
+          }
+        ]
+      }
+    },
+    "browser_errors": []
+  },
+  {
+    "name": "metrics",
+    "seed": 42,
+    "strategy": "fixed",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "minimum_seconds": 32,
+    "final_tick": 148,
+    "evidence": {
+      "metrics": {
+        "tick": 148,
+        "time_seconds": 44.4,
+        "current_coverage": 100,
+        "coverage": 100,
+        "survivors_found": 8,
+        "survivors_total": 8,
+        "active_agents": 5,
+        "sectors_complete": 9,
+        "sectors_total": 9,
+        "distance": 529,
+        "messages": 733,
+        "recoveries": []
+      },
+      "completion_tick": 148
+    },
+    "browser_errors": []
+  }
+]

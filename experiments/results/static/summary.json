@@ -1,0 +1,626 @@
+{
+  "summary": {
+    "independent": {
+      "runs": 5,
+      "distinct_seeds": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "assigned_failures": 0,
+      "recoveries": 0,
+      "tasks_completed_by_peer": 0,
+      "recovery_censored": 0,
+      "success_rate_wilson_ci95": [
+        0.5655175352168251,
+        1
+      ],
+      "metrics": {
+        "coverage": {
+          "n": 5,
+          "mean": 100.0,
+          "median": 100.0,
+          "standard_deviation": 0.0,
+          "mean_ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "survivors": {
+          "n": 5,
+          "mean": 8,
+          "median": 8,
+          "standard_deviation": 0.0,
+          "mean_ci95": [
+            8,
+            8
+          ]
+        },
+        "distance": {
+          "n": 5,
+          "mean": 129.6,
+          "median": 129,
+          "standard_deviation": 3.9115214431215892,
+          "mean_ci95": [
+            127,
+            132.8
+          ]
+        },
+        "duplicate_exploration": {
+          "n": 5,
+          "mean": 190,
+          "median": 188,
+          "standard_deviation": 7.035623639735144,
+          "mean_ci95": [
+            185.6,
+            196.2
+          ]
+        },
+        "messages": {
+          "n": 5,
+          "mean": 0,
+          "median": 0,
+          "standard_deviation": 0.0,
+          "mean_ci95": [
+            0,
+            0
+          ]
+        },
+        "communication_bytes": {
+          "n": 5,
+          "mean": 0,
+          "median": 0,
+          "standard_deviation": 0.0,
+          "mean_ci95": [
+            0,
+            0
+          ]
+        },
+        "tick": {
+          "n": 5,
+          "mean": 34.6,
+          "median": 35,
+          "standard_deviation": 2.6076809620810595,
+          "mean_ci95": [
+            32.6,
+            36.6
+          ]
+        },
+        "communication_overhead_bytes_per_move": {
+          "n": 5,
+          "mean": 0.0,
+          "median": 0.0,
+          "standard_deviation": 0.0,
+          "mean_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "restricted_completion_ticks": {
+          "n": 5,
+          "mean": 34.6,
+          "median": 35,
+          "standard_deviation": 2.6076809620810595,
+          "mean_ci95": [
+            32.6,
+            36.6
+          ]
+        },
+        "completion_ticks_successful_only": {
+          "n": 5,
+          "mean": 34.6,
+          "median": 35,
+          "standard_deviation": 2.6076809620810595,
+          "mean_ci95": [
+            32.6,
+            36.6
+          ]
+        },
+        "restricted_recovery_delay": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "standard_deviation": null,
+          "mean_ci95": null
+        }
+      }
+    },
+    "centralized": {
+      "runs": 5,
+      "distinct_seeds": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "assigned_failures": 0,
+      "recoveries": 0,
+      "tasks_completed_by_peer": 0,
+      "recovery_censored": 0,
+      "success_rate_wilson_ci95": [
+        0.5655175352168251,
+        1
+      ],
+      "metrics": {
+        "coverage": {
+          "n": 5,
+          "mean": 100.0,
+          "median": 100.0,
+          "standard_deviation": 0.0,
+          "mean_ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "survivors": {
+          "n": 5,
+          "mean": 8,
+          "median": 8,
+          "standard_deviation": 0.0,
+          "mean_ci95": [
+            8,
+            8
+          ]
+        },
+        "distance": {
+          "n": 5,
+          "mean": 73.8,
+          "median": 74,
+          "standard_deviation": 2.588435821108957,
+          "mean_ci95": [
+            71.8,
+            75.8
+          ]
+        },
+        "duplicate_exploration": {
+          "n": 5,
+          "mean": 89.4,
+          "median": 88,
+          "standard_deviation": 9.235799911215054,
+          "mean_ci95": [
+            83.6,
+            97.4
+          ]
+        },
+        "messages": {
+          "n": 5,
+          "mean": 211.2,
+          "median": 209,
+          "standard_deviation": 13.718600511714014,
+          "mean_ci95": [
+            201,
+            222.8
+          ]
+        },
+        "communication_bytes": {
+          "n": 5,
+          "mean": 39192.6,
+          "median": 38654,
+          "standard_deviation": 2178.168221235449,
+          "mean_ci95": [
+            37683.8,
+            41016.8
+          ]
+        },
+        "tick": {
+          "n": 5,
+          "mean": 20.6,
+          "median": 21,
+          "standard_deviation": 2.3021728866442674,
+          "mean_ci95": [
+            18.8,
+            22.4
+          ]
+        },
+        "communication_overhead_bytes_per_move": {
+          "n": 5,
+          "mean": 530.8036270869695,
+          "median": 525.3972602739726,
+          "standard_deviation": 12.707443729043948,
+          "mean_ci95": [
+            523.739992595335,
+            542.5110476190476
+          ]
+        },
+        "restricted_completion_ticks": {
+          "n": 5,
+          "mean": 20.6,
+          "median": 21,
+          "standard_deviation": 2.3021728866442674,
+          "mean_ci95": [
+            18.8,
+            22.4
+          ]
+        },
+        "completion_ticks_successful_only": {
+          "n": 5,
+          "mean": 20.6,
+          "median": 21,
+          "standard_deviation": 2.3021728866442674,
+          "mean_ci95": [
+            18.8,
+            22.4
+          ]
+        },
+        "restricted_recovery_delay": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "standard_deviation": null,
+          "mean_ci95": null
+        }
+      }
+    },
+    "fixed": {
+      "runs": 5,
+      "distinct_seeds": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "assigned_failures": 0,
+      "recoveries": 0,
+      "tasks_completed_by_peer": 0,
+      "recovery_censored": 0,
+      "success_rate_wilson_ci95": [
+        0.5655175352168251,
+        1
+      ],
+      "metrics": {
+        "coverage": {
+          "n": 5,
+          "mean": 100.0,
+          "median": 100.0,
+          "standard_deviation": 0.0,
+          "mean_ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "survivors": {
+          "n": 5,
+          "mean": 8,
+          "median": 8,
+          "standard_deviation": 0.0,
+          "mean_ci95": [
+            8,
+            8
+          ]
+        },
+        "distance": {
+          "n": 5,
+          "mean": 71.8,
+          "median": 73,
+          "standard_deviation": 5.06951674225463,
+          "mean_ci95": [
+            67.6,
+            75.6
+          ]
+        },
+        "duplicate_exploration": {
+          "n": 5,
+          "mean": 84.6,
+          "median": 88,
+          "standard_deviation": 15.565988564816562,
+          "mean_ci95": [
+            71.8,
+            96
+          ]
+        },
+        "messages": {
+          "n": 5,
+          "mean": 256.2,
+          "median": 256,
+          "standard_deviation": 10.353743284435827,
+          "mean_ci95": [
+            248.4,
+            264
+          ]
+        },
+        "communication_bytes": {
+          "n": 5,
+          "mean": 54906.4,
+          "median": 55184,
+          "standard_deviation": 1726.2352968236978,
+          "mean_ci95": [
+            53616.2,
+            56166.6
+          ]
+        },
+        "tick": {
+          "n": 5,
+          "mean": 24.6,
+          "median": 24,
+          "standard_deviation": 2.6076809620810595,
+          "mean_ci95": [
+            22.8,
+            27
+          ]
+        },
+        "communication_overhead_bytes_per_move": {
+          "n": 5,
+          "mean": 768.1454667193537,
+          "median": 764.0,
+          "standard_deviation": 65.7053798919724,
+          "mean_ci95": [
+            722.6825430277485,
+            822.7605308219178
+          ]
+        },
+        "restricted_completion_ticks": {
+          "n": 5,
+          "mean": 24.6,
+          "median": 24,
+          "standard_deviation": 2.6076809620810595,
+          "mean_ci95": [
+            22.8,
+            27
+          ]
+        },
+        "completion_ticks_successful_only": {
+          "n": 5,
+          "mean": 24.6,
+          "median": 24,
+          "standard_deviation": 2.6076809620810595,
+          "mean_ci95": [
+            22.8,
+            27
+          ]
+        },
+        "restricted_recovery_delay": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "standard_deviation": null,
+          "mean_ci95": null
+        }
+      }
+    },
+    "adaptive": {
+      "runs": 5,
+      "distinct_seeds": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "assigned_failures": 0,
+      "recoveries": 0,
+      "tasks_completed_by_peer": 0,
+      "recovery_censored": 0,
+      "success_rate_wilson_ci95": [
+        0.5655175352168251,
+        1
+      ],
+      "metrics": {
+        "coverage": {
+          "n": 5,
+          "mean": 100.0,
+          "median": 100.0,
+          "standard_deviation": 0.0,
+          "mean_ci95": [
+            100.0,
+            100.0
+          ]
+        },
+        "survivors": {
+          "n": 5,
+          "mean": 8,
+          "median": 8,
+          "standard_deviation": 0.0,
+          "mean_ci95": [
+            8,
+            8
+          ]
+        },
+        "distance": {
+          "n": 5,
+          "mean": 71.8,
+          "median": 73,
+          "standard_deviation": 5.06951674225463,
+          "mean_ci95": [
+            67.6,
+            75.6
+          ]
+        },
+        "duplicate_exploration": {
+          "n": 5,
+          "mean": 84.6,
+          "median": 88,
+          "standard_deviation": 15.565988564816562,
+          "mean_ci95": [
+            71.8,
+            96
+          ]
+        },
+        "messages": {
+          "n": 5,
+          "mean": 256.2,
+          "median": 256,
+          "standard_deviation": 10.353743284435827,
+          "mean_ci95": [
+            248.4,
+            264
+          ]
+        },
+        "communication_bytes": {
+          "n": 5,
+          "mean": 56157.6,
+          "median": 56378,
+          "standard_deviation": 1770.563836748057,
+          "mean_ci95": [
+            54829.8,
+            57443.4
+          ]
+        },
+        "tick": {
+          "n": 5,
+          "mean": 24.6,
+          "median": 24,
+          "standard_deviation": 2.6076809620810595,
+          "mean_ci95": [
+            22.8,
+            27
+          ]
+        },
+        "communication_overhead_bytes_per_move": {
+          "n": 5,
+          "mean": 785.7061912217952,
+          "median": 781.9295774647887,
+          "standard_deviation": 68.1094227812204,
+          "mean_ci95": [
+            738.769617635564,
+            842.311301369863
+          ]
+        },
+        "restricted_completion_ticks": {
+          "n": 5,
+          "mean": 24.6,
+          "median": 24,
+          "standard_deviation": 2.6076809620810595,
+          "mean_ci95": [
+            22.8,
+            27
+          ]
+        },
+        "completion_ticks_successful_only": {
+          "n": 5,
+          "mean": 24.6,
+          "median": 24,
+          "standard_deviation": 2.6076809620810595,
+          "mean_ci95": [
+            22.8,
+            27
+          ]
+        },
+        "restricted_recovery_delay": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "standard_deviation": null,
+          "mean_ci95": null
+        }
+      }
+    }
+  },
+  "paired_differences_from_fixed": {
+    "independent": {
+      "coverage": {
+        "n": 5,
+        "mean": 0.0,
+        "median": 0.0,
+        "standard_deviation": 0.0,
+        "mean_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "n": 5,
+        "mean": -256.2,
+        "median": -256,
+        "standard_deviation": 10.353743284435827,
+        "mean_ci95": [
+          -264,
+          -248.4
+        ]
+      },
+      "distance": {
+        "n": 5,
+        "mean": 57.8,
+        "median": 55,
+        "standard_deviation": 5.805170109479997,
+        "mean_ci95": [
+          53.4,
+          62.4
+        ]
+      }
+    },
+    "centralized": {
+      "coverage": {
+        "n": 5,
+        "mean": 0.0,
+        "median": 0.0,
+        "standard_deviation": 0.0,
+        "mean_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "n": 5,
+        "mean": -45,
+        "median": -49,
+        "standard_deviation": 16.170961628796228,
+        "mean_ci95": [
+          -57.4,
+          -32.2
+        ]
+      },
+      "distance": {
+        "n": 5,
+        "mean": 2,
+        "median": 0,
+        "standard_deviation": 5.0990195135927845,
+        "mean_ci95": [
+          -0.8,
+          6.6
+        ]
+      }
+    },
+    "fixed": {
+      "coverage": {
+        "n": 5,
+        "mean": 0.0,
+        "median": 0.0,
+        "standard_deviation": 0.0,
+        "mean_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "n": 5,
+        "mean": 0,
+        "median": 0,
+        "standard_deviation": 0.0,
+        "mean_ci95": [
+          0,
+          0
+        ]
+      },
+      "distance": {
+        "n": 5,
+        "mean": 0,
+        "median": 0,
+        "standard_deviation": 0.0,
+        "mean_ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "adaptive": {
+      "coverage": {
+        "n": 5,
+        "mean": 0.0,
+        "median": 0.0,
+        "standard_deviation": 0.0,
+        "mean_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "n": 5,
+        "mean": 0,
+        "median": 0,
+        "standard_deviation": 0.0,
+        "mean_ci95": [
+          0,
+          0
+        ]
+      },
+      "distance": {
+        "n": 5,
+        "mean": 0,
+        "median": 0,
+        "standard_deviation": 0.0,
+        "mean_ci95": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {"name":"title","duration":12,"source":"cards/title.png","type":"card","heading":"SwarmRescue","callout":"Cooperative multi-agent search and rescue"},
+  {"name":"problem","duration":27,"source":"cards/problem.png","type":"card","heading":"The search problem","callout":"Conceptual illustration"},
+  {"name":"environment","duration":25,"source":"raw/environment.webm","type":"live","heading":"A partially observed search environment","callout":"Seed 42 · 30 × 30 cells · 5 virtual drones · 9 sectors"},
+  {"name":"architecture","duration":30,"source":"cards/architecture.png","type":"card","heading":"System architecture","callout":"Original diagram based on the implemented code"},
+  {"name":"exploration","duration":33,"source":"raw/exploration.webm","type":"live","heading":"Autonomous exploration","callout":"Agents plan from private observations and received reports"},
+  {"name":"communication","duration":35,"source":"raw/communication.webm","type":"live","heading":"Contract Net Protocol","callout":"Actual messages · CFP → PROPOSE → ACCEPT_PROPOSAL · matching auction IDs"},
+  {"name":"failure","duration":36,"source":"raw/failure.webm","type":"live","heading":"Failure recovery and task reassignment","callout":"Operator-injected failure · task release · new auction · replacement owner"},
+  {"name":"inspector","duration":25,"source":"raw/inspector.webm","type":"live","heading":"Inspect the agent’s intelligence","callout":"Actual beliefs, goals, committed plan, and received messages"},
+  {"name":"metrics","duration":30,"source":"raw/metrics.webm","type":"live","heading":"Measured search performance","callout":"Actual coverage, survivors located, movement, sectors, and communication"},
+  {"name":"closing","duration":17,"source":"cards/closing.png","type":"card","heading":"Conclusion","callout":"Autonomy · communication · coordination · negotiation · recovery"}
+]

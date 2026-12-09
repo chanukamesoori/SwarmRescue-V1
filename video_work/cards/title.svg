@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><defs>
+    <radialGradient id="bg"><stop stop-color="#15313a"/><stop offset="1" stop-color="#0a121c"/></radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#426577" stroke-opacity=".08"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="#56cbb2"/></marker></defs>
+    <rect width="1920" height="1080" fill="url(#bg)"/><rect width="1920" height="1080" fill="url(#grid)"/>
+    <rect x="96" y="90" width="64" height="5" rx="2" fill="#56dcc0"/><text x="180" y="104" fill="#82d7c3" font-size="24" font-weight="600" font-family="DejaVu Sans, sans-serif">SWARMRESCUE</text>
+    <text x="96" y="1005" fill="#7895a7" font-size="19" font-weight="400" font-family="DejaVu Sans, sans-serif">SOFTWARE SIMULATION  /  ACADEMIC PRESENTATION</text><text x="1480" y="1005" fill="#7895a7" font-size="19" font-weight="400" font-family="DejaVu Sans, sans-serif">INTRODUCTION</text><text x="96" y="370" fill="#e4eef3" font-size="108" font-weight="700" font-family="DejaVu Sans, sans-serif">SWARM</text><text x="550" y="370" fill="#5bd9b9" font-size="108" font-weight="700" font-family="DejaVu Sans, sans-serif">RESCUE</text>
+  <text x="102" y="460" fill="#dce8ef" font-size="46" font-weight="400" font-family="DejaVu Sans, sans-serif">Cooperative Multi-Agent Search</text><text x="102" y="522" fill="#dce8ef" font-size="46" font-weight="400" font-family="DejaVu Sans, sans-serif">and Rescue Simulator</text>
+  <text x="104" y="640" fill="#9bb5c4" font-size="29" font-weight="400" font-family="DejaVu Sans, sans-serif">Autonomous agents. Negotiated tasks. Observable recovery.</text>
+  <rect x="104" y="726" width="686" height="60" rx="10" fill="#193c33" stroke="#3c7461"/>
+  <text x="130" y="765" fill="#94e3cd" font-size="24" font-weight="400" font-family="DejaVu Sans, sans-serif">Decentralized search in a partially observed world</text></svg>

@@ -50,3 +50,25 @@ The API provides explicit debug snapshots; normal commands and exports omit trut
 
 Canvas and charts are separate build chunks. No fonts, map tiles, image assets,
 analytics or other remote resources are required by the running frontend.
+
+## V2 final integration
+
+RunController now uses the Phase 4 policy factory on reset. ScenarioRequest accepts
+an optional strategy with fixed as the default. Snapshots expose both the selected
+strategy and config.strategy. Existing drone fields and message envelopes continue
+to drive the map, controls, inspector and communication trace.
+
+AgentInspector renders the backend bdi record and optional adaptive feedback.
+ExperimentDashboard displays saved or newly measured results with Recharts,
+seed-level summaries, recovery outcomes, individual runs and CSV export.
+ExperimentService owns one background batch task, reports progress and keeps the
+latest three completed local results. It runs the existing headless evaluator via
+asyncio.to_thread. The simulation clock and WebSocket controller keep their own
+session. Browser jobs use bounded settings and remain local to the backend process.
+
+Research endpoints are GET/POST /api/experiments, GET /api/experiments/{id}, and
+GET /api/experiments/{id}/csv. Pilot IDs come from a fixed catalog. Local jobs use
+server-generated IDs. The browser projection omits frozen truth and full per-tick
+samples, which remain available in the CLI's experiment artifacts. CSV includes
+one row per run, including unsuccessful runs. No plotting dependency is required
+by the browser research route.

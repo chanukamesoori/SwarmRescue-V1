@@ -13,6 +13,9 @@ const kinds: Performative[] = [
   "FAILURE",
   "CANCEL_TASK",
   "TASK_COMPLETE",
+  "INFORM_FLOOD",
+  "INFORM_PRIORITY",
+  "INFORM_STATUS",
 ];
 export function CommunicationTrace({ state }: { state: Snapshot }) {
   const [agent, setAgent] = useState("");

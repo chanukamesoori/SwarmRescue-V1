@@ -13,7 +13,5 @@ beliefs provide partial observability. Adaptation is visible in replanning and
 reauction. Recovery is self-organization through local task advertisements, not a
 scheduler selecting the replacement.
 
-The implementation is BDI-inspired: beliefs are private maps and received reports;
-desire is cooperative survey; intention is the current assignment and next action.
-It does not implement a formal BDI interpreter. The world is deterministic once
-seeded, sequential, discrete, cooperative, and changes when failures are injected.
+Drone agents now maintain explicit beliefs, competing goals and persistent intentions.
+See [Phase 1 drone reasoning](BDI.md) for the decision cycle and snapshot fields.

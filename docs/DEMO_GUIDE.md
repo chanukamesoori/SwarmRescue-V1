@@ -41,3 +41,30 @@ simulation ticks × base tick duration; speed changes wall-clock playback only.
 - Observed / Agent beliefs / Ground truth (debug): explicitly different information.
 - Message filters: sender/recipient/broadcast relevance and performative. Expand a
   row for the complete payload; live trace is bounded to the latest 300 messages.
+
+## V2 research demonstration
+
+1. In Simulation, use Fixed cooperative MAS, seed 42 and the default map.
+   Generate and Step once. Expand an award in the communication trace and follow
+   its auction ID through the call, proposal and acceptance.
+2. Select an assigned drone. Read its belief revision, desire priorities, committed
+   intention and route. Expand Reasoning cycle to show the actual agent trace.
+3. Disable that drone and advance until the recovery notice appears. The failed
+   drone remains stationary. Switch strategy to Adaptive cooperative MAS and
+   Generate, then step and inspect the adaptive bid adjustment and feedback.
+4. Expand Environmental events. Interrupt a drone's communication for the next
+   tick and Step. Its marker turns amber with OFF. Schedule restoration and Step.
+   Trigger flood expansion near the base and show sensed water in blue. A hidden
+   obstacle appears only when observed, or through the explicit debug view.
+5. Open Experiments and select the failure-and-flood saved results. Show the exact
+   seeds/settings, completion percentages, coverage, message/byte cost and failure
+   task-resolution statistics. Switch chart metrics and download comparison CSV.
+6. Run a small new batch using grid 12, seeds 42 and 43, and 200 steps. Wait for
+   Comparison complete. Inspect individual successful and incomplete outcomes.
+   Explain that fixed/adaptive had equal search outcomes in the included pilot.
+7. Return to Simulation, reset to Fixed cooperation, and show that the normal
+   observed/private/debug map controls and seeded search still operate.
+
+For a short browser-job demonstration, use one seed and a two-step limit. All four
+runs are intentionally incomplete, making the all-run accounting visible. This
+short limit tests the workflow and is not a performance benchmark.
